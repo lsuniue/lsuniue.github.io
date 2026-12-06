@@ -1,0 +1,443 @@
+(function () {
+  if (window.__umaruPetMounted) return;
+  window.__umaruPetMounted = true;
+
+  var STORAGE_BASE = 'isaiah_pet_base';     // 'elegant' | 'chibi'
+  var STORAGE_DOCK = 'isaiah_pet_dock';     // '0' | '1'
+  var STORAGE_ENGINE = 'isaiah_pet_engine'; // 'sprite' | 'live2d'
+  var IDLE_SLEEP_MS = 45000;
+
+  var SPRITES = {
+    elegant: '/images/pet/pet-elegant.png',
+    read: '/images/pet/pet-read.png',
+    chibi: '/images/pet/pet-chibi.png',
+    music: '/images/pet/pet-music.png',
+    sleep: '/images/pet/pet-sleep.png'
+  };
+
+  var QUOTES = {
+    elegant: [
+      '今天也要优雅地写代码和读论文呀 ✨',
+      '点「变干物妹」或播放左侧音乐，解锁隐藏形态哦～',
+      '完美模式运行中：绝不能让人发现我私下的样子……',
+      '试试右下角的「Live2D」按钮，还能切到会转眼的动态小埋！'
+    ],
+    read: [
+      '戴上眼镜认真读文章模式开启 📖✨',
+      '这篇笔记干货满满，慢慢消化哦～',
+      '学霸小埋陪你一起精读长文！'
+    ],
+    chibi: [
+      '砰！回家披上仓鼠斗篷，可乐薯片启动！🥤🍟',
+      'Wi-Fi、可乐、薯片、写博客——这就是天堂！',
+      '嘘～现在是摸鱼充电时间，滚来滚去～',
+      '点一下左侧播放器，我立刻戴耳机陪你听歌 🎧'
+    ],
+    music: [
+      '戴上大耳机摇摆～这首歌好好听 🎧🎵',
+      '一边听歌一边看博客，幸福感拉满！',
+      '音符飘起来啦～暂停音乐我就会摘耳机哦 🎶'
+    ],
+    sleep: [
+      '呼噜呼噜……Zzz（点我叫醒）💤',
+      '抱枕好软……再睡五分钟嘛……Zzz'
+    ],
+    cola: [
+      '咕嘟咕嘟——冰可乐 + 薯片，满血复活！🥤✨',
+      '哇！谢谢投喂可乐，仓鼠披风能量 100%！',
+      '欧尼酱（博主）最好啦！干杯！🍟'
+    ]
+  };
+
+  function pick(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  function detectBaseMode() {
+    var saved = localStorage.getItem(STORAGE_BASE);
+    if (saved === 'elegant' || saved === 'chibi') return saved;
+    var hour = new Date().getHours();
+    var isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    return (isDark || hour >= 22 || hour < 6) ? 'chibi' : 'elegant';
+  }
+
+  function isPostPage() {
+    return /\/posts\//.test(window.location.pathname);
+  }
+
+  var root = document.createElement('div');
+  root.id = 'umaru-pet-root';
+  root.innerHTML = [
+    '<div class="umaru-bubble" id="umaru-bubble"></div>',
+    '<div class="umaru-stage" id="umaru-stage" title="点击互动 / 唤醒小埋">',
+    '  <div class="umaru-puff" id="umaru-puff"></div>',
+    '  <img class="umaru-sprite" id="umaru-sprite" alt="干物妹多形态互动宠物" />',
+    '</div>',
+    '<div class="umaru-controls">',
+    '  <button class="umaru-btn" id="umaru-toggle-mode" type="button">变干物妹</button>',
+    '  <button class="umaru-btn" id="umaru-feed-cola" type="button">🥤可乐</button>',
+    '  <button class="umaru-btn accent-l2d" id="umaru-toggle-l2d" type="button" title="切换动态 Live2D 小埋">Live2D</button>',
+    '  <button class="umaru-btn secondary" id="umaru-dock" type="button">收起</button>',
+    '</div>'
+  ].join('');
+  document.body.appendChild(root);
+
+  // Floating return pill shown only when Live2D engine is active
+  var backPill = document.createElement('button');
+  backPill.id = 'umaru-back-sprite';
+  backPill.type = 'button';
+  backPill.textContent = '✨ 切回原画五态小埋';
+  backPill.style.display = 'none';
+  document.body.appendChild(backPill);
+
+  var bubble = document.getElementById('umaru-bubble');
+  var stage = document.getElementById('umaru-stage');
+  var puff = document.getElementById('umaru-puff');
+  var sprite = document.getElementById('umaru-sprite');
+  var btnMode = document.getElementById('umaru-toggle-mode');
+  var btnCola = document.getElementById('umaru-feed-cola');
+  var btnL2d = document.getElementById('umaru-toggle-l2d');
+  var btnDock = document.getElementById('umaru-dock');
+
+  var baseMode = detectBaseMode();
+  var currentState = baseMode;
+  var docked = localStorage.getItem(STORAGE_DOCK) === '1';
+  var engine = localStorage.getItem(STORAGE_ENGINE) === 'live2d' ? 'live2d' : 'sprite';
+  var musicPlaying = false;
+  var bubbleTimer = null;
+  var idleTimer = null;
+
+  sprite.onerror = function () {
+    var fb = (currentState === 'elegant' || currentState === 'read') ? SPRITES.elegant : SPRITES.chibi;
+    if (sprite.src.indexOf(fb) === -1) sprite.src = fb;
+  };
+
+  function say(text, duration) {
+    if (engine !== 'sprite') return;
+    bubble.textContent = text;
+    bubble.classList.add('show');
+    clearTimeout(bubbleTimer);
+    bubbleTimer = setTimeout(function () {
+      bubble.classList.remove('show');
+    }, duration || 3800);
+  }
+
+  function triggerPoof() {
+    puff.classList.remove('poof');
+    void puff.offsetWidth;
+    puff.classList.add('poof');
+  }
+
+  function resolveRestingState() {
+    if (musicPlaying) return 'music';
+    if (baseMode === 'elegant' && isPostPage()) return 'read';
+    return baseMode;
+  }
+
+  function applyState(nextState, withPoof, customText) {
+    currentState = nextState;
+    root.setAttribute('data-mode', nextState);
+    if (withPoof) triggerPoof();
+    sprite.src = SPRITES[nextState] || SPRITES.elegant;
+    btnMode.textContent = baseMode === 'elegant' ? '变干物妹' : '变优雅态';
+    if (customText) say(customText, 4000);
+  }
+
+  function resetIdleTimer() {
+    clearTimeout(idleTimer);
+    if (engine !== 'sprite' || docked || musicPlaying) return;
+    idleTimer = setTimeout(function () {
+      if (engine === 'sprite' && !docked && !musicPlaying && currentState !== 'sleep') {
+        applyState('sleep', false, '好安静呀……披上斗篷打个盹 Zzz 💤');
+      }
+    }, IDLE_SLEEP_MS);
+  }
+
+  function applyDock(nextDock) {
+    docked = nextDock;
+    root.classList.toggle('is-docked', docked);
+    localStorage.setItem(STORAGE_DOCK, docked ? '1' : '0');
+    btnDock.textContent = docked ? '探头' : '收起';
+    resetIdleTimer();
+  }
+
+  // ===== Engine B: Lazy-loaded Authentic Live2D Umaru =====
+  var l2dLoading = false;
+  function loadLive2DEngine() {
+    engine = 'live2d';
+    localStorage.setItem(STORAGE_ENGINE, 'live2d');
+    clearTimeout(idleTimer);
+    root.style.display = 'none';
+    backPill.style.display = 'inline-flex';
+
+    if (window.__isaiahOml2d) {
+      var sbShow = document.getElementById('oml2d-statusBar');
+      if (sbShow) sbShow.style.display = '';
+      try {
+        window.__isaiahOml2d.statusBarClose();
+        window.__isaiahOml2d.stageSlideIn();
+      } catch (_) {}
+      return;
+    }
+    if (l2dLoading) return;
+    l2dLoading = true;
+    backPill.textContent = '⏳ 正在唤醒动态 Live2D 小埋...';
+
+    var script = document.createElement('script');
+    script.src = 'https://cdn.jsdelivr.net/npm/oh-my-live2d@latest/dist/index.min.js';
+    script.onload = function () {
+      l2dLoading = false;
+      if (typeof window.OML2D === 'undefined') {
+        switchToSpriteEngine('Live2D 资源加载失败，已自动切回原画小埋～');
+        return;
+      }
+      window.__isaiahOml2d = window.OML2D.loadOml2d({
+        dockedPosition: 'right',
+        mobileDisplay: false,
+        primaryColor: '#e67e22',
+        sayHello: true,
+        menus: {
+          style: {
+            left: '-10px'
+          },
+          items: [
+            {
+              id: 'Rest',
+              icon: 'icon-rest',
+              title: '收起小埋',
+              onClick: function (oml2d) {
+                oml2d.clearTips();
+                oml2d.stageSlideOut();
+                oml2d.statusBarOpen('小埋去睡午觉啦～');
+                oml2d.setStatusBarClickEvent(function () {
+                  oml2d.statusBarClose();
+                  oml2d.stageSlideIn();
+                });
+              }
+            },
+            {
+              id: 'Cola',
+              icon: 'icon-like',
+              title: '投喂可乐 🥤',
+              onClick: function (oml2d) {
+                oml2d.tipsMessage('咕嘟咕嘟——冰可乐 + 薯片，满血复活！🥤🍟', 3500, 10);
+              }
+            }
+          ]
+        },
+        tips: {
+          style: {
+            width: '188px',
+            minHeight: '38px',
+            fontSize: '12px',
+            lineHeight: '1.45',
+            padding: '7px 11px',
+            top: '-14px',
+            userSelect: 'none',
+            backgroundColor: 'rgba(255, 255, 255, 0.96)',
+            color: '#333333',
+            border: '1px solid rgba(230, 126, 34, 0.35)',
+            boxShadow: '0 4px 14px rgba(0, 0, 0, 0.12)',
+            borderRadius: '10px',
+            filter: 'none'
+          },
+          idleTips: {
+            wordTheDay: false,
+            message: [
+              'Live2D 动态小埋上线！视线会跟着你的鼠标转哦 👀',
+              'Wi-Fi、可乐、薯片、写博客——这就是天堂！🥤',
+              '点右下角按钮随时可以切回原画多态小埋 ✨'
+            ]
+          },
+          welcomeTips: {
+            message: {
+              daybreak: '早安！今天也要元气满满 ✨',
+              morning: '上午好！来看看新文章吧～',
+              noon: '中午好，别忘了来瓶冰可乐 🥤',
+              afternoon: '下午好！累了就摸会儿鱼～',
+              dusk: '傍晚啦，披上仓鼠斗篷！',
+              night: '晚上好～干物妹模式启动！🥤',
+              lateNight: '夜深啦，早点休息哦 晚安～',
+              weeHours: '凌晨啦，快去睡觉明天再战！'
+            }
+          }
+        },
+        models: [
+          {
+            name: 'umaru',
+            path: 'https://cdn.jsdelivr.net/gh/evrstr/live2d-widget-models/live2d_evrstr/umaru/model.json',
+            position: [10, 32],
+            scale: 0.145,
+            stageStyle: { height: 265, width: 215 }
+          }
+        ]
+      });
+      backPill.textContent = '✨ 切回原画五态小埋';
+    };
+    script.onerror = function () {
+      l2dLoading = false;
+      switchToSpriteEngine('Live2D CDN 暂时不可达，已自动切回原画小埋～');
+    };
+    document.head.appendChild(script);
+  }
+
+  function switchToSpriteEngine(msg) {
+    engine = 'sprite';
+    localStorage.setItem(STORAGE_ENGINE, 'sprite');
+    if (window.__isaiahOml2d) {
+      try {
+        window.__isaiahOml2d.clearTips();
+        window.__isaiahOml2d.stageSlideOut();
+        window.__isaiahOml2d.statusBarClose();
+      } catch (_) {}
+    }
+    var sb = document.getElementById('oml2d-statusBar');
+    if (sb) sb.style.display = 'none';
+    backPill.style.display = 'none';
+    root.style.display = 'flex';
+    applyState(resolveRestingState(), true, msg || '叮～已切回原画 5 形态小埋！✨');
+    resetIdleTimer();
+  }
+
+  // ===== Bind APlayer Music Sync =====
+  function bindAPlayer(retries) {
+    var ap = window.__isaiahAPlayer;
+    if (!ap || typeof ap.on !== 'function') {
+      if (retries > 0) setTimeout(function () { bindAPlayer(retries - 1); }, 400);
+      return;
+    }
+    ap.on('play', function () {
+      musicPlaying = true;
+      clearTimeout(idleTimer);
+      if (engine === 'sprite') {
+        if (docked) applyDock(false);
+        var cur = ap.list && ap.list.audios && ap.list.audios[ap.list.index];
+        var title = cur ? '《' + cur.name + '》' : '音乐';
+        applyState('music', currentState !== 'music', '戴上耳机陪你听 ' + title + ' 🎧🎵');
+      }
+    });
+    var onStop = function () {
+      musicPlaying = false;
+      if (engine === 'sprite' && currentState === 'music') {
+        applyState(resolveRestingState(), false, '音乐暂停啦，摘下耳机继续看文章～');
+      }
+      resetIdleTimer();
+    };
+    ap.on('pause', onStop);
+    ap.on('ended', onStop);
+  }
+
+  // ===== Event Listeners =====
+  stage.addEventListener('click', function () {
+    resetIdleTimer();
+    if (docked) {
+      applyDock(false);
+      say('嘿咻～我又探头出来啦！', 3000);
+      return;
+    }
+    if (currentState === 'sleep') {
+      applyState(resolveRestingState(), true, '唔哇！被你叫醒啦，继续陪你看博客 ✨');
+      return;
+    }
+    // Clicking in elegant/read cycles gracefully between elegant & read
+    if (!musicPlaying && baseMode === 'elegant' && Math.random() < 0.45) {
+      var alt = currentState === 'read' ? 'elegant' : 'read';
+      applyState(alt, false, pick(QUOTES[alt]));
+      return;
+    }
+    say(pick(QUOTES[currentState] || QUOTES[baseMode]), 3800);
+  });
+
+  btnMode.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (docked) applyDock(false);
+    baseMode = baseMode === 'elegant' ? 'chibi' : 'elegant';
+    localStorage.setItem(STORAGE_BASE, baseMode);
+    var target = musicPlaying ? 'music' : resolveRestingState();
+    applyState(
+      target,
+      true,
+      baseMode === 'chibi' ? '砰！切换 Q 版仓鼠干物妹形态！🥤' : '叮～切换优雅完美学霸形态！✨'
+    );
+    resetIdleTimer();
+  });
+
+  btnCola.addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (docked) applyDock(false);
+    stage.classList.remove('is-hopping');
+    void stage.offsetWidth;
+    stage.classList.add('is-hopping');
+    baseMode = 'chibi';
+    localStorage.setItem(STORAGE_BASE, 'chibi');
+    applyState('chibi', currentState !== 'chibi', pick(QUOTES.cola));
+    resetIdleTimer();
+  });
+
+  btnL2d.addEventListener('click', function (e) {
+    e.stopPropagation();
+    loadLive2DEngine();
+  });
+
+  backPill.addEventListener('click', function () {
+    switchToSpriteEngine();
+  });
+
+  btnDock.addEventListener('click', function (e) {
+    e.stopPropagation();
+    applyDock(!docked);
+  });
+
+  // React to OS dark-mode switches automatically
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    var onScheme = function (ev) {
+      baseMode = ev.matches ? 'chibi' : 'elegant';
+      localStorage.setItem(STORAGE_BASE, baseMode);
+      if (engine === 'sprite' && !musicPlaying) {
+        applyState(
+          resolveRestingState(),
+          true,
+          ev.matches ? '深色模式开启，砰！换上仓鼠斗篷～' : '浅色模式开启，恢复优雅形态 ✨'
+        );
+      }
+    };
+    if (mq.addEventListener) mq.addEventListener('change', onScheme);
+  }
+
+  // React to NexT Pjax navigation (auto switches to scholarly 'read' state on posts!)
+  document.addEventListener('pjax:complete', function () {
+    if (engine !== 'sprite' || docked || musicPlaying) return;
+    var desired = resolveRestingState();
+    if (desired !== currentState) {
+      applyState(desired, false, desired === 'read' ? pick(QUOTES.read) : pick(QUOTES[desired]));
+    } else if (Math.random() < 0.35) {
+      say(pick(QUOTES[currentState] || QUOTES[baseMode]), 3200);
+    }
+    resetIdleTimer();
+  });
+
+  ['mousemove', 'keydown', 'scroll'].forEach(function (ev) {
+    window.addEventListener(ev, resetIdleTimer, { passive: true });
+  });
+
+  // Boot initial state
+  applyDock(docked);
+  if (engine === 'live2d') {
+    loadLive2DEngine();
+  } else {
+    applyState(resolveRestingState(), false);
+    if (!docked) {
+      setTimeout(function () {
+        say(
+          currentState === 'read'
+            ? '戴上眼镜陪你精读这篇文章 📖✨'
+            : (baseMode === 'chibi' ? '晚上好～仓鼠斗篷模式已就绪！🥤' : '欢迎来到 Isaiah 的博客 ✨'),
+          4000
+        );
+      }, 900);
+    }
+    resetIdleTimer();
+  }
+  bindAPlayer(15);
+})();
