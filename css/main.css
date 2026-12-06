@@ -1484,7 +1484,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #feffcc;
+    background: #e5ffc4;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2778,12 +2778,6 @@ mark.search-keyword {
   color: #ff2a2a;
   font-weight: bold;
 }
-.has-jax {
-  overflow: auto hidden;
-}
-mjx-container[display='true'] + br {
-  display: none;
-}
 .use-motion .animated {
   animation-fill-mode: none;
   visibility: inherit;
@@ -3146,8 +3140,13 @@ header.header {
   box-shadow: 0 2px 12px rgba(0,0,0,0.08);
 }
 mjx-container,
-mjx-container svg {
+mjx-container svg,
+.math-block svg,
+.math-inline svg {
   overflow: visible !important;
+}
+.math-block {
+  line-height: 1.4;
 }
 #global-aplayer-dock {
   position: fixed;

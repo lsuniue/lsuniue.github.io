@@ -69,12 +69,6 @@
 
 
 
-  
-
-  <script class="next-config" data-name="enableMath" type="application/json">false</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","display_overflow":"scroll","js":{"url":"https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"}}</script>
-<script src="/js/third-party/math/mathjax.js" defer></script>
-
-
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
@@ -282,13 +276,13 @@
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-line"></i>
     </span>
-    <span title="站点总字数">105k</span>
+    <span title="站点总字数">104k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">1:36</span>
+    <span title="站点阅读时长">1:35</span>
   </span>
 </div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
@@ -396,27 +390,6 @@
       '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>' +
       '<button type="button" class="aplayer-skip-btn" data-act="next" title="下一首" aria-label="下一首">' +
       '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>';
-    infoBox.appendChild(skipWrap);
-    skipWrap.addEventListener('click', function (e) {
-      var btn = e.target.closest('.aplayer-skip-btn');
-      if (!btn || !window.__isaiahAPlayer) return;
-      e.stopPropagation();
-      if (btn.getAttribute('data-act') === 'prev') {
-        window.__isaiahAPlayer.skipBack();
-      } else {
-        window.__isaiahAPlayer.skipForward();
-      }
-    });
-  }
-})();
-</script>
-
-<!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
-<script defer src="/js/umaru-pet.js"></script>
-
-</body>
-</html>
-2V6h-2z"/></svg></button>';
     infoBox.appendChild(skipWrap);
     skipWrap.addEventListener('click', function (e) {
       var btn = e.target.closest('.aplayer-skip-btn');
