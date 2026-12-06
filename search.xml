@@ -134,45 +134,58 @@
       </tags>
   </entry>
   <entry>
-    <title>中科院城环所毕业论文Latex模板</title>
-    <url>/posts/58f43728/</url>
+    <title>Introduction to Use Python in Arcgis</title>
+    <url>/posts/ebfecfce/</url>
     <content><![CDATA[<ul>
-<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
-<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
-<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+<li>Python窗口</li>
+<li>执行工具</li>
+<li>设置环境变量</li>
+<li>创建工作流</li>
+<li>自定义工具箱</li>
+<li>自定义窗口</li>
 </ul>
 <span id="more"></span>
 
 <hr>
-<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
-<li><p>英文封面中的“By”改为小写“by”</p>
-</li>
-<li><p>图目录 &#x2F; 表目录名称修改</p>
-</li>
-<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
-</li>
-<li><p>增加了经费支持页面及使用说明</p>
-</li>
-<li><p>删去了参考文献中作者名字之间的空格</p>
-</li>
-</ul>
-<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
-<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
-<p>原标题使用：(标题从1, 2, 3开始)</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
+<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
+<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 
-<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
-<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
+
+<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
+<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
+<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
+<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
+<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
+<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
+<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
+<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
+<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
+</blockquote>
+<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
+<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
+
+
+
 
 
 ]]></content>
       <categories>
-        <category>IUE</category>
-        <category>Latex</category>
+        <category>Spatial Analysis</category>
+        <category>Arcgis</category>
       </categories>
       <tags>
-        <tag>Latex</tag>
-        <tag>IUE</tag>
+        <tag>Spatial Analysis</tag>
+        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -253,61 +266,6 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to Use Python in Arcgis</title>
-    <url>/posts/ebfecfce/</url>
-    <content><![CDATA[<ul>
-<li>Python窗口</li>
-<li>执行工具</li>
-<li>设置环境变量</li>
-<li>创建工作流</li>
-<li>自定义工具箱</li>
-<li>自定义窗口</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
-<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
-<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
-
-<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
-<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
-<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
-<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
-<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
-<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
-<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
-<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
-<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
-</blockquote>
-<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
-<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>Arcgis</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -602,6 +560,48 @@
       </tags>
   </entry>
   <entry>
+    <title>中科院城环所毕业论文Latex模板</title>
+    <url>/posts/58f43728/</url>
+    <content><![CDATA[<ul>
+<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
+<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
+<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
+<li><p>英文封面中的“By”改为小写“by”</p>
+</li>
+<li><p>图目录 &#x2F; 表目录名称修改</p>
+</li>
+<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
+</li>
+<li><p>增加了经费支持页面及使用说明</p>
+</li>
+<li><p>删去了参考文献中作者名字之间的空格</p>
+</li>
+</ul>
+<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
+<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
+<p>原标题使用：(标题从1, 2, 3开始)</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+
+<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
+<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+
+
+]]></content>
+      <categories>
+        <category>IUE</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>IUE</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Spatial Visualization with ggplot2</title>
     <url>/posts/bc13a62d/</url>
     <content><![CDATA[<p><a href="http://docs.ggplot2.org/current/">ggplot2</a>的精髓在于<strong>图层叠加</strong>，并且它的默认参数可以实现良好的可视化效果。<a href="https://github.com/dkahle/ggmap">ggmap</a>是基于ggplot2包的图形语法。</p>
@@ -672,6 +672,227 @@
         <tag>RStudio</tag>
         <tag>ggplot2</tag>
         <tag>ggmap</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Java Web Learning Notes</title>
+    <url>/posts/1689a8fa/</url>
+    <content><![CDATA[<ul>
+<li>超链接与图片标记</li>
+<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
+<li>JavaScript</li>
+<li><abbr title="Java Server Pages">JSP</abbr></li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
+<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
+<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
+<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
+<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
+</ul>
+<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
+<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
+<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
+</ul>
+<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
+<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>Java代码注释:</strong></li>
+</ul>
+<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
+</li>
+<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
+<ul>
+<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Front-end</category>
+        <category>Java Web</category>
+      </categories>
+      <tags>
+        <tag>Front-end</tag>
+        <tag>Java Web</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Git Demo</title>
+    <url>/posts/5e12d2fa/</url>
+    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
+<ul>
+<li>Installation Git For Windows</li>
+<li>Installation Text Editor</li>
+<li>The Git Commands</li>
+<li>Use Git with Github</li>
+<li>Create a New Repository Locally</li>
+<li>Add Git to an Existing Project</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
+<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
+<blockquote>
+<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
+</blockquote>
+<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
+<p>You have installed it right.</p>
+<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
+<ul>
+<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
+<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
+<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
+</ul>
+<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
+<blockquote>
+<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
+</blockquote>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
+<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
+<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
+
+<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
+<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
+<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
+
+<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
+<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
+<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
+
+
+<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
+
+<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
+<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
+<ul>
+<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
+<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
+</ul>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
+
+<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
+
+<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
+<ul>
+<li>Repository contains files, history, config managed by Git.</li>
+<li>Three States of Git:<ul>
+<li>Working directory</li>
+<li>Staging area - pre-commit holding area  </li>
+<li>Commit - Git Repository(history)</li>
+</ul>
+</li>
+<li>Remote repository(Github)</li>
+<li>Master branch</li>
+</ul>
+<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
+<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
+
+<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
+<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
+
+<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<p>remove the local repository:</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
+
+<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
+<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Git</category>
+        <category>Github</category>
+      </categories>
+      <tags>
+        <tag>Git</tag>
+        <tag>Github</tag>
       </tags>
   </entry>
   <entry>
@@ -798,227 +1019,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Git Demo</title>
-    <url>/posts/5e12d2fa/</url>
-    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
-<ul>
-<li>Installation Git For Windows</li>
-<li>Installation Text Editor</li>
-<li>The Git Commands</li>
-<li>Use Git with Github</li>
-<li>Create a New Repository Locally</li>
-<li>Add Git to an Existing Project</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
-<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
-<blockquote>
-<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
-</blockquote>
-<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
-<p>You have installed it right.</p>
-<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
-<ul>
-<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
-<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
-<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
-</ul>
-<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
-<blockquote>
-<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
-</blockquote>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
-<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
-<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
-
-<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
-<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
-<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
-
-<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
-<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
-<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
-
-
-<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
-
-<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
-<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
-<ul>
-<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
-<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
-</ul>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
-
-<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
-
-<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
-<ul>
-<li>Repository contains files, history, config managed by Git.</li>
-<li>Three States of Git:<ul>
-<li>Working directory</li>
-<li>Staging area - pre-commit holding area  </li>
-<li>Commit - Git Repository(history)</li>
-</ul>
-</li>
-<li>Remote repository(Github)</li>
-<li>Master branch</li>
-</ul>
-<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
-<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
-
-<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
-<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
-
-<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<p>remove the local repository:</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
-
-<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
-<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Git</category>
-        <category>Github</category>
-      </categories>
-      <tags>
-        <tag>Git</tag>
-        <tag>Github</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
-
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Excel</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Java Web Learning Notes</title>
-    <url>/posts/1689a8fa/</url>
-    <content><![CDATA[<ul>
-<li>超链接与图片标记</li>
-<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
-<li>JavaScript</li>
-<li><abbr title="Java Server Pages">JSP</abbr></li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
-<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
-<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
-<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
-<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
-</ul>
-<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
-<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
-<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
-</ul>
-<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
-<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>Java代码注释:</strong></li>
-</ul>
-<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
-</li>
-<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
-<ul>
-<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Front-end</category>
-        <category>Java Web</category>
-      </categories>
-      <tags>
-        <tag>Front-end</tag>
-        <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Introduction to W3C and the Web</title>
     <url>/posts/91411631/</url>
     <content><![CDATA[<ul>
@@ -1084,6 +1084,35 @@
       </categories>
       <tags>
         <tag>W3C</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Impact Factors of Academic Journals in Remote Sensing</title>
+    <url>/posts/455d75bb/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Impact Factors</li>
+<li>Journals in Remote Sensing</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
+<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
+]]></content>
+      <categories>
+        <category>Paper</category>
+        <category>Remote Sensing</category>
+      </categories>
+      <tags>
+        <tag>Remote Sensing</tag>
+        <tag>Impact Factors</tag>
       </tags>
   </entry>
   <entry>
@@ -1169,101 +1198,6 @@
         <tag>Sublime</tag>
         <tag>MarkdownPreview</tag>
         <tag>Emment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Impact Factors of Academic Journals in Remote Sensing</title>
-    <url>/posts/455d75bb/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Impact Factors</li>
-<li>Journals in Remote Sensing</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
-<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
-]]></content>
-      <categories>
-        <category>Paper</category>
-        <category>Remote Sensing</category>
-      </categories>
-      <tags>
-        <tag>Remote Sensing</tag>
-        <tag>Impact Factors</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
-</ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
-
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>pyc</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>pyc</tag>
       </tags>
   </entry>
   <entry>
@@ -1449,6 +1383,41 @@
       </tags>
   </entry>
   <entry>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
+</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>pyc</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Machine Learning 核心原理与 XGBoost 深度解析</title>
     <url>/posts/c5317df1/</url>
     <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
@@ -1549,58 +1518,141 @@
       </tags>
   </entry>
   <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
+    <title>工具书与随书代码整理</title>
+    <url>/posts/527ffd1b/</url>
+    <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
+</summary>
+<p>保留 2020 年原始发布时间，重新整理了经典编程、深度学习与空间数据科学工具书的官方随书代码与在线开源读本，方便日常速查。</p>
+
+</details>
+
+<p>整理个人常翻的<strong>深度学习、空间数据科学、Python&#x2F;R 与通用编程</strong>经典工具书及官方随书代码入口。</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="一、深度学习与机器学习"><a href="#一、深度学习与机器学习" class="headerlink" title="一、深度学习与机器学习"></a>一、深度学习与机器学习</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《深度学习入门：基于 Python 的理论与实现》</strong>（斋藤康毅）</td>
+<td>零框架手写反向传播与 CNN，原理透彻</td>
+<td><a href="https://www.ituring.com.cn/book/1921">图灵社区</a> · <a href="https://github.com/oreilly-japan/deep-learning-from-scratch">GitHub 源码</a></td>
+</tr>
+<tr>
+<td><strong>《动手学深度学习》（D2L）</strong>（李沐等）</td>
+<td>PyTorch 实战与理论并重，全书开源可运行</td>
+<td><a href="https://zh.d2l.ai/">中文在线版</a> · <a href="https://github.com/d2l-ai/d2l-zh">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>《Python 机器学习》（Raschka）</strong></td>
+<td>Scikit-learn 与 PyTorch 工程范式清晰</td>
+<td><a href="https://github.com/rasbt/machine-learning-book">GitHub 源码</a></td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="二、空间分析、GIS-与数据科学"><a href="#二、空间分析、GIS-与数据科学" class="headerlink" title="二、空间分析、GIS 与数据科学"></a>二、空间分析、GIS 与数据科学</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《Geocomputation with R》</strong>（Lovelace 等）</td>
+<td>现代 R 语言空间分析（<code>sf</code> &#x2F; <code>terra</code> &#x2F; <code>tmap</code>）权威开源书</td>
+<td><a href="https://r.geocompx.org/">在线阅读</a> · <a href="https://github.com/geocompx/geocompr">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>《Geocomputation with Python》</strong></td>
+<td><code>GeoPandas</code> &#x2F; <code>rasterio</code> &#x2F; <code>xarray</code> 空间计算体系</td>
+<td><a href="https://py.geocompx.org/">在线阅读</a></td>
+</tr>
+<tr>
+<td><strong>《Python Data Science Handbook》</strong>（Jake VanderPlas）</td>
+<td>NumPy &#x2F; Pandas &#x2F; Matplotlib &#x2F; Scikit-learn 经典案头书</td>
+<td><a href="https://jakevdp.github.io/PythonDataScienceHandbook/">在线阅读</a></td>
+</tr>
+<tr>
+<td><strong>《R for Data Science (2e)》</strong>（Hadley Wickham）</td>
+<td>Tidyverse 数据整理与可视化标准教程</td>
+<td><a href="https://r4ds.hadley.nz/">在线阅读</a></td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="三、编程语言与软件工程"><a href="#三、编程语言与软件工程" class="headerlink" title="三、编程语言与软件工程"></a>三、编程语言与软件工程</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《Java 核心技术 卷 I》</strong>（Cay S. Horstmann）</td>
+<td>Java 语言与标准库经典参考书</td>
+<td><a href="https://horstmann.com/corejava/">作者官方代码页</a></td>
+</tr>
+<tr>
+<td><strong>《Fluent Python（流畅的 Python）》</strong></td>
+<td>深入理解 Python 数据模型、迭代器与异步机制</td>
+<td><a href="https://github.com/fluentpython/example-code-2e">GitHub 源码</a></td>
+</tr>
+<tr>
+<td><strong>《Pro Git》</strong>（Scott Chacon）</td>
+<td>Git 原理与分支协作最全免费官方书</td>
+<td><a href="https://git-scm.com/book/zh/v2">中文在线版</a></td>
+</tr>
+</tbody></table>
+<hr>
+<div align="center">
+  <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/code/06043813878.jpg?x-oss-process=style/moon" alt="工具书与代码整理" />
+</div>
+]]></content>
+      <categories>
+        <category>资料分享</category>
+        <category>书籍代码</category>
+      </categories>
+      <tags>
+        <tag>资料分享</tag>
+        <tag>书籍代码</tag>
+        <tag>书单</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
 </summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
 
 </details>
 
 
 <ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
-</ul>
-</li>
+<li>selenium</li>
+<li>chromedriver</li>
 </ul>
 <span id="more"></span>
 
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
 
-
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
-
-]]></content>
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
       <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
+        <category>Python</category>
+        <category>Crawler</category>
       </categories>
       <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
+        <tag>Python</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -2043,27 +2095,6 @@
       </tags>
   </entry>
   <entry>
-    <title>如果“苏格拉底”会说话</title>
-    <url>/posts/dbf3ad77/</url>
-    <content><![CDATA[<ul>
-<li>哲学思考</li>
-<li>人物关系</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 上篇：理性的崛起！哲学家们都干了些什么...</title>
     <url>/posts/f0183ead/</url>
     <content><![CDATA[<ul>
@@ -2267,6 +2298,27 @@
       </tags>
   </entry>
   <entry>
+    <title>如果“苏格拉底”会说话</title>
+    <url>/posts/dbf3ad77/</url>
+    <content><![CDATA[<ul>
+<li>哲学思考</li>
+<li>人物关系</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>读书笔记 | 下篇：理性的衰落！哲学家们都干了些什么...</title>
     <url>/posts/1828c993/</url>
     <content><![CDATA[<ul>
@@ -2417,110 +2469,58 @@
       </tags>
   </entry>
   <entry>
-    <title>工具书与随书代码整理</title>
-    <url>/posts/527ffd1b/</url>
-    <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
 </summary>
-<p>保留 2020 年原始发布时间，重新整理了经典编程、深度学习与空间数据科学工具书的官方随书代码与在线开源读本，方便日常速查。</p>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
 
 </details>
 
-<p>整理个人常翻的<strong>深度学习、空间数据科学、Python&#x2F;R 与通用编程</strong>经典工具书及官方随书代码入口。</p>
+
+<ul>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
+</ul>
 <span id="more"></span>
 
-<hr>
-<h2 id="一、深度学习与机器学习"><a href="#一、深度学习与机器学习" class="headerlink" title="一、深度学习与机器学习"></a>一、深度学习与机器学习</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《深度学习入门：基于 Python 的理论与实现》</strong>（斋藤康毅）</td>
-<td>零框架手写反向传播与 CNN，原理透彻</td>
-<td><a href="https://www.ituring.com.cn/book/1921">图灵社区</a> · <a href="https://github.com/oreilly-japan/deep-learning-from-scratch">GitHub 源码</a></td>
-</tr>
-<tr>
-<td><strong>《动手学深度学习》（D2L）</strong>（李沐等）</td>
-<td>PyTorch 实战与理论并重，全书开源可运行</td>
-<td><a href="https://zh.d2l.ai/">中文在线版</a> · <a href="https://github.com/d2l-ai/d2l-zh">GitHub</a></td>
-</tr>
-<tr>
-<td><strong>《Python 机器学习》（Raschka）</strong></td>
-<td>Scikit-learn 与 PyTorch 工程范式清晰</td>
-<td><a href="https://github.com/rasbt/machine-learning-book">GitHub 源码</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h2 id="二、空间分析、GIS-与数据科学"><a href="#二、空间分析、GIS-与数据科学" class="headerlink" title="二、空间分析、GIS 与数据科学"></a>二、空间分析、GIS 与数据科学</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《Geocomputation with R》</strong>（Lovelace 等）</td>
-<td>现代 R 语言空间分析（<code>sf</code> &#x2F; <code>terra</code> &#x2F; <code>tmap</code>）权威开源书</td>
-<td><a href="https://r.geocompx.org/">在线阅读</a> · <a href="https://github.com/geocompx/geocompr">GitHub</a></td>
-</tr>
-<tr>
-<td><strong>《Geocomputation with Python》</strong></td>
-<td><code>GeoPandas</code> &#x2F; <code>rasterio</code> &#x2F; <code>xarray</code> 空间计算体系</td>
-<td><a href="https://py.geocompx.org/">在线阅读</a></td>
-</tr>
-<tr>
-<td><strong>《Python Data Science Handbook》</strong>（Jake VanderPlas）</td>
-<td>NumPy &#x2F; Pandas &#x2F; Matplotlib &#x2F; Scikit-learn 经典案头书</td>
-<td><a href="https://jakevdp.github.io/PythonDataScienceHandbook/">在线阅读</a></td>
-</tr>
-<tr>
-<td><strong>《R for Data Science (2e)》</strong>（Hadley Wickham）</td>
-<td>Tidyverse 数据整理与可视化标准教程</td>
-<td><a href="https://r4ds.hadley.nz/">在线阅读</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h2 id="三、编程语言与软件工程"><a href="#三、编程语言与软件工程" class="headerlink" title="三、编程语言与软件工程"></a>三、编程语言与软件工程</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《Java 核心技术 卷 I》</strong>（Cay S. Horstmann）</td>
-<td>Java 语言与标准库经典参考书</td>
-<td><a href="https://horstmann.com/corejava/">作者官方代码页</a></td>
-</tr>
-<tr>
-<td><strong>《Fluent Python（流畅的 Python）》</strong></td>
-<td>深入理解 Python 数据模型、迭代器与异步机制</td>
-<td><a href="https://github.com/fluentpython/example-code-2e">GitHub 源码</a></td>
-</tr>
-<tr>
-<td><strong>《Pro Git》</strong>（Scott Chacon）</td>
-<td>Git 原理与分支协作最全免费官方书</td>
-<td><a href="https://git-scm.com/book/zh/v2">中文在线版</a></td>
-</tr>
-</tbody></table>
-<hr>
-<div align="center">
-  <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/code/06043813878.jpg?x-oss-process=style/moon" alt="工具书与代码整理" />
-</div>
+
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
 ]]></content>
       <categories>
-        <category>资料分享</category>
-        <category>书籍代码</category>
+        <category>Ubuntu</category>
+        <category>Shell</category>
       </categories>
       <tags>
-        <tag>资料分享</tag>
-        <tag>书籍代码</tag>
-        <tag>书单</tag>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
       </tags>
   </entry>
   <entry>

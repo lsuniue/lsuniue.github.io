@@ -402,18 +402,28 @@
 </noscript>
 <!-- Sidebar-Aligned Persistent APlayer (Pjax-exempt, aligned under left sidebar, never hidden by TOC) -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
-<div id="global-aplayer-dock"><div id="global-aplayer"></div></div>
+<div id="global-aplayer-dock">
+  <button type="button" id="aplayer-mobile-fab" title="展开音乐播放器" aria-label="展开音乐播放器">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+  </button>
+  <div id="global-aplayer"></div>
+</div>
 <script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
 <script>
 (function () {
   var dock = document.getElementById('global-aplayer-dock');
+  var fab = document.getElementById('aplayer-mobile-fab');
+  var userExpandedMobile = false;
+
   function syncDockPosition() {
     if (!dock) return;
     if (window.innerWidth < 992) {
       dock.style.left = '';
       dock.style.width = '';
+      if (!userExpandedMobile) dock.classList.add('is-collapsed');
       return;
     }
+    dock.classList.remove('is-collapsed');
     var col = document.querySelector('.column') || document.querySelector('header.header');
     if (col) {
       var rect = col.getBoundingClientRect();
@@ -422,6 +432,12 @@
         dock.style.width = Math.round(rect.width) + 'px';
       }
     }
+  }
+  if (fab && dock) {
+    fab.addEventListener('click', function () {
+      userExpandedMobile = true;
+      dock.classList.remove('is-collapsed');
+    });
   }
   syncDockPosition();
   window.addEventListener('resize', syncDockPosition);
@@ -445,10 +461,10 @@
     listMaxHeight: '190px',
     audio: [
       {
-        name: 'Life is A Struggle',
-        artist: '宋岳庭',
-        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/Life%27s%20A%20Struggle.mp3',
-        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/Life%27s%20A%20Struggle.jpg'
+        name: 'それがあなたの幸せとしても',
+        artist: 'rairu',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/rairu%20-%20%E3%81%9D%E3%82%8C%E3%81%8C%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%A8%E3%81%97%E3%81%A6%E3%82%82.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2029.JPG'
       },
       {
         name: '最美的期待',
@@ -457,27 +473,27 @@
         cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2034.JPG'
       },
       {
-        name: 'Vi To',
-        artist: 'Medina',
-        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/Medina%20-%20Vi%20To.mp3',
-        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2027.JPG'
-      },
-      {
         name: "I Don't Know",
         artist: '王诗安',
         url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/%E7%8E%8B%E8%AF%97%E5%AE%89%20-%20I%20Don%27t%20Know%20.mp3',
         cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2033.JPG'
       },
       {
-        name: 'それがあなたの幸せとしても',
-        artist: 'rairu',
-        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/rairu%20-%20%E3%81%9D%E3%82%8C%E3%81%8C%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%A8%E3%81%97%E3%81%A6%E3%82%82.mp3',
-        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2029.JPG'
+        name: 'Vi To',
+        artist: 'Medina',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/Medina%20-%20Vi%20To.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2027.JPG'
       }
     ]
   });
 
-  // Inject quick Prev / Next track buttons into .aplayer-info (immune to .aplayer-music overflow)
+  if (dock && window.__isaiahAPlayer) {
+    window.__isaiahAPlayer.on('play', function () { dock.classList.add('is-playing'); });
+    window.__isaiahAPlayer.on('pause', function () { dock.classList.remove('is-playing'); });
+    window.__isaiahAPlayer.on('ended', function () { dock.classList.remove('is-playing'); });
+  }
+
+  // Inject quick Prev / Next / Collapse buttons into .aplayer-info (immune to .aplayer-music overflow)
   var infoBox = container.querySelector('.aplayer-info');
   if (infoBox && !infoBox.querySelector('.aplayer-skip-btns')) {
     var skipWrap = document.createElement('span');
@@ -486,16 +502,22 @@
       '<button type="button" class="aplayer-skip-btn" data-act="prev" title="上一首" aria-label="上一首">' +
       '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>' +
       '<button type="button" class="aplayer-skip-btn" data-act="next" title="下一首" aria-label="下一首">' +
-      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>';
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>' +
+      '<button type="button" class="aplayer-skip-btn aplayer-collapse-btn" data-act="collapse" title="收起播放器" aria-label="收起播放器">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></button>';
     infoBox.appendChild(skipWrap);
     skipWrap.addEventListener('click', function (e) {
       var btn = e.target.closest('.aplayer-skip-btn');
       if (!btn || !window.__isaiahAPlayer) return;
       e.stopPropagation();
-      if (btn.getAttribute('data-act') === 'prev') {
+      var act = btn.getAttribute('data-act');
+      if (act === 'prev') {
         window.__isaiahAPlayer.skipBack();
-      } else {
+      } else if (act === 'next') {
         window.__isaiahAPlayer.skipForward();
+      } else if (act === 'collapse' && dock) {
+        userExpandedMobile = false;
+        dock.classList.add('is-collapsed');
       }
     });
   }

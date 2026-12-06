@@ -101,7 +101,9 @@
 
   var baseMode = detectBaseMode();
   var currentState = baseMode;
-  var docked = localStorage.getItem(STORAGE_DOCK) === '1';
+  var savedDock = localStorage.getItem(STORAGE_DOCK);
+  var isNarrowViewport = function () { return window.innerWidth < 992; };
+  var docked = savedDock !== null ? savedDock === '1' : isNarrowViewport();
   var engine = localStorage.getItem(STORAGE_ENGINE) === 'live2d' ? 'live2d' : 'sprite';
   var musicPlaying = false;
   var bubbleTimer = null;
@@ -153,10 +155,10 @@
     }, IDLE_SLEEP_MS);
   }
 
-  function applyDock(nextDock) {
+  function applyDock(nextDock, persist) {
     docked = nextDock;
     root.classList.toggle('is-docked', docked);
-    localStorage.setItem(STORAGE_DOCK, docked ? '1' : '0');
+    if (persist !== false) localStorage.setItem(STORAGE_DOCK, docked ? '1' : '0');
     btnDock.textContent = docked ? '探头' : '收起';
     resetIdleTimer();
   }
@@ -310,10 +312,10 @@
       musicPlaying = true;
       clearTimeout(idleTimer);
       if (engine === 'sprite') {
-        if (docked) applyDock(false);
+        if (docked && !isNarrowViewport()) applyDock(false);
         var cur = ap.list && ap.list.audios && ap.list.audios[ap.list.index];
         var title = cur ? '《' + cur.name + '》' : '音乐';
-        applyState('music', currentState !== 'music', '戴上耳机陪你听 ' + title + ' 🎧🎵');
+        applyState('music', currentState !== 'music', docked ? '' : ('戴上耳机陪你听 ' + title + ' 🎧🎵'));
       }
     });
     var onStop = function () {
@@ -421,8 +423,13 @@
     window.addEventListener(ev, resetIdleTimer, { passive: true });
   });
 
-  // Boot initial state
-  applyDock(docked);
+  // Boot initial state (do not overwrite desktop dock preference on automatic narrow-screen docking)
+  applyDock(docked, false);
+  window.addEventListener('resize', function () {
+    if (localStorage.getItem(STORAGE_DOCK) === null) {
+      applyDock(isNarrowViewport(), false);
+    }
+  });
   if (engine === 'live2d') {
     loadLive2DEngine();
   } else {
