@@ -176,61 +176,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Introduction to Use Python in Arcgis</title>
-    <url>/posts/ebfecfce/</url>
-    <content><![CDATA[<ul>
-<li>Python窗口</li>
-<li>执行工具</li>
-<li>设置环境变量</li>
-<li>创建工作流</li>
-<li>自定义工具箱</li>
-<li>自定义窗口</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
-<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
-<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
-
-<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
-<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
-<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
-<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
-<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
-<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
-<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
-<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
-<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
-</blockquote>
-<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
-<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>Arcgis</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>Arcgis</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Introduction to Spatial Analysis in R</title>
     <url>/posts/c7753c6c/</url>
     <content><![CDATA[<ul>
@@ -308,6 +253,61 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to Use Python in Arcgis</title>
+    <url>/posts/ebfecfce/</url>
+    <content><![CDATA[<ul>
+<li>Python窗口</li>
+<li>执行工具</li>
+<li>设置环境变量</li>
+<li>创建工作流</li>
+<li>自定义工具箱</li>
+<li>自定义窗口</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
+<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
+<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
+
+<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
+<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
+<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
+<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
+<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
+<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
+<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
+<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
+<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
+</blockquote>
+<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
+<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>Arcgis</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -420,78 +420,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Spatial Visualization with tmap</title>
-    <url>/posts/1fdf3f4a/</url>
-    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
-<ul>
-<li>tmap简介</li>
-<li>并排地图</li>
-<li>构建底图</li>
-<li>其他功能</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
-</blockquote>
-<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
-
-<blockquote>
-<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
-</blockquote>
-<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>先转换为字符型变量，再转化为数值型变量。</p>
-</blockquote>
-<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
-
-<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
-
-<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
-<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
-</blockquote>
-<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
-
-<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
-<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>tmap</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>tmap</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Creating and Manipulating Spatial Data</title>
     <url>/posts/365c6061/</url>
     <content><![CDATA[<p>除了可视化和访问之外，GIS还必须能够创建和修改空间数据。 R的空间包为处理和创建空间数据提供了非常广泛和强大的功能套件。<br>复制、联结&#x2F;剪裁是GIS的基础操作，因此在本节中我们将探讨如何在R中进行这些操作。<br>首先，我们将非空间数据加入到空间数据中，以便映射。 最后，我们将介绍空间连接，从而基于空间位置组合来自两个空间对象的信息。</p>
@@ -599,6 +527,78 @@
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
         <tag>readOGR</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Spatial Visualization with tmap</title>
+    <url>/posts/1fdf3f4a/</url>
+    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
+<ul>
+<li>tmap简介</li>
+<li>并排地图</li>
+<li>构建底图</li>
+<li>其他功能</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
+</blockquote>
+<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
+
+<blockquote>
+<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
+</blockquote>
+<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>先转换为字符型变量，再转化为数值型变量。</p>
+</blockquote>
+<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
+
+<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
+
+<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
+<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
+</blockquote>
+<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
+
+<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
+<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>tmap</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>tmap</tag>
       </tags>
   </entry>
   <entry>
@@ -798,6 +798,30 @@
       </tags>
   </entry>
   <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -910,30 +934,6 @@
       <tags>
         <tag>Git</tag>
         <tag>Github</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
       </tags>
   </entry>
   <entry>
@@ -1201,6 +1201,72 @@
       </tags>
   </entry>
   <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Crawler</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
+</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>pyc</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Python基础(一)</title>
     <url>/posts/8d804583/</url>
     <content><![CDATA[<ul>
@@ -1383,72 +1449,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
-</ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
-
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>pyc</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>pyc</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Machine Learning 核心原理与 XGBoost 深度解析</title>
     <url>/posts/c5317df1/</url>
     <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
@@ -1601,113 +1601,6 @@
       <tags>
         <tag>Ubuntu</tag>
         <tag>Shell命令</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>工具书与随书代码整理</title>
-    <url>/posts/527ffd1b/</url>
-    <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
-</summary>
-<p>保留 2020 年原始发布时间，重新整理了经典编程、深度学习与空间数据科学工具书的官方随书代码与在线开源读本，方便日常速查。</p>
-
-</details>
-
-<p>整理个人常翻的<strong>深度学习、空间数据科学、Python&#x2F;R 与通用编程</strong>经典工具书及官方随书代码入口。</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="一、深度学习与机器学习"><a href="#一、深度学习与机器学习" class="headerlink" title="一、深度学习与机器学习"></a>一、深度学习与机器学习</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《深度学习入门：基于 Python 的理论与实现》</strong>（斋藤康毅）</td>
-<td>零框架手写反向传播与 CNN，原理透彻</td>
-<td><a href="https://www.ituring.com.cn/book/1921">图灵社区</a> · <a href="https://github.com/oreilly-japan/deep-learning-from-scratch">GitHub 源码</a></td>
-</tr>
-<tr>
-<td><strong>《动手学深度学习》（D2L）</strong>（李沐等）</td>
-<td>PyTorch 实战与理论并重，全书开源可运行</td>
-<td><a href="https://zh.d2l.ai/">中文在线版</a> · <a href="https://github.com/d2l-ai/d2l-zh">GitHub</a></td>
-</tr>
-<tr>
-<td><strong>《Python 机器学习》（Raschka）</strong></td>
-<td>Scikit-learn 与 PyTorch 工程范式清晰</td>
-<td><a href="https://github.com/rasbt/machine-learning-book">GitHub 源码</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h2 id="二、空间分析、GIS-与数据科学"><a href="#二、空间分析、GIS-与数据科学" class="headerlink" title="二、空间分析、GIS 与数据科学"></a>二、空间分析、GIS 与数据科学</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《Geocomputation with R》</strong>（Lovelace 等）</td>
-<td>现代 R 语言空间分析（<code>sf</code> &#x2F; <code>terra</code> &#x2F; <code>tmap</code>）权威开源书</td>
-<td><a href="https://r.geocompx.org/">在线阅读</a> · <a href="https://github.com/geocompx/geocompr">GitHub</a></td>
-</tr>
-<tr>
-<td><strong>《Geocomputation with Python》</strong></td>
-<td><code>GeoPandas</code> &#x2F; <code>rasterio</code> &#x2F; <code>xarray</code> 空间计算体系</td>
-<td><a href="https://py.geocompx.org/">在线阅读</a></td>
-</tr>
-<tr>
-<td><strong>《Python Data Science Handbook》</strong>（Jake VanderPlas）</td>
-<td>NumPy &#x2F; Pandas &#x2F; Matplotlib &#x2F; Scikit-learn 经典案头书</td>
-<td><a href="https://jakevdp.github.io/PythonDataScienceHandbook/">在线阅读</a></td>
-</tr>
-<tr>
-<td><strong>《R for Data Science (2e)》</strong>（Hadley Wickham）</td>
-<td>Tidyverse 数据整理与可视化标准教程</td>
-<td><a href="https://r4ds.hadley.nz/">在线阅读</a></td>
-</tr>
-</tbody></table>
-<hr>
-<h2 id="三、编程语言与软件工程"><a href="#三、编程语言与软件工程" class="headerlink" title="三、编程语言与软件工程"></a>三、编程语言与软件工程</h2><table>
-<thead>
-<tr>
-<th>书名</th>
-<th>亮点说明</th>
-<th>官方页面 &#x2F; 随书代码</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>《Java 核心技术 卷 I》</strong>（Cay S. Horstmann）</td>
-<td>Java 语言与标准库经典参考书</td>
-<td><a href="https://horstmann.com/corejava/">作者官方代码页</a></td>
-</tr>
-<tr>
-<td><strong>《Fluent Python（流畅的 Python）》</strong></td>
-<td>深入理解 Python 数据模型、迭代器与异步机制</td>
-<td><a href="https://github.com/fluentpython/example-code-2e">GitHub 源码</a></td>
-</tr>
-<tr>
-<td><strong>《Pro Git》</strong>（Scott Chacon）</td>
-<td>Git 原理与分支协作最全免费官方书</td>
-<td><a href="https://git-scm.com/book/zh/v2">中文在线版</a></td>
-</tr>
-</tbody></table>
-<hr>
-<div align="center">
-  <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/code/06043813878.jpg?x-oss-process=style/moon" alt="工具书与代码整理" />
-</div>
-]]></content>
-      <categories>
-        <category>资料分享</category>
-        <category>书籍代码</category>
-      </categories>
-      <tags>
-        <tag>资料分享</tag>
-        <tag>书籍代码</tag>
-        <tag>书单</tag>
       </tags>
   </entry>
   <entry>
@@ -2524,42 +2417,110 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
+    <title>工具书与随书代码整理</title>
+    <url>/posts/527ffd1b/</url>
+    <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
+</summary>
+<p>保留 2020 年原始发布时间，重新整理了经典编程、深度学习与空间数据科学工具书的官方随书代码与在线开源读本，方便日常速查。</p>
+
+</details>
+
+<p>整理个人常翻的<strong>深度学习、空间数据科学、Python&#x2F;R 与通用编程</strong>经典工具书及官方随书代码入口。</p>
 <span id="more"></span>
 
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
 <hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+<h2 id="一、深度学习与机器学习"><a href="#一、深度学习与机器学习" class="headerlink" title="一、深度学习与机器学习"></a>一、深度学习与机器学习</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《深度学习入门：基于 Python 的理论与实现》</strong>（斋藤康毅）</td>
+<td>零框架手写反向传播与 CNN，原理透彻</td>
+<td><a href="https://www.ituring.com.cn/book/1921">图灵社区</a> · <a href="https://github.com/oreilly-japan/deep-learning-from-scratch">GitHub 源码</a></td>
+</tr>
+<tr>
+<td><strong>《动手学深度学习》（D2L）</strong>（李沐等）</td>
+<td>PyTorch 实战与理论并重，全书开源可运行</td>
+<td><a href="https://zh.d2l.ai/">中文在线版</a> · <a href="https://github.com/d2l-ai/d2l-zh">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>《Python 机器学习》（Raschka）</strong></td>
+<td>Scikit-learn 与 PyTorch 工程范式清晰</td>
+<td><a href="https://github.com/rasbt/machine-learning-book">GitHub 源码</a></td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="二、空间分析、GIS-与数据科学"><a href="#二、空间分析、GIS-与数据科学" class="headerlink" title="二、空间分析、GIS 与数据科学"></a>二、空间分析、GIS 与数据科学</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《Geocomputation with R》</strong>（Lovelace 等）</td>
+<td>现代 R 语言空间分析（<code>sf</code> &#x2F; <code>terra</code> &#x2F; <code>tmap</code>）权威开源书</td>
+<td><a href="https://r.geocompx.org/">在线阅读</a> · <a href="https://github.com/geocompx/geocompr">GitHub</a></td>
+</tr>
+<tr>
+<td><strong>《Geocomputation with Python》</strong></td>
+<td><code>GeoPandas</code> &#x2F; <code>rasterio</code> &#x2F; <code>xarray</code> 空间计算体系</td>
+<td><a href="https://py.geocompx.org/">在线阅读</a></td>
+</tr>
+<tr>
+<td><strong>《Python Data Science Handbook》</strong>（Jake VanderPlas）</td>
+<td>NumPy &#x2F; Pandas &#x2F; Matplotlib &#x2F; Scikit-learn 经典案头书</td>
+<td><a href="https://jakevdp.github.io/PythonDataScienceHandbook/">在线阅读</a></td>
+</tr>
+<tr>
+<td><strong>《R for Data Science (2e)》</strong>（Hadley Wickham）</td>
+<td>Tidyverse 数据整理与可视化标准教程</td>
+<td><a href="https://r4ds.hadley.nz/">在线阅读</a></td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="三、编程语言与软件工程"><a href="#三、编程语言与软件工程" class="headerlink" title="三、编程语言与软件工程"></a>三、编程语言与软件工程</h2><table>
+<thead>
+<tr>
+<th>书名</th>
+<th>亮点说明</th>
+<th>官方页面 &#x2F; 随书代码</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>《Java 核心技术 卷 I》</strong>（Cay S. Horstmann）</td>
+<td>Java 语言与标准库经典参考书</td>
+<td><a href="https://horstmann.com/corejava/">作者官方代码页</a></td>
+</tr>
+<tr>
+<td><strong>《Fluent Python（流畅的 Python）》</strong></td>
+<td>深入理解 Python 数据模型、迭代器与异步机制</td>
+<td><a href="https://github.com/fluentpython/example-code-2e">GitHub 源码</a></td>
+</tr>
+<tr>
+<td><strong>《Pro Git》</strong>（Scott Chacon）</td>
+<td>Git 原理与分支协作最全免费官方书</td>
+<td><a href="https://git-scm.com/book/zh/v2">中文在线版</a></td>
+</tr>
+</tbody></table>
+<hr>
+<div align="center">
+  <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/code/06043813878.jpg?x-oss-process=style/moon" alt="工具书与代码整理" />
 </div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
 ]]></content>
       <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
+        <category>资料分享</category>
+        <category>书籍代码</category>
       </categories>
       <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
+        <tag>资料分享</tag>
+        <tag>书籍代码</tag>
+        <tag>书单</tag>
       </tags>
   </entry>
   <entry>
@@ -2709,6 +2670,45 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
