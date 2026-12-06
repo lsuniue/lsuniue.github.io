@@ -1421,14 +1421,14 @@
 <li>pyc</li>
 <li>py</li>
 </ul>
-<p><strong>py</strong>文件被误删，通过Anacanda下的<strong>pyc</strong>文件<strong>反编译</strong>出py文件</p>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
 <span id="more"></span>
 
 <hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>, <kbd>Enter</kbd>打开命令行，执行以下以下命令：</p>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
 <figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
 
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标pyc文件的文件夹下，执行以下任一命令之一：</p>
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
 <figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
 
 <p>或</p>
