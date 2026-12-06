@@ -1463,8 +1463,8 @@
 <hr>
 <h2 id="一、机器学习的核心三要素"><a href="#一、机器学习的核心三要素" class="headerlink" title="一、机器学习的核心三要素"></a>一、机器学习的核心三要素</h2><p>从统计学习视角看，绝大多数机器学习方法都可以统一拆解为：<strong>模型（Model） + 策略（Strategy） + 算法（Algorithm）</strong>。</p>
 <ol>
-<li><strong>模型（假设空间）</strong>：定义输入特征 $x \in \mathbb{R}^d$ 到目标 $y$ 的映射家族 $\mathcal{F} &#x3D; {f(x; \theta)}$，例如线性模型、决策树、神经网络。</li>
-<li><strong>策略（损失与正则）</strong>：最小化结构风险（经验风险 + 复杂度惩罚）：<br>$$\min_{\theta} ; \frac{1}{n}\sum_{i&#x3D;1}^{n} L\big(y_i, f(x_i; \theta)\big) + \Omega(\theta)$$</li>
+<li><strong>模型（假设空间）</strong>：定义输入特征 $x \in \mathbb{R}^d$ 到目标 $y$ 的映射家族 $\mathcal{F} &#x3D; \lbrace f(x; \theta) \rbrace$，例如线性模型、决策树、神经网络。</li>
+<li><strong>策略（损失与正则）</strong>：最小化结构风险（经验风险 + 复杂度惩罚）：<br>$$\min_{\theta} \frac{1}{n}\sum_{i&#x3D;1}^{n} L\big(y_i, f(x_i; \theta)\big) + \Omega(\theta)$$</li>
 <li><strong>算法（数值优化）</strong>：求解最优参数 $\theta^*$ 的方法，如梯度下降（SGD&#x2F;Adam）、牛顿法或函数空间中的前向分步加法（Boosting）。</li>
 </ol>
 <h3 id="偏差-方差权衡（Bias–Variance-Tradeoff）"><a href="#偏差-方差权衡（Bias–Variance-Tradeoff）" class="headerlink" title="偏差-方差权衡（Bias–Variance Tradeoff）"></a>偏差-方差权衡（Bias–Variance Tradeoff）</h3><ul>
