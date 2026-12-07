@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #41371d;
+    background: #ed21fe;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3773,11 +3773,8 @@ mjx-container svg,
 }
 #waline .wl-panel {
   border-radius: 10px;
+  overflow: hidden;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
-}
-#waline .wl-panel:focus-within {
-  border-color: rgba(230,126,34,0.55);
-  box-shadow: 0 0 0 3px rgba(230,126,34,0.1);
 }
 #waline .wl-header {
   display: flex;
@@ -3788,10 +3785,13 @@ mjx-container svg,
   border-radius: 10px 10px 0 0;
 }
 #waline .wl-header-item {
+  display: flex;
+  align-items: center;
   background: #fff;
   border: 1px solid rgba(0,0,0,0.09);
   border-radius: 7px;
-  padding: 2px 8px;
+  padding: 0 8px;
+  min-height: 36px;
   transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
 #waline .wl-header-item:focus-within {
@@ -3799,15 +3799,27 @@ mjx-container svg,
   box-shadow: 0 0 0 2px rgba(230,126,34,0.14);
 }
 #waline .wl-header label {
+  display: inline-flex;
+  align-items: center;
   font-size: 0.78rem;
   font-weight: 500;
   color: #525866;
   white-space: nowrap;
-  padding: 0 4px 0 2px;
+  padding: 0 6px 0 2px;
+  line-height: 1;
 }
 #waline .wl-header input {
   font-size: 0.84rem;
   padding: 6px 4px;
+  background: transparent !important;
+  box-shadow: none !important;
+  line-height: 1.4;
+}
+#waline .wl-header input:focus {
+  background: transparent !important;
+}
+#waline .wl-editor:focus {
+  background: transparent !important;
 }
 @media (max-width: 640px) {
   #waline .wl-header {

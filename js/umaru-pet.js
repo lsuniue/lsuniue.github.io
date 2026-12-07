@@ -2,7 +2,7 @@
   if (window.__umaruPetMounted) return;
   window.__umaruPetMounted = true;
 
-  var STORAGE_BASE = 'isaiah_pet_base';     // 'elegant' | 'chibi'
+  var STORAGE_BASE = 'isaiah_pet_base_v2';  // 'chibi' (default) | 'elegant'
   var STORAGE_DOCK = 'isaiah_pet_dock';     // '0' | '1'
   var STORAGE_ENGINE = 'isaiah_pet_engine'; // 'sprite' | 'live2d'
   var IDLE_SLEEP_MS = 45000;
@@ -56,9 +56,7 @@
   function detectBaseMode() {
     var saved = localStorage.getItem(STORAGE_BASE);
     if (saved === 'elegant' || saved === 'chibi') return saved;
-    var hour = new Date().getHours();
-    var isDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    return (isDark || hour >= 22 || hour < 6) ? 'chibi' : 'elegant';
+    return 'chibi';
   }
 
   function isPostPage() {
@@ -452,7 +450,7 @@
         say(
           currentState === 'read'
             ? '戴上眼镜陪你精读这篇文章 📖✨'
-            : (baseMode === 'chibi' ? '晚上好～仓鼠斗篷模式已就绪！🥤' : '欢迎来到 Isaiah 的博客 ✨'),
+            : (baseMode === 'chibi' ? '欢迎来到 Isaiah 的博客～仓鼠斗篷模式已就绪！🥤' : '欢迎来到 Isaiah 的博客 ✨'),
           4000
         );
       }, 900);
