@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #65827e;
+    background: #ff2953;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3764,6 +3764,72 @@ mjx-container svg,
   user-select: none;
   transform: translate(-50%, -50%);
   animation: diy-heart-float 0.92s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
+}
+.footer .footer-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 0 4px;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.footer .copyright {
+  order: 1;
+  font-size: 0.86rem;
+  color: #525866;
+  letter-spacing: 0.02em;
+}
+.footer .copyright .author {
+  color: #2f3542;
+  font-weight: 500;
+}
+.footer .wordcount {
+  order: 2;
+  font-size: 0.78rem;
+  color: #8c93a0;
+  line-height: 1.45;
+}
+.footer .busuanzi-count {
+  order: 3;
+  font-size: 0.78rem;
+  color: #8c93a0;
+  line-height: 1.45;
+}
+.footer .wordcount .post-meta-item-icon,
+.footer .busuanzi-count .post-meta-item-icon {
+  color: #a0a7b4;
+  margin-right: 4px;
+}
+.footer .beian {
+  order: 4;
+  margin-top: 2px;
+  font-size: 0.74rem;
+  color: #9ca3af;
+  letter-spacing: 0.03em;
+}
+.footer .beian a {
+  color: inherit !important;
+  border-bottom: none !important;
+  text-decoration: none !important;
+  transition: color 0.18s ease;
+}
+.footer .beian a:hover {
+  color: #e67e22 !important;
+}
+@media (prefers-color-scheme: dark) {
+  .footer .copyright {
+    color: #94a3b8;
+  }
+  .footer .copyright .author {
+    color: #e2e8f0;
+  }
+  .footer .wordcount,
+  .footer .busuanzi-count {
+    color: #64748b;
+  }
+  .footer .beian {
+    color: #64748b;
+  }
 }
 .footer .with-love {
   display: inline-block;
