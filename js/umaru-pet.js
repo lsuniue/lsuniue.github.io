@@ -8,12 +8,52 @@
   var IDLE_SLEEP_MS = 45000;
 
   var SPRITES = {
-    elegant: '/images/pet/pet-elegant.png',
+    elegant: '/images/pet/pet-elegant-uniform.png',
     read: '/images/pet/pet-read.png',
     chibi: '/images/pet/pet-chibi.png',
     music: '/images/pet/pet-music.png',
     sleep: '/images/pet/pet-sleep.png'
   };
+
+  // Multi-outfit wardrobe for Elegant mode (uniform wink / weekend sky-blue dress / cardigan crepe / scholarly read)
+  var ELEGANT_OUTFITS = [
+    {
+      state: 'elegant',
+      src: '/images/pet/pet-elegant-uniform.png',
+      quotes: [
+        '早安～完美优等生土间埋闪亮登场！😉✌️',
+        '今天的校服红领结也很精神呢，点我可以换穿搭哦 ✨',
+        '完美模式运行中：绝不能让人发现我私下喝可乐的样子……'
+      ]
+    },
+    {
+      state: 'elegant',
+      src: '/images/pet/pet-elegant-casual.png',
+      quotes: [
+        '周末换上天蓝连衣裙，带上小仓鼠包和奶茶逛博客啦 🧋✨',
+        '今天也要优雅地写代码和读论文呀～点我还能再换装！',
+        '试试右下角的「Live2D」按钮，还能切到会转眼的动态小埋！'
+      ]
+    },
+    {
+      state: 'elegant',
+      src: '/images/pet/pet-elegant.png',
+      quotes: [
+        '下午茶时间！草莓奶油可丽饼配好文章最棒啦 🍓✨',
+        '点「变干物妹」或播放左侧音乐，解锁仓鼠斗篷与耳机形态哦～'
+      ]
+    },
+    {
+      state: 'read',
+      src: '/images/pet/pet-read.png',
+      quotes: [
+        '戴上眼镜认真读文章模式开启 📖✨',
+        '这篇笔记干货满满，慢慢消化哦～',
+        '学霸小埋陪你一起精读长文！'
+      ]
+    }
+  ];
+  var elegantOutfitIdx = 0;
 
   var QUOTES = {
     elegant: [
@@ -145,11 +185,18 @@
     return baseMode;
   }
 
-  function applyState(nextState, withPoof, customText) {
+  function applyState(nextState, withPoof, customText, customSrc) {
     currentState = nextState;
     root.setAttribute('data-mode', nextState);
     if (withPoof) triggerPoof();
-    sprite.src = SPRITES[nextState] || SPRITES.elegant;
+    if (customSrc) {
+      sprite.src = customSrc;
+    } else if (nextState === 'elegant') {
+      var curOutfit = ELEGANT_OUTFITS[elegantOutfitIdx % 3];
+      sprite.src = curOutfit.src;
+    } else {
+      sprite.src = SPRITES[nextState] || SPRITES.elegant;
+    }
     btnMode.textContent = baseMode === 'elegant' ? '变干物妹' : '变优雅态';
     if (customText) say(customText, 4000);
   }
@@ -437,10 +484,11 @@
       applyState(resolveRestingState(), true, '唔哇！被你叫醒啦，继续陪你看博客 ✨');
       return;
     }
-    // Clicking in elegant/read cycles gracefully between elegant & read
-    if (!musicPlaying && baseMode === 'elegant' && Math.random() < 0.45) {
-      var alt = currentState === 'read' ? 'elegant' : 'read';
-      applyState(alt, false, pick(QUOTES[alt]));
+    // Clicking in elegant/read cycles smoothly across all 4 outfits & expressions
+    if (!musicPlaying && baseMode === 'elegant') {
+      elegantOutfitIdx = (elegantOutfitIdx + 1) % ELEGANT_OUTFITS.length;
+      var nextOutfit = ELEGANT_OUTFITS[elegantOutfitIdx];
+      applyState(nextOutfit.state, true, pick(nextOutfit.quotes), nextOutfit.src);
       return;
     }
     say(pick(QUOTES[currentState] || QUOTES[baseMode]), 3800);
@@ -451,12 +499,22 @@
     if (docked) applyDock(false);
     baseMode = baseMode === 'elegant' ? 'chibi' : 'elegant';
     try { sessionStorage.setItem(STORAGE_BASE, baseMode); } catch (_) {}
-    var target = musicPlaying ? 'music' : resolveRestingState();
-    applyState(
-      target,
-      true,
-      baseMode === 'chibi' ? '砰！切换 Q 版仓鼠干物妹形态！🥤' : '叮～切换优雅完美学霸形态！✨'
-    );
+    if (baseMode === 'elegant' && !musicPlaying) {
+      if (isPostPage()) {
+        elegantOutfitIdx = 3;
+        applyState('read', true, '叮～切换优雅学霸形态！点我可以换 4 套不同穿搭哦 ✨', SPRITES.read);
+      } else {
+        var outfit = ELEGANT_OUTFITS[elegantOutfitIdx % 3];
+        applyState('elegant', true, pick(outfit.quotes), outfit.src);
+      }
+    } else {
+      var target = musicPlaying ? 'music' : resolveRestingState();
+      applyState(
+        target,
+        true,
+        baseMode === 'chibi' ? '砰！切换 Q 版仓鼠干物妹形态！🥤' : '叮～切换优雅完美学霸形态！✨'
+      );
+    }
     resetIdleTimer();
   });
 
