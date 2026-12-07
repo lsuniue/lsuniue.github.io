@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ffff93;
+    background: #82c12f;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3765,21 +3765,42 @@ mjx-container svg,
   transform: translate(-50%, -50%);
   animation: diy-heart-float 0.92s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
 }
-:root {
+#waline {
   --waline-theme-color: #e67e22;
   --waline-active-color: #d35400;
   --waline-font-size: 0.94rem;
+  --waline-border-color: rgba(0,0,0,0.09);
+}
+#waline .wl-panel {
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+#waline .wl-panel:focus-within {
+  border-color: rgba(230,126,34,0.55);
+  box-shadow: 0 0 0 3px rgba(230,126,34,0.1);
+}
+#waline .wl-rss,
+#waline .wl-power {
+  display: none !important;
+}
+#waline .wl-meta-head {
+  padding-bottom: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  #waline {
+    --waline-border-color: rgba(255,255,255,0.12);
+  }
 }
 .waline-card {
   margin-top: 14px;
-  padding: 22px 26px;
+  padding: 22px 26px 14px;
   background: var(--content-bg-color, #fff);
   border-radius: var(--card-radius) !important;
   box-shadow: 0 4px 18px rgba(0,0,0,0.05) !important;
 }
 @media (max-width: 767px) {
   .waline-card {
-    padding: 16px 14px;
+    padding: 16px 14px 10px;
   }
 }
 .footer .footer-inner {
