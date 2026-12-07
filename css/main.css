@@ -1484,7 +1484,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ff326e;
+    background: #3cebbd;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -1888,10 +1888,16 @@ pre code {
   width: 100%;
 }
 .with-love {
-  color: #e67e22;
+  color: #ff5c7c;
   display: inline-block;
   margin: 0 5px;
   animation: icon-animate 1.33s ease-in-out infinite;
+}
+.busuanzi-count #busuanzi_container_site_uv {
+  display: none;
+}
+.busuanzi-count #busuanzi_container_site_pv {
+  display: none;
 }
 @keyframes icon-animate {
   0%, 100% {
@@ -2306,6 +2312,9 @@ pre code {
 .post-meta-break {
   flex-basis: 100%;
   height: 0;
+}
+#busuanzi_container_page_pv {
+  display: none;
 }
 .post-nav {
   border-top: 1px solid #eee;
@@ -3646,6 +3655,11 @@ mjx-container svg,
   transform: translate(-50%, -50%);
   animation: diy-heart-float 0.92s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
 }
+.footer .with-love {
+  display: inline-block;
+  margin: 0 5px;
+  animation: footer-heart-beat 1.35s ease-in-out infinite, footer-heart-rainbow 6s linear infinite !important;
+}
 @keyframes umaru-music-sway {
   0%, 100% {
     transform: translateY(0) rotate(-3deg);
@@ -3701,6 +3715,43 @@ mjx-container svg,
   100% {
     opacity: 0;
     transform: scale(1.55);
+  }
+}
+@keyframes footer-heart-beat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.26);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.22);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+@keyframes footer-heart-rainbow {
+  0% {
+    color: #ff4d6d;
+  }
+  20% {
+    color: #ff8c42;
+  }
+  40% {
+    color: #f5b700;
+  }
+  60% {
+    color: #2ec4b6;
+  }
+  80% {
+    color: #7c6cf6;
+  }
+  100% {
+    color: #ff4d6d;
   }
 }
 @keyframes diy-heart-float {
