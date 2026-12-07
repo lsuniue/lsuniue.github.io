@@ -8,21 +8,22 @@
   var IDLE_SLEEP_MS = 45000;
 
   var SPRITES = {
-    elegant: '/images/pet/pet-elegant-uniform.png',
+    elegant: '/images/pet/pet-elegant-hug.png',
     read: '/images/pet/pet-read.png',
     chibi: '/images/pet/pet-chibi.png',
+    himouto: '/images/pet/pet-himouto-tall.png',
     music: '/images/pet/pet-music.png',
     sleep: '/images/pet/pet-sleep.png'
   };
 
-  // Multi-outfit wardrobe for Elegant mode (uniform wink / weekend sky-blue dress / cardigan crepe / scholarly read)
+  // Multi-outfit wardrobe for Elegant mode (zero-overlap: burgundy uniform hug / sky-blue dress / wink uniform / autumn cardigan read)
   var ELEGANT_OUTFITS = [
     {
       state: 'elegant',
-      src: '/images/pet/pet-elegant-uniform.png',
+      src: '/images/pet/pet-elegant-hug.png',
       quotes: [
-        '早安～完美优等生土间埋闪亮登场！😉✌️',
-        '今天的校服红领结也很精神呢，点我可以换穿搭哦 ✨',
+        '早安～完美优等生土间埋上线！怀里这个小家伙可不是我哦 😉🥤',
+        '酒红校服 + 怀抱迷你干物妹，点我可以换 4 套不同穿搭哦 ✨',
         '完美模式运行中：绝不能让人发现我私下喝可乐的样子……'
       ]
     },
@@ -31,25 +32,25 @@
       src: '/images/pet/pet-elegant-casual.png',
       quotes: [
         '周末换上天蓝连衣裙，带上小仓鼠包和奶茶逛博客啦 🧋✨',
-        '今天也要优雅地写代码和读论文呀～点我还能再换装！',
+        '今天也要优雅地写代码和读论文呀～点我继续换装！',
         '试试右下角的「Live2D」按钮，还能切到会转眼的动态小埋！'
       ]
     },
     {
       state: 'elegant',
-      src: '/images/pet/pet-elegant.png',
+      src: '/images/pet/pet-elegant-uniform.png',
       quotes: [
-        '下午茶时间！草莓奶油可丽饼配好文章最棒啦 🍓✨',
-        '点「变干物妹」或播放左侧音乐，解锁仓鼠斗篷与耳机形态哦～'
+        'Wink ✌️ 元气满满！点「变干物妹」或播放左侧音乐解锁隐藏形态～',
+        '今天的夏装校服红领结也很精神呢 ✨'
       ]
     },
     {
       state: 'read',
       src: '/images/pet/pet-read.png',
       quotes: [
-        '戴上眼镜认真读文章模式开启 📖✨',
+        '换上秋日粉开衫与金丝眼镜，认真精读长文模式开启 📖✨',
         '这篇笔记干货满满，慢慢消化哦～',
-        '学霸小埋陪你一起精读长文！'
+        '学霸小埋陪你一起精读好文章！'
       ]
     }
   ];
@@ -70,8 +71,13 @@
     chibi: [
       '砰！回家披上仓鼠斗篷，可乐薯片启动！🥤🍟',
       'Wi-Fi、可乐、薯片、写博客——这就是天堂！',
-      '嘘～现在是摸鱼充电时间，滚来滚去～',
+      '嘘～点我还能切换「大号干物女」居家斗篷态哦～',
       '点一下左侧播放器，我立刻戴耳机陪你听歌 🎧'
+    ],
+    himouto: [
+      '耶！换上落地仓鼠斗篷 + 居家裤，冰可乐在手天下我有！🥤✨',
+      '大号干物女模式全开～在家就是要这样舒舒服服躺平看博客！',
+      '再点我可以变回两头身 Q 版仓鼠小埋哦 🐹'
     ],
     music: [
       '戴上大耳机摇摆～这首歌好好听 🎧🎵',
@@ -484,11 +490,17 @@
       applyState(resolveRestingState(), true, '唔哇！被你叫醒啦，继续陪你看博客 ✨');
       return;
     }
-    // Clicking in elegant/read cycles smoothly across all 4 outfits & expressions
+    // Clicking in elegant/read cycles smoothly across all 4 distinct outfits & expressions
     if (!musicPlaying && baseMode === 'elegant') {
       elegantOutfitIdx = (elegantOutfitIdx + 1) % ELEGANT_OUTFITS.length;
       var nextOutfit = ELEGANT_OUTFITS[elegantOutfitIdx];
       applyState(nextOutfit.state, true, pick(nextOutfit.quotes), nextOutfit.src);
+      return;
+    }
+    // Clicking in chibi/himouto toggles playfully between Q-chibi & tall home-cloak himouto
+    if (!musicPlaying && baseMode === 'chibi') {
+      var nextLazy = currentState === 'himouto' ? 'chibi' : 'himouto';
+      applyState(nextLazy, true, pick(QUOTES[nextLazy]));
       return;
     }
     say(pick(QUOTES[currentState] || QUOTES[baseMode]), 3800);
@@ -526,7 +538,8 @@
     stage.classList.add('is-hopping');
     baseMode = 'chibi';
     try { sessionStorage.setItem(STORAGE_BASE, 'chibi'); } catch (_) {}
-    applyState('chibi', currentState !== 'chibi', pick(QUOTES.cola));
+    var colaTarget = currentState === 'chibi' ? 'himouto' : 'chibi';
+    applyState(colaTarget, true, pick(QUOTES.cola));
     resetIdleTimer();
   });
 
