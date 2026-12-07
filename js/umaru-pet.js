@@ -225,7 +225,57 @@
               icon: 'icon-like',
               title: '投喂可乐 🥤',
               onClick: function (oml2d) {
-                oml2d.tipsMessage('咕嘟咕嘟——冰可乐 + 薯片，满血复活！🥤🍟', 3500, 10);
+                oml2d.tipsMessage(pick(QUOTES.cola), 3600, 10);
+              }
+            },
+            {
+              id: 'Music',
+              icon: 'icon-switch',
+              title: '联动听歌 / 切下一首 🎵',
+              onClick: function (oml2d) {
+                var ap = window.__isaiahAPlayer;
+                if (!ap) {
+                  oml2d.tipsMessage('左下角播放器还在热身中，稍后再点我哦 🎵', 3000, 10);
+                  return;
+                }
+                if (ap.audio && ap.audio.paused) {
+                  ap.play();
+                  var cur0 = ap.list && ap.list.audios && ap.list.audios[ap.list.index];
+                  oml2d.tipsMessage('开播啦～正在听《' + (cur0 ? cur0.name : '音乐') + '》🎧🎵', 3800, 10);
+                } else {
+                  ap.skipForward();
+                  var cur1 = ap.list && ap.list.audios && ap.list.audios[ap.list.index];
+                  oml2d.tipsMessage('切歌成功！现在陪你听《' + (cur1 ? cur1.name : '下一首') + '》🎶', 3800, 10);
+                }
+              }
+            },
+            {
+              id: 'RandomPost',
+              icon: 'icon-about',
+              title: '随缘逛一篇好文 🎲',
+              onClick: function (oml2d) {
+                var featured = [
+                  { title: 'Machine Learning 核心原理与 XGBoost', url: '/posts/c5317df1/' },
+                  { title: 'Spatial Visualization with ggplot2', url: '/posts/bc13a62d/' },
+                  { title: 'Spatial autocorrelation', url: '/posts/5f35651b/' },
+                  { title: '如果“苏格拉底”会说话', url: '/posts/dbf3ad77/' },
+                  { title: '理性的崛起！哲学家们都干了些什么', url: '/posts/f0183ead/' },
+                  { title: '佛祖都说了些什么', url: '/posts/405d7bc9/' },
+                  { title: '快速阅读术 · 读书笔记', url: '/posts/e2aac7d3/' },
+                  { title: '工具书与随书代码整理', url: '/posts/527ffd1b/' },
+                  { title: '使用 LaTeX 制作个人简历', url: '/posts/35c4a57b/' }
+                ];
+                var curPath = window.location.pathname;
+                var pool = featured.filter(function (item) { return item.url !== curPath; });
+                var target = pick(pool.length ? pool : featured);
+                oml2d.tipsMessage('随缘传送门开启 → 《' + target.title + '》✨', 3200, 10);
+                setTimeout(function () {
+                  if (window.pjax && typeof window.pjax.loadUrl === 'function') {
+                    window.pjax.loadUrl(target.url);
+                  } else {
+                    window.location.href = target.url;
+                  }
+                }, 450);
               }
             }
           ]
