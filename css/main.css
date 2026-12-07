@@ -1484,7 +1484,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #cb957d;
+    background: #ff326e;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -1891,6 +1891,7 @@ pre code {
   color: #e67e22;
   display: inline-block;
   margin: 0 5px;
+  animation: icon-animate 1.33s ease-in-out infinite;
 }
 @keyframes icon-animate {
   0%, 100% {
@@ -3365,8 +3366,49 @@ mjx-container svg,
 #umaru-pet-root.is-docked {
   transform: translateX(104px);
 }
+#umaru-pet-root.is-docked .umaru-controls {
+  opacity: 0;
+  pointer-events: none;
+}
 #umaru-pet-root.is-docked:hover {
   transform: translateX(78px);
+}
+.umaru-dock-tab {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 24px;
+  padding: 7px 2px;
+  border: 1px solid rgba(230,126,34,0.34);
+  border-right: none;
+  border-radius: 10px 0 0 10px;
+  background: rgba(255,255,255,0.9);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #d35400;
+  box-shadow: -2px 2px 10px rgba(0,0,0,0.08);
+  cursor: pointer;
+  line-height: 1.15;
+  font-size: 11px;
+  font-weight: 600;
+  transition: width 0.18s ease, background 0.18s ease;
+}
+.umaru-dock-tab .umaru-dock-icon {
+  font-size: 11px;
+  line-height: 1;
+}
+.umaru-dock-tab .umaru-dock-label {
+  writing-mode: vertical-rl;
+  letter-spacing: 1px;
+}
+@media (prefers-color-scheme: dark) {
+  .umaru-dock-tab {
+    background: rgba(36,38,43,0.9);
+    color: #f39c12;
+    border-color: rgba(243,156,18,0.42);
+  }
 }
 .umaru-bubble {
   max-width: 204px;
@@ -3523,21 +3565,86 @@ mjx-container svg,
 }
 @media (max-width: 991px) {
   #umaru-pet-root {
-    right: 6px;
-    bottom: 74px;
-    transform: scale(0.7);
+    right: 8px;
+    bottom: 78px;
+    z-index: 985;
+    transform: scale(0.76);
     transform-origin: bottom right;
   }
+  #umaru-pet-root .umaru-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: flex-end;
+    max-width: 176px;
+  }
   #umaru-pet-root.is-docked {
-    bottom: 14px;
-    right: 0;
-    opacity: 0.72;
-    transform: scale(0.65) translateX(132px);
+    right: 0 !important;
+    bottom: 148px !important;
+    z-index: 980 !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
   #umaru-pet-root.is-docked:hover {
-    opacity: 0.95;
-    transform: scale(0.65) translateX(96px);
+    transform: none !important;
   }
+  #umaru-pet-root.is-docked .umaru-stage,
+  #umaru-pet-root.is-docked .umaru-controls,
+  #umaru-pet-root.is-docked .umaru-bubble {
+    display: none !important;
+  }
+  #umaru-pet-root.is-docked .umaru-dock-tab {
+    display: flex;
+  }
+}
+.passage-end-tag {
+  margin: 34px 0 12px;
+  text-align: center;
+  color: var(--text-color, #666);
+  opacity: 0.56;
+  font-size: 0.88rem;
+  letter-spacing: 0.04em;
+  user-select: none;
+}
+.out-img-topic {
+  margin: 14px 0 6px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.out-img-topic a {
+  display: block;
+  border-bottom: none !important;
+}
+.out-img-topic img.img-topic {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 0 !important;
+  transition: transform 0.35s ease;
+}
+.out-img-topic a:hover img.img-topic {
+  transform: scale(1.015);
+}
+.site-author-avatar-link {
+  display: inline-block;
+  border-bottom: none !important;
+  line-height: 0;
+}
+.site-author-avatar-link:hover .site-author-image {
+  transform: scale(1.04);
+  transition: transform 0.2s ease;
+}
+.diy-click-heart {
+  position: fixed;
+  z-index: 99999;
+  font-size: 16px;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  transform: translate(-50%, -50%);
+  animation: diy-heart-float 0.92s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
 }
 @keyframes umaru-music-sway {
   0%, 100% {
@@ -3594,5 +3701,19 @@ mjx-container svg,
   100% {
     opacity: 0;
     transform: scale(1.55);
+  }
+}
+@keyframes diy-heart-float {
+  0% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(0.75);
+  }
+  25% {
+    opacity: 1;
+    transform: translate(-50%, -85%) scale(1.18);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -260%) scale(0.9);
   }
 }

@@ -68,6 +68,10 @@
   var root = document.createElement('div');
   root.id = 'umaru-pet-root';
   root.innerHTML = [
+    '<button class="umaru-dock-tab" id="umaru-dock-tab" type="button" title="唤醒小埋" aria-label="唤醒小埋">',
+    '  <span class="umaru-dock-icon">✨</span>',
+    '  <span class="umaru-dock-label">小埋</span>',
+    '</button>',
     '<div class="umaru-bubble" id="umaru-bubble"></div>',
     '<div class="umaru-stage" id="umaru-stage" title="点击互动 / 唤醒小埋">',
     '  <div class="umaru-puff" id="umaru-puff"></div>',
@@ -91,6 +95,7 @@
   document.body.appendChild(backPill);
 
   var bubble = document.getElementById('umaru-bubble');
+  var dockTab = document.getElementById('umaru-dock-tab');
   var stage = document.getElementById('umaru-stage');
   var puff = document.getElementById('umaru-puff');
   var sprite = document.getElementById('umaru-sprite');
@@ -385,9 +390,17 @@
     switchToSpriteEngine();
   });
 
+  if (dockTab) {
+    dockTab.addEventListener('click', function (e) {
+      e.stopPropagation();
+      applyDock(false, !isNarrowViewport());
+      say('嘿咻～我又探头出来啦！', 2800);
+    });
+  }
+
   btnDock.addEventListener('click', function (e) {
     e.stopPropagation();
-    applyDock(!docked);
+    applyDock(!docked, !isNarrowViewport());
   });
 
   // React to OS dark-mode switches automatically

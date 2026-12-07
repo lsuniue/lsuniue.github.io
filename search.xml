@@ -134,6 +134,48 @@
       </tags>
   </entry>
   <entry>
+    <title>中科院城环所毕业论文Latex模板</title>
+    <url>/posts/58f43728/</url>
+    <content><![CDATA[<ul>
+<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
+<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
+<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
+<li><p>英文封面中的“By”改为小写“by”</p>
+</li>
+<li><p>图目录 &#x2F; 表目录名称修改</p>
+</li>
+<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
+</li>
+<li><p>增加了经费支持页面及使用说明</p>
+</li>
+<li><p>删去了参考文献中作者名字之间的空格</p>
+</li>
+</ul>
+<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
+<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
+<p>原标题使用：(标题从1, 2, 3开始)</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+
+<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
+<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+
+
+]]></content>
+      <categories>
+        <category>IUE</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>IUE</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Introduction to Use Python in Arcgis</title>
     <url>/posts/ebfecfce/</url>
     <content><![CDATA[<ul>
@@ -560,48 +602,6 @@
       </tags>
   </entry>
   <entry>
-    <title>中科院城环所毕业论文Latex模板</title>
-    <url>/posts/58f43728/</url>
-    <content><![CDATA[<ul>
-<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
-<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
-<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
-<li><p>英文封面中的“By”改为小写“by”</p>
-</li>
-<li><p>图目录 &#x2F; 表目录名称修改</p>
-</li>
-<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
-</li>
-<li><p>增加了经费支持页面及使用说明</p>
-</li>
-<li><p>删去了参考文献中作者名字之间的空格</p>
-</li>
-</ul>
-<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
-<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
-<p>原标题使用：(标题从1, 2, 3开始)</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
-
-<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
-<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
-
-
-]]></content>
-      <categories>
-        <category>IUE</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>Latex</tag>
-        <tag>IUE</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Spatial Visualization with ggplot2</title>
     <url>/posts/bc13a62d/</url>
     <content><![CDATA[<p><a href="http://docs.ggplot2.org/current/">ggplot2</a>的精髓在于<strong>图层叠加</strong>，并且它的默认参数可以实现良好的可视化效果。<a href="https://github.com/dkahle/ggmap">ggmap</a>是基于ggplot2包的图形语法。</p>
@@ -672,227 +672,6 @@
         <tag>RStudio</tag>
         <tag>ggplot2</tag>
         <tag>ggmap</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
-
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Excel</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Java Web Learning Notes</title>
-    <url>/posts/1689a8fa/</url>
-    <content><![CDATA[<ul>
-<li>超链接与图片标记</li>
-<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
-<li>JavaScript</li>
-<li><abbr title="Java Server Pages">JSP</abbr></li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
-<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
-<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
-<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
-<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
-</ul>
-<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
-<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
-<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
-</ul>
-<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
-<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>Java代码注释:</strong></li>
-</ul>
-<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
-</li>
-<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
-<ul>
-<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Front-end</category>
-        <category>Java Web</category>
-      </categories>
-      <tags>
-        <tag>Front-end</tag>
-        <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Git Demo</title>
-    <url>/posts/5e12d2fa/</url>
-    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
-<ul>
-<li>Installation Git For Windows</li>
-<li>Installation Text Editor</li>
-<li>The Git Commands</li>
-<li>Use Git with Github</li>
-<li>Create a New Repository Locally</li>
-<li>Add Git to an Existing Project</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
-<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
-<blockquote>
-<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
-</blockquote>
-<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
-<p>You have installed it right.</p>
-<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
-<ul>
-<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
-<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
-<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
-</ul>
-<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
-<blockquote>
-<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
-</blockquote>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
-<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
-<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
-
-<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
-<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
-<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
-
-<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
-<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
-<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
-
-
-<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
-
-<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
-<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
-<ul>
-<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
-<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
-</ul>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
-
-<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
-
-<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
-<ul>
-<li>Repository contains files, history, config managed by Git.</li>
-<li>Three States of Git:<ul>
-<li>Working directory</li>
-<li>Staging area - pre-commit holding area  </li>
-<li>Commit - Git Repository(history)</li>
-</ul>
-</li>
-<li>Remote repository(Github)</li>
-<li>Master branch</li>
-</ul>
-<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
-<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
-
-<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
-<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
-
-<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<p>remove the local repository:</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
-
-<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
-<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Git</category>
-        <category>Github</category>
-      </categories>
-      <tags>
-        <tag>Git</tag>
-        <tag>Github</tag>
       </tags>
   </entry>
   <entry>
@@ -1019,6 +798,227 @@
       </tags>
   </entry>
   <entry>
+    <title>Git Demo</title>
+    <url>/posts/5e12d2fa/</url>
+    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
+<ul>
+<li>Installation Git For Windows</li>
+<li>Installation Text Editor</li>
+<li>The Git Commands</li>
+<li>Use Git with Github</li>
+<li>Create a New Repository Locally</li>
+<li>Add Git to an Existing Project</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
+<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
+<blockquote>
+<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
+</blockquote>
+<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
+<p>You have installed it right.</p>
+<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
+<ul>
+<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
+<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
+<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
+</ul>
+<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
+<blockquote>
+<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
+</blockquote>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
+<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
+<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
+
+<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
+<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
+<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
+
+<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
+<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
+<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
+
+
+<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
+
+<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
+<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
+<ul>
+<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
+<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
+</ul>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
+
+<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
+
+<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
+<ul>
+<li>Repository contains files, history, config managed by Git.</li>
+<li>Three States of Git:<ul>
+<li>Working directory</li>
+<li>Staging area - pre-commit holding area  </li>
+<li>Commit - Git Repository(history)</li>
+</ul>
+</li>
+<li>Remote repository(Github)</li>
+<li>Master branch</li>
+</ul>
+<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
+<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
+
+<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
+<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
+
+<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<p>remove the local repository:</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
+
+<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
+<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Git</category>
+        <category>Github</category>
+      </categories>
+      <tags>
+        <tag>Git</tag>
+        <tag>Github</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Java Web Learning Notes</title>
+    <url>/posts/1689a8fa/</url>
+    <content><![CDATA[<ul>
+<li>超链接与图片标记</li>
+<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
+<li>JavaScript</li>
+<li><abbr title="Java Server Pages">JSP</abbr></li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
+<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
+<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
+<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
+<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
+</ul>
+<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
+<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
+<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
+</ul>
+<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
+<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>Java代码注释:</strong></li>
+</ul>
+<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
+</li>
+<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
+<ul>
+<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Front-end</category>
+        <category>Java Web</category>
+      </categories>
+      <tags>
+        <tag>Front-end</tag>
+        <tag>Java Web</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Introduction to W3C and the Web</title>
     <url>/posts/91411631/</url>
     <content><![CDATA[<ul>
@@ -1084,35 +1084,6 @@
       </categories>
       <tags>
         <tag>W3C</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Impact Factors of Academic Journals in Remote Sensing</title>
-    <url>/posts/455d75bb/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Impact Factors</li>
-<li>Journals in Remote Sensing</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
-<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
-]]></content>
-      <categories>
-        <category>Paper</category>
-        <category>Remote Sensing</category>
-      </categories>
-      <tags>
-        <tag>Remote Sensing</tag>
-        <tag>Impact Factors</tag>
       </tags>
   </entry>
   <entry>
@@ -1383,38 +1354,63 @@
       </tags>
   </entry>
   <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
+    <title>Impact Factors of Academic Journals in Remote Sensing</title>
+    <url>/posts/455d75bb/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Impact Factors</li>
+<li>Journals in Remote Sensing</li>
 </ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
 <span id="more"></span>
 
 <hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
-
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
+<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
+<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
 ]]></content>
       <categories>
+        <category>Paper</category>
+        <category>Remote Sensing</category>
+      </categories>
+      <tags>
+        <tag>Remote Sensing</tag>
+        <tag>Impact Factors</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
         <category>Python</category>
-        <category>pyc</category>
+        <category>Crawler</category>
       </categories>
       <tags>
         <tag>Python</tag>
-        <tag>pyc</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -1625,34 +1621,58 @@
       </tags>
   </entry>
   <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
 </summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
 
 </details>
 
 
 <ul>
-<li>selenium</li>
-<li>chromedriver</li>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
 </ul>
 <span id="more"></span>
 
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
 
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
+]]></content>
       <categories>
-        <category>Python</category>
-        <category>Crawler</category>
+        <category>Ubuntu</category>
+        <category>Shell</category>
       </categories>
       <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
       </tags>
   </entry>
   <entry>
@@ -2095,6 +2115,212 @@
       </tags>
   </entry>
   <entry>
+    <title>如果“苏格拉底”会说话</title>
+    <url>/posts/dbf3ad77/</url>
+    <content><![CDATA[<ul>
+<li>哲学思考</li>
+<li>人物关系</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 下篇：理性的衰落！哲学家们都干了些什么...</title>
+    <url>/posts/1828c993/</url>
+    <content><![CDATA[<ul>
+<li>西方哲学史</li>
+<li>哲学家</li>
+<li>科学</li>
+</ul>
+<p>上篇最后的结论是： 追求个人幸福的最高境界，不是纵欲，而是内心的平静。<br>下篇又将得到什么呢？人生的终极意义真的存在吗？</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="第一章-傲慢与偏见"><a href="#第一章-傲慢与偏见" class="headerlink" title="第一章 傲慢与偏见"></a>第一章 傲慢与偏见</h2><blockquote>
+<p>黑格尔是形而上学的巅峰，他创造了一个史上最完备、最庞大的形而上学世界。黑格尔在生前就获得了巨大的声望。在他50岁的时候，黑格尔正在柏林大学当教授。不久以后，他将会出任柏林大学的校长，他的学说将被钦定为国家的官方学说。此时的他虽然还没有混到被举国崇拜的地步，可名气也已经很大了。</p>
+<p>然而，这时候突然有一个人站出来对黑格尔破口大骂，而且骂得超级狠。</p>
+<p>他说黑格尔是“一个平庸、无知、愚蠢、令人讨厌恶心的江湖骗子”。</p>
+<p>这人叫叔本华，没什么背景，也没正经工作，整天闲晃着。出过一两本哲学书。</p>
+</blockquote>
+<h2 id="第二章-悲观主义"><a href="#第二章-悲观主义" class="headerlink" title="第二章 悲观主义"></a>第二章 悲观主义</h2><blockquote>
+<p>因为满足不了欲望，人会痛苦。满足了欲望，人又会产生新的、更高的欲望，还是会痛苦。</p>
+<p>叔本华还引用一句法国谚语，说明人们无止境的欲望：“更好是好的敌人。</p>
+<p>叔本华说，没用。知识越多反而越痛苦。比如植物就没什么痛苦，而越高级的生物痛苦就越多。</p>
+<p>如果相信叔本华的理论，你会觉得，无论挣再多的钱、获取再高的社会地位，得到的仍旧是不能满足的欲望和空虚。这不比混吃等死好到哪去，反而还会因为追名逐利而放纵了自己的欲望，让自己更加痛苦。这么一想，也就没有什么生活压力了。</p>
+</blockquote>
+<h2 id="第三章-理性的危机"><a href="#第三章-理性的危机" class="headerlink" title="第三章 理性的危机"></a>第三章 理性的危机</h2><blockquote>
+<p>对于哲学史来说，叔本华最大的价值不在于悲观主义的世界观，而在于他暗示了一个巨大的危机——理性没落的危机。</p>
+<p>我们研究西方哲学一直到黑格尔这里，不难看出，哲学家们都在坚守着理性不放。没有理性，我们就谈不上怀疑，谈不上辩论，谈不上构建理论。然而在叔本华的理论里，最重要的东西是什么呢？</p>
+<p>是非理性的生命意志，比理性更本质、更重要。</p>
+</blockquote>
+<h2 id="第四章-瞧！这个人"><a href="#第四章-瞧！这个人" class="headerlink" title="第四章 瞧！这个人"></a>第四章 瞧！这个人</h2><img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/Philosophy/尼采1.jpg?x-oss-process=style/moon" alt="">
+
+<blockquote>
+<p>这个年轻人就是尼采。在莱比锡的旧书店里看到《作为意志和表象的世界》的时候，他才21岁。</p>
+<p>尼采回忆说，那天他无意间拿起《作为意志和表象的世界》，突然有一个声音在耳边响起：“拿起来吧，拿回去读吧！”</p>
+<p>于是他买下这本书跑回家读，很快就对叔本华的学说着了迷，甚至于崇拜叔本华本人，模仿叔本华那极有规律的生活。</p>
+</blockquote>
+<h2 id="第五章-钢铁之躯"><a href="#第五章-钢铁之躯" class="headerlink" title="第五章 钢铁之躯"></a>第五章 钢铁之躯</h2><blockquote>
+<p>尼采把人分成了强者和弱者。强者体现了权力意志，他们的特征是积极向上、勇于进取、勇于牺牲、善于创造。弱者相反，特点是胆小、保守、善妒、虚伪。</p>
+<p>尼采把道德分成了两种。<br>他谈的第一种道德是属于弱者的道德，尼采叫它奴隶道德（又叫“畜群道德”）。<br>表面的内容是同情、仁慈、谦卑、平等。其实本质上，是弱者为了掩盖自己对强者的恐惧、嫉妒和自私，借助奴隶道德去限制强者。</p>
+<p>尼采说：“迄今为止用来使人变得道德的一切手段都是不道德的。”</p>
+<p>尼采反对人人平等，这和法国大革命也有一定的关系。在法国大革命中，带着民主之名的雅</p>
+<p>各宾派进行了恐怖统治和血腥屠杀，这让很多欧洲思想家看到了“多数暴政”的危险。在尼采看来，最聪明、最有创造力的人在这个社会里是少数，庸人总是多数，而原始的民主模式总是要少数人听多数人的话，这就等于让少数的聪明人屈服于庸常的大多数。</p>
+</blockquote>
+<h2 id="第六章-被侮辱的与被损害的"><a href="#第六章-被侮辱的与被损害的" class="headerlink" title="第六章 被侮辱的与被损害的"></a>第六章 被侮辱的与被损害的</h2><blockquote>
+<p>叔本华讨厌黑格尔，尼采喜欢叔本华，也讨厌黑格尔。现在我们要讲的，是第三个讨厌黑格尔的人。他叫克尔凯郭尔（又译祈克果），差不多和叔本华一个时代，比尼采要大一辈。</p>
+</blockquote>
+<h2 id="第七章-科学新发现：理性的反击"><a href="#第七章-科学新发现：理性的反击" class="headerlink" title="第七章 科学新发现：理性的反击"></a>第七章 科学新发现：理性的反击</h2><blockquote>
+<p>康德的形而上学很厉害，可是叔本华说的似乎也有道理，控制我们生活的，似乎是不受抑制的欲望，而不是冷静的理性。尤其是第一次和第二次世界大战，世界到处都是癫狂、绝望与毁灭，这怎么能让人相信世界是在纯理性的形而上学的统治之下呢？这更像是控制不住的生命意志在到处肆虐吧！</p>
+</blockquote>
+<h2 id="第八章-人猿星球"><a href="#第八章-人猿星球" class="headerlink" title="第八章 人猿星球"></a>第八章 人猿星球</h2><blockquote>
+<p>历史上，有两次撼动人类最根本价值观的环球航行。大家都能想到，其中一次是麦哲伦的航行，它证明了地球是圆的。但很少有人知道另一次航行。</p>
+<p>它发生在1831年底，此时的东方，道光皇帝正开开心心地统治着他的大帝国，根本意识不到，还有九年，鸦片战争的第一枚炮弹就要落在中国的土地上了。在地球的另一边，一艘名为“小猎犬”号的英国军舰开始了它的第二次航行。这次航行意义之大，以至于在一百多年后，英国人把自己的火星登陆器命名为“小猎犬2”号。</p>
+<p>在“小猎犬”号上，有一个叫作达尔文的年轻人，他是个博物学家。</p>
+</blockquote>
+<h2 id="第九章-科学倒打一耙"><a href="#第九章-科学倒打一耙" class="headerlink" title="第九章 科学倒打一耙"></a>第九章 科学倒打一耙</h2><blockquote>
+<p>1826年，在俄罗斯的喀山，一位叫罗巴切夫斯基的数学家发表了一篇古怪的演讲。在严肃的学术会议上，他突然谈起什么平行线可以相交、三角形内角之和不等于180度等等古怪的定理</p>
+<p>在黎曼去世50年后，爱因斯坦创立了震惊世界的相对论。爱因斯坦证明，牛顿描述的世界不够准确，相对论才描述了世界的真实样子。<br>然而，爱因斯坦有物理理论却找不到数学工具来表达它。为此爱因斯坦苦苦思索了三年也没有结果，直到他的一位数学家朋友从旧纸堆中发现了黎曼的著作，并惊喜地发现，这理论能完美地表达相对论。</p>
+<p>从此，学术界才意识到，非欧几何学不是疯人的臆想，反倒能揭示世界的真相。</p>
+<p>我们知道，自然数包括奇数和偶数，偶数只是自然数的一部分。但是我们却可以认为偶数和全体自然数一样多！因为每提出一个自然数，都可以将它乘2，找到一个和它对应的偶数。按照这个方法，无论找到多少自然数，我们都能找到一样多的偶数。所以，“整体大于部分”的概念在无穷大的集合中是有问题的</p>
+<p>第一，光速是永恒不变的。我们在前进的自行车上打手电筒发出的光速，和我们站着不动打手电筒的光速一样。</p>
+<p>第二，说一个宇宙飞船接近光速，飞船之外的人去看这个飞船，会发现飞船的时间变慢了，长度也缩短了。然而飞船内部的人却没有感觉。</p>
+<p>广义相对论的意思是说，当空间中存在物质和能量的时候，空间就会受到影响而弯曲，质能越大，空间弯曲得越厉害。引力就是这种空间弯曲产生的。</p>
+<p>有一个非常形象的比喻。好比我们的空间是一张抻平的床单，当我们往上放一个木球的时候，床单会被压下去，那么木球周围其他更轻的小球就会滚向木球，看上去就好像小球被木球吸引了一样。假如放的是铅球呢，床单会被压得更严重，造成的空间扭曲更大，引力也就更大。</p>
+<p>相对论的发现也正好证明休谟怀疑论的正确。休谟说，无论我们过去看到多少重复发生的事件，我们也不能断言这事件</p>
+<p>在未来一定会再次发生。无论太阳升起过多少次，也不能肯定明天太阳一定会再次升起。当时很多人都觉得他是抬杠。</p>
+<p>可是在相对论出现之前，全世界范围内的各种科学实验、天文观测和机械生产，无数次证明了牛顿力学是正确的。可接下来的结果呢，有一天人们发现：哇咧，新的观测数据真的就出现例外了，真的就不符合预测了！这不就是休谟的预言吗？</p>
+<p>比如目前能观测到的最远距离好像是120亿光年。但光速是恒定的，120亿光年的意思就是说，来自那个地方的光得花120亿年才能照到地球上来。因此我们所看到的120亿光年远的宇宙，只能是它120亿年前的样子。后来它变成什么样子了，今天它是什么样子，因为它发出的光线还没到地球，我们就不知道了。</p>
+<p>物理学家们在研究量子的时候发现了一个奇怪的现象。物理学家观测一个电子，越是精确地确定其位置，就越无法确定它的动量；越是想更精确地测定它的动量，就越测量不到它的位置。这并不是因为科学家的观测技术不行，而是由严格的理论决定的。这个规律叫作“海森堡测不准原理”或者“海森堡不确定性原理”。</p>
+<p>还有电子的“波粒二象性”。从传统意义上说，电子不可能既是波又是粒子。然而科学家在实验中发现，电子既能显示波的特性，又能显示粒子的特性，关键看科学家们用什么方法去检测它。用一种方式观测就是波，用另一种方式观测就成了粒子了。</p>
+<p>在这个问题上，爱因斯坦扮演了顽固派的角色，试图用各种办法来驳倒测不准原理，爱因斯坦有一句名言：“上帝不掷骰子。”意思是说，世界不可能真正是随机的，一切都是确定的。</p>
+<p>哲学家们很早以前就意识到了人类认识能力的局限。比如休谟认为人类不可能了解因果律，康德认为人类认识不到物自体。这些科学新发现等于佐证了哲学家们的结论。</p>
+<p>我们再说点量子力学的其他影响。<br>那就是彻底打败机械论和决定论。这对于坚持人有自由意志的学者来说是一件好事。</p>
+<p>量子的运动状态充满了随机性。</p>
+<p>海森堡则是实实在在开发过原子弹，但是在战争中，他站在了纳粹一方。</p>
+<p>美国人专门组织了特种部队，抢在其他盟国之前搜捕德国的著名科学家。结果海森堡等人就这么被美国抓去了。不过美国也不能强迫人家投靠，打探够了情报就把海森堡放了。</p>
+</blockquote>
+<h2 id="第十章-寻欢作乐"><a href="#第十章-寻欢作乐" class="headerlink" title="第十章 寻欢作乐"></a>第十章 寻欢作乐</h2><blockquote>
+<p>科学虽然倒打了理性一耙，但这一耙还不是很厉害。我们可以承认理性在宏观和微观上都有局限，但这并不是说理性在现实生活中就没地位了。在日常生活里，我们不还在用牛顿定律嘛。</p>
+<p>时间进入20世纪，理性还没有被打倒，还有很多哲学家在为理性的尊严而奋斗。</p>
+<p>这次冲到前面的，是罗素老师。</p>
+<p>罗素高寿，活了98岁。他出生的时候是中国同治十一年，颐和园还没开始建。</p>
+</blockquote>
+<h2 id="第十一章-快乐王子"><a href="#第十一章-快乐王子" class="headerlink" title="第十一章 快乐王子"></a>第十一章 快乐王子</h2><blockquote>
+<p>说到逻辑实证主义，虽然罗素也是一位干将，但贡献最大的不是罗素，而是他的学生维特根斯坦。这兄弟可能很多人没听说过，但他的经历可比罗素猛多了。<br>如果我们按照现在的习惯，管罗素叫“高富帅”的话，那么维特根斯坦的正确称呼应该是：<br>高富富富富富富富富富富帅。</p>
+</blockquote>
+<h2 id="第十二章-逻辑实证主义"><a href="#第十二章-逻辑实证主义" class="headerlink" title="第十二章 逻辑实证主义"></a>第十二章 逻辑实证主义</h2><blockquote>
+<p>维特根斯坦说：“凡是可说的事情，都可以说清楚，凡是不可说的事情，我们必须保持沉默。”</p>
+</blockquote>
+<h2 id="第十三章-实用主义"><a href="#第十三章-实用主义" class="headerlink" title="第十三章 实用主义"></a>第十三章 实用主义</h2><blockquote>
+<p>实用主义则看重科学的实用性，看到科学家没哲学家那么多废话，在科学研究中什么理论好用就相信什么。实用主义者觉得，哲学也得像科学这样，不再说空话，不再讨论空泛的大问题，而是重视哲学的实用性。</p>
+</blockquote>
+<h2 id="第十四章-终结形而上学"><a href="#第十四章-终结形而上学" class="headerlink" title="第十四章 终结形而上学"></a>第十四章 终结形而上学</h2><blockquote>
+<p>这个理论叫作“概率真理”，说科学家不可能找到绝对真理，但起码能不断提高科学理论为真的概率。可惜的是，这个理论也有问题。<br>最经典的反驳是“亨普尔悖论”。<br>概率真理认为，我们多发现一只乌鸦是黑色的，就可以增加“所有的乌鸦都是黑色的”（设为命题A）为真的概率。<br>但是，“所有的乌鸦都是黑色的”这个命题的逆否命题为“所有不是黑色的东西都不是乌鸦”（设为命题B）。从逻辑上说，A和B这两个命题是等价的。那么按照概率真理观，每发现一个不是乌鸦且不是黑色的东西，就可以增加命题A为真的概率。</p>
+<p>更荒谬的是，当这个生物学家发现一个红杯子的时候，这个观测不仅增加了“所有的乌鸦都是黑色的”为真的概率，还增加了“所有的乌鸦都是白色的”为真的概率。</p>
+<p>好，现在轮到在理论上拯救科学、又终结形而上学的家伙上场了。</p>
+<p>他叫波普尔。</p>
+<p>第二年，波普尔就意识到，在中学里除了数学学科外，学其他的科目都是在浪费光阴。16岁的时候，他决定离开学校自学</p>
+<p>波普尔看出了其中的问题，提出了一个检验科学理论的重要标准：证伪。什么是科学理论，什么不是？其中关键的标准，是看这个理论有没有可以被证伪的可能。</p>
+<p>具体来说：科学理论必须能提出一个可供证伪的事实，假如这个事实一经验证，便承认该理论是错的。<br>如果暂时没有人能证明它是错的，那它暂时就是真的。<br>比如“所有的乌鸦都是黑色的”，这就是一个可证伪的命题。这等于说“只要你能找到一只不是黑色的乌鸦，就能说明这个命题是错的”。既然我们尚未找到不是黑色的乌鸦，那么到目前为止这个命题就是暂时正确的。</p>
+<p>换句话说，所有的科学理论都是一种假说，科学家没有办法证实任何一种科学理论。但是科学理论可以给别人提供验错的机会。</p>
+<p>证伪主义的科学观是，人类提出的各种科学理论有点像是基因突变，科学家们发散思维，想出各种充满想象力的假说。证伪就如同自然环境对基因的筛选，经不住证伪的假说都被淘汰，留下的都是经得住检验的，也就是暂时正确的科学理论。<br>那些留下来的理论，科学家们也在不断地尝试证伪，一旦证明是错的，就进行修改。这样科学理论就会越来越完善。这个试错、修改、完善的过程是无休止的，科学也因此会越来越接近真理。</p>
+<p>再看宗教，大部分宗教理论都是不可证伪的。如宗教说，“神灵存在，但是人类不可主动检测神”，我们无法设计出任何一个实验来证明不存在“一个人类不可主动检测的神”，因此这个命题无法证伪。</p>
+<p>这个命题不可证伪，所以这个问题毫无意义。</p>
+<p>假如你坚持“未经检验的道理不值得相信”，坚持苏格拉底的怀疑论，那么不可证伪的命题就等同于“没有意义的问题”。</p>
+<p>我们有的人可能会简单地以为，民主就是“大家一起投票，多数说了算”，就是“少数服从多数”。其实这种原始的民主制度有极大的缺陷，这个缺陷在雅典人判苏格拉底死刑、法国大革命的屠杀、希特勒被民众选上台等事件中已经暴露无遗，早就被现代社会抛弃了。</p>
+<p>我们常说“人民大众的意见最正确”，这句话对吗？在证伪主义看来，这话就有问题。因为证伪主义认为世上没有绝对真理，那怎么可能说某个意见“最正确”呢？就算全世界99%的人同意的一件事，也不能说这件事最正确。否则，布鲁诺时代就不用怀疑地心说了。</p>
+<p>形而上学的目的是找到终极真理。可是证伪主义却说：凡是终极真理，都是毫无意义的命题，不值一提。</p>
+<p>比如“运动是绝对的，静止是相对的，没有绝对静止的事物”，这就是一个典型的不可证伪的命题。要证伪这个命题，就要找到一个永远静止的事物，但是人不可能观测“永远”那么长的时间。</p>
+<p>再比如“物质不依赖意识存在，物质决定意识”这个命题，如何证伪呢？那就必须找出一个“不依赖物质存在的意识”。那么，能设计出一个实验来证明这一点吗？</p>
+</blockquote>
+<h2 id="第十五章-实用主义的科学"><a href="#第十五章-实用主义的科学" class="headerlink" title="第十五章 实用主义的科学"></a>第十五章 实用主义的科学</h2><blockquote>
+<p>我们生活的空间是弯曲的，我们随便摆放一块橡皮就可以改变空间的弯曲程度。我们坐了一趟汽车，表就和标准时间有了一点点偏差。</p>
+<p>当非欧几何出现的时候，人们意识到，欧氏几何不过是人们研究世界的一个工具而已，它被人们崇拜并不是因为它揭示了永恒不变的真理，仅仅是因为它是众多几何工具中最实用、最好用的一个。</p>
+</blockquote>
+<h2 id="第十六章-科学是什么"><a href="#第十六章-科学是什么" class="headerlink" title="第十六章 科学是什么"></a>第十六章 科学是什么</h2><blockquote>
+<p>科学坚持经验主义、坚持实用主义，并且完全开放，允许证伪、允许质疑，反对独断论。</p>
+</blockquote>
+<h2 id="第十七章-永恒的终结"><a href="#第十七章-永恒的终结" class="headerlink" title="第十七章 永恒的终结"></a>第十七章 永恒的终结</h2><blockquote>
+<p>形而上学走不通，形而上学的问题都没有答案。</p>
+<p>我们说过，形而上学的任务，是用理性思维去研究世界本质等“大问题”。<br>形而上学走不通，也就是说，理性不可能回答“世界的本质是什么” “有没有终极真理” “终极真理是什么” “人生的意义是什么”等大问题。硬要回答，答案一定是独断论的，或者在推理上有错误。</p>
+</blockquote>
+<h2 id="第十八章-存在与虚无"><a href="#第十八章-存在与虚无" class="headerlink" title="第十八章 存在与虚无"></a>第十八章 存在与虚无</h2><blockquote>
+<p>但是不难看出，在敌我分明的冷战时代，罗素大爷跟萨特能干出审判美国总统这种猛事，他们的胆识和社会责任心都是无愧于“知识分子”这个称号的。</p>
+<p>过去的哲学家们——如理性主义者，如康德——都相信存在着某种先验真理。这些真理先于人类存在，它们是世界的本质。这世上是先有的先验真理，然后才有了万物和人类，所以万物的本质先于万物的存在。</p>
+<p>萨特提醒我们，既然有选择的自由，就要承担选择的责任啊。而且萨特还强调，不能逃避选择，哪怕是什么都不选，你也是在选择，也要承担责任。</p>
+</blockquote>
+<h2 id="第十九章-西西弗的神话"><a href="#第十九章-西西弗的神话" class="headerlink" title="第十九章 西西弗的神话"></a>第十九章 西西弗的神话</h2><blockquote>
+<p>假如这个世界上有终极真理，那么就意味着在这个世界里有某种高于一切、比任何事物都重要的东西。那么人的存在就是有目的的，目的就是找到这个最最重要的真理，或者按照这个真理的指导来生活。<br>这就是形而上学下的人生意义。</p>
+<p>过去的形而上学家们，在相信自己发现了真理后，都认为人生是有目的的。比如宗教信徒认为，在教义的指导下生活就是人生目的；叔本华认为，对抗生命意志是人生目的；尼采认为，努力当超人是人生目的；黑格尔更是认为整个历史都是有目的的，个人的人生目的是去努力实现历史的目的。<br>可是，当形而上学不存在以后，这些目的就都不存在了。这世上没有终极真理，那就没有什么必须无条件为之奋斗的目的，那么，人到底为什么活着？人来到这个世上也不具备什么特别的目的。萨特就说，世间万物的存在都是偶然的。也就是说，稀里糊涂，没有任何理由，人类和世界就这么存在了。</p>
+<p>因为虚无主义告诉我们，人生没有意义，人生没有目的。人活着就是活着，没有任何的理由，没有任何值得我们做的事情。</p>
+<p>在生命最后的旅程里，自己的每一个行动似乎都增加了一层别样的意义。就像电影里演的那样，那些面对死亡的人对人生多了一层思考（这是对的），因此超越了平凡的人生，找到了很多更有意义的行为（这不一定）。</p>
+<p>加缪的名篇《西西弗的神话》里讲了一个希腊神话。说西西弗被众神惩罚，必须把一块巨石推上山顶。但是石头一到山顶，马上又自己滚下来。西西弗必须再次重复这苦役，一直到永远。<br>加缪用这个例子来说明我们生活的荒谬。人们的世俗生活就像工人每天重复着机械的工作、却不知道自己工作的意义何在一样。</p>
+</blockquote>
+<h2 id="第二十章-人生的意义"><a href="#第二十章-人生的意义" class="headerlink" title="第二十章 人生的意义"></a>第二十章 人生的意义</h2><blockquote>
+<p>对于客观经验领域，也就是对于我们能看得见、摸得着的物质世界，最好的研究方法是“基于经验主义和实用主义的、可证伪的理论”。</p>
+<p>我们问人生的意义是什么，其实就是在给自己的人生找一个目标，就是在问：“我为什么活着？”<br>这也就等于在问：“我为什么不立刻自杀？”<br>加缪说过：“真正严肃的哲学问题只有一个，那就是自杀。</p>
+<p>一个无神论者在面临死亡的巨大恐惧的时候，有时，求生的本能会让头脑拼命地给自己寻找活下去的理由。这个理由，也就是每个人的人生意义。</p>
+<p>有些和死神擦肩而过的人说，经过这一场磨难，自己大彻大悟，对人生有了更高层次的看法了。可是，我们每个人都知道自己早晚会死，为什么非要死到临头的时候才会大彻大悟呢？那就是因为绝大部分人平时从不愿意直面死亡，潜意识里认为自己可以永远逃避死亡。所以只有死到临头，才会开始反省人生。</p>
+<p>维特根斯坦在《逻辑哲学论》中说：“人生问题的解答在于对这个问题的消除。”</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
+</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>pyc</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>读书笔记 | 上篇：理性的崛起！哲学家们都干了些什么...</title>
     <url>/posts/f0183ead/</url>
     <content><![CDATA[<ul>
@@ -2298,229 +2524,42 @@
       </tags>
   </entry>
   <entry>
-    <title>如果“苏格拉底”会说话</title>
-    <url>/posts/dbf3ad77/</url>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
     <content><![CDATA[<ul>
-<li>哲学思考</li>
-<li>人物关系</li>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
 </ul>
 <span id="more"></span>
 
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
 <hr>
-<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
 ]]></content>
       <categories>
         <category>Reading Notes</category>
-        <category>Philosophy</category>
+        <category>Tips</category>
       </categories>
       <tags>
         <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>读书笔记 | 下篇：理性的衰落！哲学家们都干了些什么...</title>
-    <url>/posts/1828c993/</url>
-    <content><![CDATA[<ul>
-<li>西方哲学史</li>
-<li>哲学家</li>
-<li>科学</li>
-</ul>
-<p>上篇最后的结论是： 追求个人幸福的最高境界，不是纵欲，而是内心的平静。<br>下篇又将得到什么呢？人生的终极意义真的存在吗？</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="第一章-傲慢与偏见"><a href="#第一章-傲慢与偏见" class="headerlink" title="第一章 傲慢与偏见"></a>第一章 傲慢与偏见</h2><blockquote>
-<p>黑格尔是形而上学的巅峰，他创造了一个史上最完备、最庞大的形而上学世界。黑格尔在生前就获得了巨大的声望。在他50岁的时候，黑格尔正在柏林大学当教授。不久以后，他将会出任柏林大学的校长，他的学说将被钦定为国家的官方学说。此时的他虽然还没有混到被举国崇拜的地步，可名气也已经很大了。</p>
-<p>然而，这时候突然有一个人站出来对黑格尔破口大骂，而且骂得超级狠。</p>
-<p>他说黑格尔是“一个平庸、无知、愚蠢、令人讨厌恶心的江湖骗子”。</p>
-<p>这人叫叔本华，没什么背景，也没正经工作，整天闲晃着。出过一两本哲学书。</p>
-</blockquote>
-<h2 id="第二章-悲观主义"><a href="#第二章-悲观主义" class="headerlink" title="第二章 悲观主义"></a>第二章 悲观主义</h2><blockquote>
-<p>因为满足不了欲望，人会痛苦。满足了欲望，人又会产生新的、更高的欲望，还是会痛苦。</p>
-<p>叔本华还引用一句法国谚语，说明人们无止境的欲望：“更好是好的敌人。</p>
-<p>叔本华说，没用。知识越多反而越痛苦。比如植物就没什么痛苦，而越高级的生物痛苦就越多。</p>
-<p>如果相信叔本华的理论，你会觉得，无论挣再多的钱、获取再高的社会地位，得到的仍旧是不能满足的欲望和空虚。这不比混吃等死好到哪去，反而还会因为追名逐利而放纵了自己的欲望，让自己更加痛苦。这么一想，也就没有什么生活压力了。</p>
-</blockquote>
-<h2 id="第三章-理性的危机"><a href="#第三章-理性的危机" class="headerlink" title="第三章 理性的危机"></a>第三章 理性的危机</h2><blockquote>
-<p>对于哲学史来说，叔本华最大的价值不在于悲观主义的世界观，而在于他暗示了一个巨大的危机——理性没落的危机。</p>
-<p>我们研究西方哲学一直到黑格尔这里，不难看出，哲学家们都在坚守着理性不放。没有理性，我们就谈不上怀疑，谈不上辩论，谈不上构建理论。然而在叔本华的理论里，最重要的东西是什么呢？</p>
-<p>是非理性的生命意志，比理性更本质、更重要。</p>
-</blockquote>
-<h2 id="第四章-瞧！这个人"><a href="#第四章-瞧！这个人" class="headerlink" title="第四章 瞧！这个人"></a>第四章 瞧！这个人</h2><img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/Philosophy/尼采1.jpg?x-oss-process=style/moon" alt="">
-
-<blockquote>
-<p>这个年轻人就是尼采。在莱比锡的旧书店里看到《作为意志和表象的世界》的时候，他才21岁。</p>
-<p>尼采回忆说，那天他无意间拿起《作为意志和表象的世界》，突然有一个声音在耳边响起：“拿起来吧，拿回去读吧！”</p>
-<p>于是他买下这本书跑回家读，很快就对叔本华的学说着了迷，甚至于崇拜叔本华本人，模仿叔本华那极有规律的生活。</p>
-</blockquote>
-<h2 id="第五章-钢铁之躯"><a href="#第五章-钢铁之躯" class="headerlink" title="第五章 钢铁之躯"></a>第五章 钢铁之躯</h2><blockquote>
-<p>尼采把人分成了强者和弱者。强者体现了权力意志，他们的特征是积极向上、勇于进取、勇于牺牲、善于创造。弱者相反，特点是胆小、保守、善妒、虚伪。</p>
-<p>尼采把道德分成了两种。<br>他谈的第一种道德是属于弱者的道德，尼采叫它奴隶道德（又叫“畜群道德”）。<br>表面的内容是同情、仁慈、谦卑、平等。其实本质上，是弱者为了掩盖自己对强者的恐惧、嫉妒和自私，借助奴隶道德去限制强者。</p>
-<p>尼采说：“迄今为止用来使人变得道德的一切手段都是不道德的。”</p>
-<p>尼采反对人人平等，这和法国大革命也有一定的关系。在法国大革命中，带着民主之名的雅</p>
-<p>各宾派进行了恐怖统治和血腥屠杀，这让很多欧洲思想家看到了“多数暴政”的危险。在尼采看来，最聪明、最有创造力的人在这个社会里是少数，庸人总是多数，而原始的民主模式总是要少数人听多数人的话，这就等于让少数的聪明人屈服于庸常的大多数。</p>
-</blockquote>
-<h2 id="第六章-被侮辱的与被损害的"><a href="#第六章-被侮辱的与被损害的" class="headerlink" title="第六章 被侮辱的与被损害的"></a>第六章 被侮辱的与被损害的</h2><blockquote>
-<p>叔本华讨厌黑格尔，尼采喜欢叔本华，也讨厌黑格尔。现在我们要讲的，是第三个讨厌黑格尔的人。他叫克尔凯郭尔（又译祈克果），差不多和叔本华一个时代，比尼采要大一辈。</p>
-</blockquote>
-<h2 id="第七章-科学新发现：理性的反击"><a href="#第七章-科学新发现：理性的反击" class="headerlink" title="第七章 科学新发现：理性的反击"></a>第七章 科学新发现：理性的反击</h2><blockquote>
-<p>康德的形而上学很厉害，可是叔本华说的似乎也有道理，控制我们生活的，似乎是不受抑制的欲望，而不是冷静的理性。尤其是第一次和第二次世界大战，世界到处都是癫狂、绝望与毁灭，这怎么能让人相信世界是在纯理性的形而上学的统治之下呢？这更像是控制不住的生命意志在到处肆虐吧！</p>
-</blockquote>
-<h2 id="第八章-人猿星球"><a href="#第八章-人猿星球" class="headerlink" title="第八章 人猿星球"></a>第八章 人猿星球</h2><blockquote>
-<p>历史上，有两次撼动人类最根本价值观的环球航行。大家都能想到，其中一次是麦哲伦的航行，它证明了地球是圆的。但很少有人知道另一次航行。</p>
-<p>它发生在1831年底，此时的东方，道光皇帝正开开心心地统治着他的大帝国，根本意识不到，还有九年，鸦片战争的第一枚炮弹就要落在中国的土地上了。在地球的另一边，一艘名为“小猎犬”号的英国军舰开始了它的第二次航行。这次航行意义之大，以至于在一百多年后，英国人把自己的火星登陆器命名为“小猎犬2”号。</p>
-<p>在“小猎犬”号上，有一个叫作达尔文的年轻人，他是个博物学家。</p>
-</blockquote>
-<h2 id="第九章-科学倒打一耙"><a href="#第九章-科学倒打一耙" class="headerlink" title="第九章 科学倒打一耙"></a>第九章 科学倒打一耙</h2><blockquote>
-<p>1826年，在俄罗斯的喀山，一位叫罗巴切夫斯基的数学家发表了一篇古怪的演讲。在严肃的学术会议上，他突然谈起什么平行线可以相交、三角形内角之和不等于180度等等古怪的定理</p>
-<p>在黎曼去世50年后，爱因斯坦创立了震惊世界的相对论。爱因斯坦证明，牛顿描述的世界不够准确，相对论才描述了世界的真实样子。<br>然而，爱因斯坦有物理理论却找不到数学工具来表达它。为此爱因斯坦苦苦思索了三年也没有结果，直到他的一位数学家朋友从旧纸堆中发现了黎曼的著作，并惊喜地发现，这理论能完美地表达相对论。</p>
-<p>从此，学术界才意识到，非欧几何学不是疯人的臆想，反倒能揭示世界的真相。</p>
-<p>我们知道，自然数包括奇数和偶数，偶数只是自然数的一部分。但是我们却可以认为偶数和全体自然数一样多！因为每提出一个自然数，都可以将它乘2，找到一个和它对应的偶数。按照这个方法，无论找到多少自然数，我们都能找到一样多的偶数。所以，“整体大于部分”的概念在无穷大的集合中是有问题的</p>
-<p>第一，光速是永恒不变的。我们在前进的自行车上打手电筒发出的光速，和我们站着不动打手电筒的光速一样。</p>
-<p>第二，说一个宇宙飞船接近光速，飞船之外的人去看这个飞船，会发现飞船的时间变慢了，长度也缩短了。然而飞船内部的人却没有感觉。</p>
-<p>广义相对论的意思是说，当空间中存在物质和能量的时候，空间就会受到影响而弯曲，质能越大，空间弯曲得越厉害。引力就是这种空间弯曲产生的。</p>
-<p>有一个非常形象的比喻。好比我们的空间是一张抻平的床单，当我们往上放一个木球的时候，床单会被压下去，那么木球周围其他更轻的小球就会滚向木球，看上去就好像小球被木球吸引了一样。假如放的是铅球呢，床单会被压得更严重，造成的空间扭曲更大，引力也就更大。</p>
-<p>相对论的发现也正好证明休谟怀疑论的正确。休谟说，无论我们过去看到多少重复发生的事件，我们也不能断言这事件</p>
-<p>在未来一定会再次发生。无论太阳升起过多少次，也不能肯定明天太阳一定会再次升起。当时很多人都觉得他是抬杠。</p>
-<p>可是在相对论出现之前，全世界范围内的各种科学实验、天文观测和机械生产，无数次证明了牛顿力学是正确的。可接下来的结果呢，有一天人们发现：哇咧，新的观测数据真的就出现例外了，真的就不符合预测了！这不就是休谟的预言吗？</p>
-<p>比如目前能观测到的最远距离好像是120亿光年。但光速是恒定的，120亿光年的意思就是说，来自那个地方的光得花120亿年才能照到地球上来。因此我们所看到的120亿光年远的宇宙，只能是它120亿年前的样子。后来它变成什么样子了，今天它是什么样子，因为它发出的光线还没到地球，我们就不知道了。</p>
-<p>物理学家们在研究量子的时候发现了一个奇怪的现象。物理学家观测一个电子，越是精确地确定其位置，就越无法确定它的动量；越是想更精确地测定它的动量，就越测量不到它的位置。这并不是因为科学家的观测技术不行，而是由严格的理论决定的。这个规律叫作“海森堡测不准原理”或者“海森堡不确定性原理”。</p>
-<p>还有电子的“波粒二象性”。从传统意义上说，电子不可能既是波又是粒子。然而科学家在实验中发现，电子既能显示波的特性，又能显示粒子的特性，关键看科学家们用什么方法去检测它。用一种方式观测就是波，用另一种方式观测就成了粒子了。</p>
-<p>在这个问题上，爱因斯坦扮演了顽固派的角色，试图用各种办法来驳倒测不准原理，爱因斯坦有一句名言：“上帝不掷骰子。”意思是说，世界不可能真正是随机的，一切都是确定的。</p>
-<p>哲学家们很早以前就意识到了人类认识能力的局限。比如休谟认为人类不可能了解因果律，康德认为人类认识不到物自体。这些科学新发现等于佐证了哲学家们的结论。</p>
-<p>我们再说点量子力学的其他影响。<br>那就是彻底打败机械论和决定论。这对于坚持人有自由意志的学者来说是一件好事。</p>
-<p>量子的运动状态充满了随机性。</p>
-<p>海森堡则是实实在在开发过原子弹，但是在战争中，他站在了纳粹一方。</p>
-<p>美国人专门组织了特种部队，抢在其他盟国之前搜捕德国的著名科学家。结果海森堡等人就这么被美国抓去了。不过美国也不能强迫人家投靠，打探够了情报就把海森堡放了。</p>
-</blockquote>
-<h2 id="第十章-寻欢作乐"><a href="#第十章-寻欢作乐" class="headerlink" title="第十章 寻欢作乐"></a>第十章 寻欢作乐</h2><blockquote>
-<p>科学虽然倒打了理性一耙，但这一耙还不是很厉害。我们可以承认理性在宏观和微观上都有局限，但这并不是说理性在现实生活中就没地位了。在日常生活里，我们不还在用牛顿定律嘛。</p>
-<p>时间进入20世纪，理性还没有被打倒，还有很多哲学家在为理性的尊严而奋斗。</p>
-<p>这次冲到前面的，是罗素老师。</p>
-<p>罗素高寿，活了98岁。他出生的时候是中国同治十一年，颐和园还没开始建。</p>
-</blockquote>
-<h2 id="第十一章-快乐王子"><a href="#第十一章-快乐王子" class="headerlink" title="第十一章 快乐王子"></a>第十一章 快乐王子</h2><blockquote>
-<p>说到逻辑实证主义，虽然罗素也是一位干将，但贡献最大的不是罗素，而是他的学生维特根斯坦。这兄弟可能很多人没听说过，但他的经历可比罗素猛多了。<br>如果我们按照现在的习惯，管罗素叫“高富帅”的话，那么维特根斯坦的正确称呼应该是：<br>高富富富富富富富富富富帅。</p>
-</blockquote>
-<h2 id="第十二章-逻辑实证主义"><a href="#第十二章-逻辑实证主义" class="headerlink" title="第十二章 逻辑实证主义"></a>第十二章 逻辑实证主义</h2><blockquote>
-<p>维特根斯坦说：“凡是可说的事情，都可以说清楚，凡是不可说的事情，我们必须保持沉默。”</p>
-</blockquote>
-<h2 id="第十三章-实用主义"><a href="#第十三章-实用主义" class="headerlink" title="第十三章 实用主义"></a>第十三章 实用主义</h2><blockquote>
-<p>实用主义则看重科学的实用性，看到科学家没哲学家那么多废话，在科学研究中什么理论好用就相信什么。实用主义者觉得，哲学也得像科学这样，不再说空话，不再讨论空泛的大问题，而是重视哲学的实用性。</p>
-</blockquote>
-<h2 id="第十四章-终结形而上学"><a href="#第十四章-终结形而上学" class="headerlink" title="第十四章 终结形而上学"></a>第十四章 终结形而上学</h2><blockquote>
-<p>这个理论叫作“概率真理”，说科学家不可能找到绝对真理，但起码能不断提高科学理论为真的概率。可惜的是，这个理论也有问题。<br>最经典的反驳是“亨普尔悖论”。<br>概率真理认为，我们多发现一只乌鸦是黑色的，就可以增加“所有的乌鸦都是黑色的”（设为命题A）为真的概率。<br>但是，“所有的乌鸦都是黑色的”这个命题的逆否命题为“所有不是黑色的东西都不是乌鸦”（设为命题B）。从逻辑上说，A和B这两个命题是等价的。那么按照概率真理观，每发现一个不是乌鸦且不是黑色的东西，就可以增加命题A为真的概率。</p>
-<p>更荒谬的是，当这个生物学家发现一个红杯子的时候，这个观测不仅增加了“所有的乌鸦都是黑色的”为真的概率，还增加了“所有的乌鸦都是白色的”为真的概率。</p>
-<p>好，现在轮到在理论上拯救科学、又终结形而上学的家伙上场了。</p>
-<p>他叫波普尔。</p>
-<p>第二年，波普尔就意识到，在中学里除了数学学科外，学其他的科目都是在浪费光阴。16岁的时候，他决定离开学校自学</p>
-<p>波普尔看出了其中的问题，提出了一个检验科学理论的重要标准：证伪。什么是科学理论，什么不是？其中关键的标准，是看这个理论有没有可以被证伪的可能。</p>
-<p>具体来说：科学理论必须能提出一个可供证伪的事实，假如这个事实一经验证，便承认该理论是错的。<br>如果暂时没有人能证明它是错的，那它暂时就是真的。<br>比如“所有的乌鸦都是黑色的”，这就是一个可证伪的命题。这等于说“只要你能找到一只不是黑色的乌鸦，就能说明这个命题是错的”。既然我们尚未找到不是黑色的乌鸦，那么到目前为止这个命题就是暂时正确的。</p>
-<p>换句话说，所有的科学理论都是一种假说，科学家没有办法证实任何一种科学理论。但是科学理论可以给别人提供验错的机会。</p>
-<p>证伪主义的科学观是，人类提出的各种科学理论有点像是基因突变，科学家们发散思维，想出各种充满想象力的假说。证伪就如同自然环境对基因的筛选，经不住证伪的假说都被淘汰，留下的都是经得住检验的，也就是暂时正确的科学理论。<br>那些留下来的理论，科学家们也在不断地尝试证伪，一旦证明是错的，就进行修改。这样科学理论就会越来越完善。这个试错、修改、完善的过程是无休止的，科学也因此会越来越接近真理。</p>
-<p>再看宗教，大部分宗教理论都是不可证伪的。如宗教说，“神灵存在，但是人类不可主动检测神”，我们无法设计出任何一个实验来证明不存在“一个人类不可主动检测的神”，因此这个命题无法证伪。</p>
-<p>这个命题不可证伪，所以这个问题毫无意义。</p>
-<p>假如你坚持“未经检验的道理不值得相信”，坚持苏格拉底的怀疑论，那么不可证伪的命题就等同于“没有意义的问题”。</p>
-<p>我们有的人可能会简单地以为，民主就是“大家一起投票，多数说了算”，就是“少数服从多数”。其实这种原始的民主制度有极大的缺陷，这个缺陷在雅典人判苏格拉底死刑、法国大革命的屠杀、希特勒被民众选上台等事件中已经暴露无遗，早就被现代社会抛弃了。</p>
-<p>我们常说“人民大众的意见最正确”，这句话对吗？在证伪主义看来，这话就有问题。因为证伪主义认为世上没有绝对真理，那怎么可能说某个意见“最正确”呢？就算全世界99%的人同意的一件事，也不能说这件事最正确。否则，布鲁诺时代就不用怀疑地心说了。</p>
-<p>形而上学的目的是找到终极真理。可是证伪主义却说：凡是终极真理，都是毫无意义的命题，不值一提。</p>
-<p>比如“运动是绝对的，静止是相对的，没有绝对静止的事物”，这就是一个典型的不可证伪的命题。要证伪这个命题，就要找到一个永远静止的事物，但是人不可能观测“永远”那么长的时间。</p>
-<p>再比如“物质不依赖意识存在，物质决定意识”这个命题，如何证伪呢？那就必须找出一个“不依赖物质存在的意识”。那么，能设计出一个实验来证明这一点吗？</p>
-</blockquote>
-<h2 id="第十五章-实用主义的科学"><a href="#第十五章-实用主义的科学" class="headerlink" title="第十五章 实用主义的科学"></a>第十五章 实用主义的科学</h2><blockquote>
-<p>我们生活的空间是弯曲的，我们随便摆放一块橡皮就可以改变空间的弯曲程度。我们坐了一趟汽车，表就和标准时间有了一点点偏差。</p>
-<p>当非欧几何出现的时候，人们意识到，欧氏几何不过是人们研究世界的一个工具而已，它被人们崇拜并不是因为它揭示了永恒不变的真理，仅仅是因为它是众多几何工具中最实用、最好用的一个。</p>
-</blockquote>
-<h2 id="第十六章-科学是什么"><a href="#第十六章-科学是什么" class="headerlink" title="第十六章 科学是什么"></a>第十六章 科学是什么</h2><blockquote>
-<p>科学坚持经验主义、坚持实用主义，并且完全开放，允许证伪、允许质疑，反对独断论。</p>
-</blockquote>
-<h2 id="第十七章-永恒的终结"><a href="#第十七章-永恒的终结" class="headerlink" title="第十七章 永恒的终结"></a>第十七章 永恒的终结</h2><blockquote>
-<p>形而上学走不通，形而上学的问题都没有答案。</p>
-<p>我们说过，形而上学的任务，是用理性思维去研究世界本质等“大问题”。<br>形而上学走不通，也就是说，理性不可能回答“世界的本质是什么” “有没有终极真理” “终极真理是什么” “人生的意义是什么”等大问题。硬要回答，答案一定是独断论的，或者在推理上有错误。</p>
-</blockquote>
-<h2 id="第十八章-存在与虚无"><a href="#第十八章-存在与虚无" class="headerlink" title="第十八章 存在与虚无"></a>第十八章 存在与虚无</h2><blockquote>
-<p>但是不难看出，在敌我分明的冷战时代，罗素大爷跟萨特能干出审判美国总统这种猛事，他们的胆识和社会责任心都是无愧于“知识分子”这个称号的。</p>
-<p>过去的哲学家们——如理性主义者，如康德——都相信存在着某种先验真理。这些真理先于人类存在，它们是世界的本质。这世上是先有的先验真理，然后才有了万物和人类，所以万物的本质先于万物的存在。</p>
-<p>萨特提醒我们，既然有选择的自由，就要承担选择的责任啊。而且萨特还强调，不能逃避选择，哪怕是什么都不选，你也是在选择，也要承担责任。</p>
-</blockquote>
-<h2 id="第十九章-西西弗的神话"><a href="#第十九章-西西弗的神话" class="headerlink" title="第十九章 西西弗的神话"></a>第十九章 西西弗的神话</h2><blockquote>
-<p>假如这个世界上有终极真理，那么就意味着在这个世界里有某种高于一切、比任何事物都重要的东西。那么人的存在就是有目的的，目的就是找到这个最最重要的真理，或者按照这个真理的指导来生活。<br>这就是形而上学下的人生意义。</p>
-<p>过去的形而上学家们，在相信自己发现了真理后，都认为人生是有目的的。比如宗教信徒认为，在教义的指导下生活就是人生目的；叔本华认为，对抗生命意志是人生目的；尼采认为，努力当超人是人生目的；黑格尔更是认为整个历史都是有目的的，个人的人生目的是去努力实现历史的目的。<br>可是，当形而上学不存在以后，这些目的就都不存在了。这世上没有终极真理，那就没有什么必须无条件为之奋斗的目的，那么，人到底为什么活着？人来到这个世上也不具备什么特别的目的。萨特就说，世间万物的存在都是偶然的。也就是说，稀里糊涂，没有任何理由，人类和世界就这么存在了。</p>
-<p>因为虚无主义告诉我们，人生没有意义，人生没有目的。人活着就是活着，没有任何的理由，没有任何值得我们做的事情。</p>
-<p>在生命最后的旅程里，自己的每一个行动似乎都增加了一层别样的意义。就像电影里演的那样，那些面对死亡的人对人生多了一层思考（这是对的），因此超越了平凡的人生，找到了很多更有意义的行为（这不一定）。</p>
-<p>加缪的名篇《西西弗的神话》里讲了一个希腊神话。说西西弗被众神惩罚，必须把一块巨石推上山顶。但是石头一到山顶，马上又自己滚下来。西西弗必须再次重复这苦役，一直到永远。<br>加缪用这个例子来说明我们生活的荒谬。人们的世俗生活就像工人每天重复着机械的工作、却不知道自己工作的意义何在一样。</p>
-</blockquote>
-<h2 id="第二十章-人生的意义"><a href="#第二十章-人生的意义" class="headerlink" title="第二十章 人生的意义"></a>第二十章 人生的意义</h2><blockquote>
-<p>对于客观经验领域，也就是对于我们能看得见、摸得着的物质世界，最好的研究方法是“基于经验主义和实用主义的、可证伪的理论”。</p>
-<p>我们问人生的意义是什么，其实就是在给自己的人生找一个目标，就是在问：“我为什么活着？”<br>这也就等于在问：“我为什么不立刻自杀？”<br>加缪说过：“真正严肃的哲学问题只有一个，那就是自杀。</p>
-<p>一个无神论者在面临死亡的巨大恐惧的时候，有时，求生的本能会让头脑拼命地给自己寻找活下去的理由。这个理由，也就是每个人的人生意义。</p>
-<p>有些和死神擦肩而过的人说，经过这一场磨难，自己大彻大悟，对人生有了更高层次的看法了。可是，我们每个人都知道自己早晚会死，为什么非要死到临头的时候才会大彻大悟呢？那就是因为绝大部分人平时从不愿意直面死亡，潜意识里认为自己可以永远逃避死亡。所以只有死到临头，才会开始反省人生。</p>
-<p>维特根斯坦在《逻辑哲学论》中说：“人生问题的解答在于对这个问题的消除。”</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
@@ -2670,45 +2709,6 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
