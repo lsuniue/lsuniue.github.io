@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #bd90ff;
+    background: #5346a6;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3686,7 +3686,8 @@ mjx-container svg,
     border-color: rgba(243,156,18,0.25) !important;
   }
 }
-#oml2d-stage.oml2d-happy-hop {
+#oml2d-canvas.oml2d-happy-hop,
+#oml2d-stage canvas.oml2d-happy-hop {
   animation: oml2d-hop-bounce 0.52s ease 2 !important;
 }
 .umaru-feed-particle {

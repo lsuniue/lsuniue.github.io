@@ -489,7 +489,7 @@
 </script>
 
 <!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
-<script defer src="/js/umaru-pet.js?v=20261207c"></script>
+<script defer src="/js/umaru-pet.js?v=20261207d"></script>
 <!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
 <script defer src="/js/diy-effects.js"></script>
 <!-- Waline Anonymous & China-Friendly Comments (Pjax-aware) -->
@@ -525,6 +525,29 @@
       meta: ['nick', 'mail', 'link'],
       requiredMeta: ['nick'],
       pageview: false,
+      comment: false,
+      imageUploader: false,
+      search: false,
+      copyright: false,
+      emoji: ['https://unpkg.com/@waline/emojis@1.2.0/weibo'],
+      locale: {
+        nick: '昵称 *',
+        placeholder: '欢迎交流指正（无需登录，填个昵称即可留言；支持 Markdown）'
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountWaline);
+  } else {
+    mountWaline();
+  }
+  document.addEventListener('pjax:complete', mountWaline);
+</script>
+
+</body>
+</html>
+ew: false,
       comment: false,
       imageUploader: false,
       search: false,

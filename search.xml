@@ -1,6 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>Markdown editing grammar</title>
+    <url>/posts/fedb1f39/</url>
+    <content><![CDATA[<ul>
+<li>Write post in markdown</li>
+<li>Markdown grammar</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h2><ul>
+<li><p>大标题<br></p>
+<p>  &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;</p>
+</li>
+<li><p>中标题<br>-———————————-  </p>
+</li>
+<li><p>### 小标题</p>
+</li>
+</ul>
+<hr>
+<ul>
+<li><h3 id="虚线-空行-（3个以上）"><a href="#虚线-空行-（3个以上）" class="headerlink" title="虚线  空行 + -（3个以上）"></a>虚线  空行 + -（3个以上）</h3></li>
+<li><h3 id="换行"><a href="#换行" class="headerlink" title="换行"></a>换行</h3></li>
+</ul>
+<p>&lt;br&gt;</p>
+<hr>
+<h2 id="文本"><a href="#文本" class="headerlink" title="文本"></a>文本</h2><ul>
+<li><h3 id="部分文字高亮显示"><a href="#部分文字高亮显示" class="headerlink" title="部分文字高亮显示"></a>部分文字高亮显示</h3>  如果你想使一段话中部分文字高亮显示，来起到突出强调的作用，那么可以把它用 <code>  </code> 包围起来。注意这不是单引号，而是Tab上方，数字1左边的按键（注意使用英文输入法）。<br>`文字`</li>
+</ul>
+<p><code>文字</code></p>
+<ul>
+<li><h3 id="单行文本框"><a href="#单行文本框" class="headerlink" title="单行文本框"></a>单行文本框</h3></li>
+</ul>
+<p>    这是一个单行的文本框,只要两个Tab再输入文字即可  </p>
+<ul>
+<li><h3 id="多行文本框"><a href="#多行文本框" class="headerlink" title="多行文本框"></a>多行文本框</h3>  这是一个有多行的文本框<br>  你可以写入代码等,每行文字只要输入两个Tab再输入文字即可<br>    这里你可以输入一段代码</li>
+</ul>
+<p>  </p>
+<hr>
+<h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><ul>
+<li><h3 id="文字链接"><a href="#文字链接" class="headerlink" title="文字链接"></a>文字链接</h3></li>
+</ul>
+<p>1.<a href="https://langiue.cn/">点击此处文字链接到langiue.cn</a><br />  </p>
+<p>###想点击某个图片进入一个网页<br><a href="http://www.github.com/">![image]</a><br>[image]: <a href="http://github.com/github.png">http://github.com/github.png</a> “github”  </p>
+<figure class="highlight node-repl"><table><tr><td class="code"><pre><span class="line">* ### 文字被些字符包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 文字被些字符包围,多重包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围开始  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; 只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> &gt; &gt; 如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; &gt; &gt; 但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 特殊字符处理   </span><br><span class="line">有一些特殊字符如&lt;,#等,只要在特殊字符前面加上转义字符\即可&lt;br /&gt;  </span><br><span class="line">你想换行的话其实可以直接用html标签\&lt;br&gt;  </span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Markdown</category>
+      </categories>
+      <tags>
+        <tag>Markdown</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Introduction to install theme of NexT</title>
     <url>/posts/aaad910/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -45,6 +97,82 @@
       <tags>
         <tag>Hexo</tag>
         <tag>Next</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 latex 制作个人简历</title>
+    <url>/posts/35c4a57b/</url>
+    <content><![CDATA[<ul>
+<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
+<li>个人简历</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
+<p>注册账号并登录</p>
+<p>在 Templates 输入 resume 并搜索</p>
+<p>下载喜欢的模板</p>
+<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
+<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
+<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
+<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
+<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
+<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
+
+
+
+]]></content>
+      <categories>
+        <category>CV</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>CV</tag>
+        <tag>Latex</tag>
+        <tag>Overleaf</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>中科院城环所毕业论文Latex模板</title>
+    <url>/posts/58f43728/</url>
+    <content><![CDATA[<ul>
+<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
+<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
+<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
+<li><p>英文封面中的“By”改为小写“by”</p>
+</li>
+<li><p>图目录 &#x2F; 表目录名称修改</p>
+</li>
+<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
+</li>
+<li><p>增加了经费支持页面及使用说明</p>
+</li>
+<li><p>删去了参考文献中作者名字之间的空格</p>
+</li>
+</ul>
+<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
+<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
+<p>原标题使用：(标题从1, 2, 3开始)</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+
+<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
+<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+
+
+]]></content>
+      <categories>
+        <category>IUE</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>IUE</tag>
       </tags>
   </entry>
   <entry>
@@ -100,58 +228,6 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>Arcgis</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Markdown editing grammar</title>
-    <url>/posts/fedb1f39/</url>
-    <content><![CDATA[<ul>
-<li>Write post in markdown</li>
-<li>Markdown grammar</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h2><ul>
-<li><p>大标题<br></p>
-<p>  &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;</p>
-</li>
-<li><p>中标题<br>-———————————-  </p>
-</li>
-<li><p>### 小标题</p>
-</li>
-</ul>
-<hr>
-<ul>
-<li><h3 id="虚线-空行-（3个以上）"><a href="#虚线-空行-（3个以上）" class="headerlink" title="虚线  空行 + -（3个以上）"></a>虚线  空行 + -（3个以上）</h3></li>
-<li><h3 id="换行"><a href="#换行" class="headerlink" title="换行"></a>换行</h3></li>
-</ul>
-<p>&lt;br&gt;</p>
-<hr>
-<h2 id="文本"><a href="#文本" class="headerlink" title="文本"></a>文本</h2><ul>
-<li><h3 id="部分文字高亮显示"><a href="#部分文字高亮显示" class="headerlink" title="部分文字高亮显示"></a>部分文字高亮显示</h3>  如果你想使一段话中部分文字高亮显示，来起到突出强调的作用，那么可以把它用 <code>  </code> 包围起来。注意这不是单引号，而是Tab上方，数字1左边的按键（注意使用英文输入法）。<br>`文字`</li>
-</ul>
-<p><code>文字</code></p>
-<ul>
-<li><h3 id="单行文本框"><a href="#单行文本框" class="headerlink" title="单行文本框"></a>单行文本框</h3></li>
-</ul>
-<p>    这是一个单行的文本框,只要两个Tab再输入文字即可  </p>
-<ul>
-<li><h3 id="多行文本框"><a href="#多行文本框" class="headerlink" title="多行文本框"></a>多行文本框</h3>  这是一个有多行的文本框<br>  你可以写入代码等,每行文字只要输入两个Tab再输入文字即可<br>    这里你可以输入一段代码</li>
-</ul>
-<p>  </p>
-<hr>
-<h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><ul>
-<li><h3 id="文字链接"><a href="#文字链接" class="headerlink" title="文字链接"></a>文字链接</h3></li>
-</ul>
-<p>1.<a href="https://langiue.cn/">点击此处文字链接到langiue.cn</a><br />  </p>
-<p>###想点击某个图片进入一个网页<br><a href="http://www.github.com/">![image]</a><br>[image]: <a href="http://github.com/github.png">http://github.com/github.png</a> “github”  </p>
-<figure class="highlight node-repl"><table><tr><td class="code"><pre><span class="line">* ### 文字被些字符包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 文字被些字符包围,多重包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围开始  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; 只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> &gt; &gt; 如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; &gt; &gt; 但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 特殊字符处理   </span><br><span class="line">有一些特殊字符如&lt;,#等,只要在特殊字符前面加上转义字符\即可&lt;br /&gt;  </span><br><span class="line">你想换行的话其实可以直接用html标签\&lt;br&gt;  </span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Markdown</category>
-      </categories>
-      <tags>
-        <tag>Markdown</tag>
       </tags>
   </entry>
   <entry>
@@ -235,79 +311,112 @@
       </tags>
   </entry>
   <entry>
-    <title>中科院城环所毕业论文Latex模板</title>
-    <url>/posts/58f43728/</url>
+    <title>Spatial data in R</title>
+    <url>/posts/3b068d95/</url>
     <content><![CDATA[<ul>
-<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
-<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
-<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+<li>数据结构</li>
+<li>基础作图</li>
+<li>构建缓冲区</li>
+<li>象限分颜色表示</li>
 </ul>
 <span id="more"></span>
 
 <hr>
-<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
-<li><p>英文封面中的“By”改为小写“by”</p>
-</li>
-<li><p>图目录 &#x2F; 表目录名称修改</p>
-</li>
-<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
-</li>
-<li><p>增加了经费支持页面及使用说明</p>
-</li>
-<li><p>删去了参考文献中作者名字之间的空格</p>
-</li>
-</ul>
-<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
-<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
-<p>原标题使用：(标题从1, 2, 3开始)</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+<h1 id="加载数据"><a href="#加载数据" class="headerlink" title="加载数据"></a>加载数据</h1><p>第一部分我们已经看了R的语法并安装了必要的包，我们可以开始查看一些真实的空间数据。</p>
+<h2 id="下载"><a href="#下载" class="headerlink" title="下载"></a>下载</h2><p>本教程的数据下载链接：<a href="https://github.com/Robinlovelace/Creating-maps-in-R">Spatial data</a>，打开链接后，依次点击右手边的<kbd>Clone or download</kbd>、<kbd>Download ZIP</kbd>，下载完成后解压即可。</p>
+<h2 id="项目文件"><a href="#项目文件" class="headerlink" title="项目文件"></a>项目文件</h2><p>在RStudio中的所有操作建议在项目文件中进行，刚才下载的文件里已经包含了本教程的下载文件。打开步骤：<br>打开RStudio，依次点击左上角的File -&gt; Open File…，找到上一步下载并解压后的文件夹，双击打开Creating-maps-in-R.Rproj项目文件。如图2所示：</p>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/2-RStudio-project-002.jpg?x-oss-process=style/moon" alt="图2-用RStudio环境打开项目文件">
 
-<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
-<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+<h2 id="数据加载"><a href="#数据加载" class="headerlink" title="数据加载"></a>数据加载</h2><p>数据加载之前最好通过其他软件如<a href="http://www.libreoffice.org/download/download/">LibreOffice</a>(免费的办公软件)预览一下数据结构。然后在RStudio输入以下代码：</p>
+<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"><span class="title function_">library</span>(rgdal)  # load package ：<span class="title class_">Geospatial</span> <span class="title class_">Data</span> <span class="title class_">Abstraction</span> <span class="title class_">Library</span></span><br><span class="line">lnd &lt;- <span class="title function_">readOGR</span>(dsn = <span class="string">&quot;data&quot;</span>, layer = <span class="string">&quot;london_sport&quot;</span>) # read data</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>**readOGR():**读取shapfile文件,并在R中赋予它一个新的对象名：lnd<br>第一个参数，dsn &#x3D; shapfile文件所在的文件夹名<br>第二个参数，layer &#x3D; shapfile文件名，省略扩展名<br>文件名均用字符串形式表示(即:”文件名”)<br>R有一个默认参数执行顺序：readOGR(“data”, “london_sport”)效果同上<br>至于如何加载其他不同类型的空间数据，可以通过?readOGR查看帮助文档。</p>
+</blockquote>
+<h1 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h1><h2 id="属性槽"><a href="#属性槽" class="headerlink" title="属性槽"></a>属性槽</h2><p>R中的空间对象由不同的**<code>属性槽</code>**组成，比较重要的：<br>@: 获取对象的属性槽<br>@data: 数据槽，也就是数据属性表。<br>@polygons：多边形槽，顶点的空间位置。</p>
+<h2 id="基本函数"><a href="#基本函数" class="headerlink" title="基本函数"></a>基本函数</h2><p>以2001年的伦敦自治市的体育数据为例:</p>
+<h3 id="head函数"><a href="#head函数" class="headerlink" title="head函数"></a>head函数</h3><figure class="highlight less"><table><tr><td class="code"><pre><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@data</span>, n = <span class="number">2</span>)  # <span class="selector-tag">show</span> <span class="selector-tag">the</span> <span class="selector-tag">first</span> <span class="selector-tag">two</span> <span class="selector-tag">lines</span> <span class="selector-tag">of</span> <span class="selector-tag">data</span></span><br><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@polygons</span>[[<span class="number">1</span>]]<span class="variable">@Polygons</span>[[<span class="number">1</span>]]<span class="variable">@coords</span>, <span class="number">3</span>)</span><br><span class="line"><span class="selector-tag">mean</span>(lnd$Partic_Per)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>1.head(lnd@data):默认输出数据属性表的前六行<br>1.head(lnd@data, n &#x3D; 2):输出数据属性表的前两行<br>2.lnd@polygons[[1]]: 第一个多边形<br>2.lnd@polygons[[1]]@Polygons[[1]]: 第一个多边形的**<code>第一个多边形形状(通常也只有一个)</code>**<br>2.lnd@polygons[[1]]@Polygons[[1]]@coords: 第一个多边形的第一个多边形形状的**<code>坐标</code>**<br>3.$: 获取数据属性表中的变量<br>3.Partic_Per :sports participation per 100 people</p>
+</blockquote>
+<h3 id="sapply函数"><a href="#sapply函数" class="headerlink" title="sapply函数"></a>sapply函数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line"><span class="keyword">a</span> &lt;- <span class="number">1</span>:<span class="number">10</span></span><br><span class="line">sqrt_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,sqrt<span class="punctuation">)</span></span><br><span class="line">double_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,function<span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="number">2</span>*x<span class="punctuation">)</span></span><br><span class="line">sapply<span class="punctuation">(</span>lnd@data, class<span class="punctuation">)</span> # check the classes of all the variables</span><br><span class="line">lnd$Pop_2001 &lt;- as.numeric<span class="punctuation">(</span>as.character<span class="punctuation">(</span>lnd$Pop_2001<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>1.生成整数：1-10<br>2.求a的平方根，sqrt_a的长度与a相等<br>3.求2a，sqrt_a的长度与a相等<br>4.查看变量属性<br>5.将因子变量转化为数值型变量</p>
+</blockquote>
+<h1 id="基础作图"><a href="#基础作图" class="headerlink" title="基础作图"></a>基础作图</h1><h2 id="底图"><a href="#底图" class="headerlink" title="底图"></a>底图</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd)</span></span></span><br></pre></td></tr></table></figure>
+
+<h2 id="条件查询"><a href="#条件查询" class="headerlink" title="条件查询"></a>条件查询</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">lnd</span>@data[<span class="number">1</span>:<span class="number">2</span>, <span class="number">1</span>:<span class="number">3</span>]</span><br><span class="line"><span class="attribute">lnd</span>@data[lnd$Partic_Per &lt; <span class="number">15</span>, ]</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>[1:2, 1:3]：显示数据的前两行，前三列<br>[lnd$Partic_Per &lt; 15, ]：显示数据中变量Partic_Per小于15的所有行，**<code>逗号</code>**后为空：默认显示：所有列</p>
+</blockquote>
+<h2 id="作图"><a href="#作图" class="headerlink" title="作图"></a>作图</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 20 &amp; lnd<span class="variable">$Partic_Per</span> &lt; 25</span><br><span class="line">head(sel)</span><br><span class="line">plot(lnd[sel, ])</span><br><span class="line"></span><br><span class="line">plot(lnd, col = <span class="string">&quot;lightgrey&quot;</span>) # plot the london_sport object</span><br><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 25</span><br><span class="line">plot(lnd[ sel, ], col = <span class="string">&quot;turquoise&quot;</span>, <span class="built_in">add</span> = <span class="literal">TRUE</span>) # <span class="built_in">add</span> selected zones <span class="keyword">to</span> map</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>col &#x3D; “lightgrey”: 浅灰色<br>col &#x3D; “turquoise”: 绿宝石色<br>add &#x3D; TRUE: 在底图**<code>plot(lnd, col = &quot;lightgrey&quot;)</code>**上增加新的图层</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/3-areas-of-high-sports-participation-003.png?x-oss-process=style/moon" alt="图3-伦敦市运动参与率较高区域">
+
+<h1 id="构建缓冲区"><a href="#构建缓冲区" class="headerlink" title="构建缓冲区"></a>构建缓冲区</h1><p>选择地理中心位于伦敦内部地理中心10公里内的所有区域</p>
+<h2 id="质心和缓冲区"><a href="#质心和缓冲区" class="headerlink" title="质心和缓冲区"></a>质心和缓冲区</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgeos<span class="punctuation">)</span>  # Geometry Engine - Open Source <span class="punctuation">(</span>GEOS<span class="punctuation">)</span> </span><br><span class="line">plot<span class="punctuation">(</span>lnd, col = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">cent_lnd &lt;- gCentroid<span class="punctuation">(</span>lnd[lnd$name == <span class="string">&quot;City of London&quot;</span>,]<span class="punctuation">)</span> </span><br><span class="line">points<span class="punctuation">(</span>cent_lnd, cex = <span class="number">3</span><span class="punctuation">)</span></span><br><span class="line">lnd_buffer &lt;- gBuffer<span class="punctuation">(</span>spgeom = cent_lnd, width = <span class="number">10000</span><span class="punctuation">)</span> </span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>2:绘制底图<br>3:寻找质心<br>4:查看质心位置<br>5:构建10km的缓冲区</p>
+</blockquote>
+<h2 id="方法一：相交区域"><a href="#方法一：相交区域" class="headerlink" title="方法一：相交区域"></a>方法一：相交区域</h2><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line">lnd_central &lt;- lnd[lnd_buffer,] <span class="comment"># the selection is too big!</span></span><br><span class="line">plot<span class="params">(lnd_central, <span class="attr">col</span> = &quot;lightblue&quot;, <span class="attr">add</span> = T)</span></span><br><span class="line">plot<span class="params">(lnd_buffer, <span class="attr">add</span> = T)</span> <span class="comment"># some areas just touch the buffer</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1:选取相交区域<br>2:绘图<br>3:绘制缓冲线</p>
+</blockquote>
+<h2 id="方法二：内部缓冲点"><a href="#方法二：内部缓冲点" class="headerlink" title="方法二：内部缓冲点"></a>方法二：内部缓冲点</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">plot<span class="punctuation">(</span>lnd, col = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">lnd_cents &lt;- SpatialPoints<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>,proj4string = CRS<span class="punctuation">(</span>proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span><span class="punctuation">)</span><span class="punctuation">)</span> # create spatialpoints</span><br><span class="line">sel &lt;- lnd_cents[lnd_buffer,] # select points inside buffer</span><br><span class="line">points<span class="punctuation">(</span>sel<span class="punctuation">)</span> # show where the points are located</span><br><span class="line">lnd_central &lt;- lnd[sel,] # select zones intersecting w. sel</span><br><span class="line">plot<span class="punctuation">(</span>lnd_central, add = T, col = <span class="string">&quot;lightslateblue&quot;</span>, border = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd_buffer, add = T, border = <span class="string">&quot;green&quot;</span>, lwd = <span class="number">2</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1:由于方法一修改了底图，在此重新绘制底图<br>2:生成空间点<br>3:创建select:选取缓冲区内部的点<br>4:查询符合条件的点<br>5:选取相交区域<br>6:绘图<br>7:绘制缓冲线</p>
+</blockquote>
+<h2 id="图上增加文本"><a href="#图上增加文本" class="headerlink" title="图上增加文本"></a>图上增加文本</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">text<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>cent_lnd<span class="punctuation">)</span>, <span class="string">&quot;Central<span class="char escape_">\n</span>London&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>结果如图4所示：</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/4-set-10km-buffer-004.png?x-oss-process=style/moon" alt="图4-建立10km的缓冲区">
+
+<h1 id="象限分颜色表示"><a href="#象限分颜色表示" class="headerlink" title="象限分颜色表示"></a>象限分颜色表示</h1><h2 id="获取经纬度"><a href="#获取经纬度" class="headerlink" title="获取经纬度"></a>获取经纬度</h2><figure class="highlight lua"><table><tr><td class="code"><pre><span class="line">lng &lt;- coordinates(gCentroid(lnd))<span class="string">[[1]]</span></span><br><span class="line">lat &lt;- coordinates(gCentroid(lnd))<span class="string">[[2]]</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>coordinates(lnd): 返回两列数：第一列**<code>经度</code><strong>，第二列</strong><code>纬度</code>**。<br>2.lng: 获取经度<br>3.lat: 获取纬度<br>这个教程来自github上的一个开源项目，原项目的经纬度写反了，我发现了这个错误。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/5-my-first-pull-005.png?x-oss-process=style/moon" alt="Figure5-My first pull request">
+
+<h2 id="方向布尔值-TRUE-FALSE"><a href="#方向布尔值-TRUE-FALSE" class="headerlink" title="方向布尔值(TRUE&#x2F;FALSE)"></a>方向布尔值(TRUE&#x2F;FALSE)</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">east &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">1</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &gt; lng<span class="punctuation">)</span></span><br><span class="line">west &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">1</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &lt; lng<span class="punctuation">)</span></span><br><span class="line">north &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">2</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &gt; lat<span class="punctuation">)</span></span><br><span class="line">south &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">2</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &lt; lat<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="挑战"><a href="#挑战" class="headerlink" title="挑战"></a>挑战</h2><p><strong>1.以质心为标准，分颜色表示四个象限</strong></p>
+<ul>
+<li>提示1：</li>
+</ul>
+<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd)</span></span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd[east &amp; north,],add = TRUE, col = <span class="string">&quot;red&quot;</span> )</span></span></span><br><span class="line"><span class="function"><span class="title">llgridlines</span><span class="params">(lnd, lty= <span class="number">3</span>, side =<span class="string">&quot;EN&quot;</span>, offset = -<span class="number">0.5</span>)</span></span></span><br></pre></td></tr></table></figure>
+
+<p><strong>2.分别将四个象限的多边形合并，即只留下四个多边形</strong></p>
+<ul>
+<li>提示2：</li>
+</ul>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">london = gUnaryUnion<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # rgeos</span><br><span class="line">plot<span class="punctuation">(</span>london<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<p>参考结果如图6所示：</p>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/6-quads-006.png?x-oss-process=style/moon" alt="图6-参考结果图">
+
+
+
+
+
+
 
 
 ]]></content>
       <categories>
-        <category>IUE</category>
-        <category>Latex</category>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>Data Structure</category>
       </categories>
       <tags>
-        <tag>IUE</tag>
-        <tag>Latex</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 latex 制作个人简历</title>
-    <url>/posts/35c4a57b/</url>
-    <content><![CDATA[<ul>
-<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
-<li>个人简历</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
-<p>注册账号并登录</p>
-<p>在 Templates 输入 resume 并搜索</p>
-<p>下载喜欢的模板</p>
-<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
-<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
-<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
-<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
-<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
-<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
-
-
-
-]]></content>
-      <categories>
-        <category>CV</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>Latex</tag>
-        <tag>CV</tag>
-        <tag>Overleaf</tag>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>sapply</tag>
       </tags>
   </entry>
   <entry>
@@ -421,6 +530,78 @@
       </tags>
   </entry>
   <entry>
+    <title>Spatial Visualization with tmap</title>
+    <url>/posts/1fdf3f4a/</url>
+    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
+<ul>
+<li>tmap简介</li>
+<li>并排地图</li>
+<li>构建底图</li>
+<li>其他功能</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
+</blockquote>
+<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
+
+<blockquote>
+<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
+</blockquote>
+<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>先转换为字符型变量，再转化为数值型变量。</p>
+</blockquote>
+<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
+
+<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
+
+<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
+<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
+</blockquote>
+<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
+
+<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
+<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>tmap</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>tmap</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Spatial Visualization with ggplot2</title>
     <url>/posts/bc13a62d/</url>
     <content><![CDATA[<p><a href="http://docs.ggplot2.org/current/">ggplot2</a>的精髓在于<strong>图层叠加</strong>，并且它的默认参数可以实现良好的可视化效果。<a href="https://github.com/dkahle/ggmap">ggmap</a>是基于ggplot2包的图形语法。</p>
@@ -491,78 +672,6 @@
         <tag>RStudio</tag>
         <tag>ggplot2</tag>
         <tag>ggmap</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Spatial Visualization with tmap</title>
-    <url>/posts/1fdf3f4a/</url>
-    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
-<ul>
-<li>tmap简介</li>
-<li>并排地图</li>
-<li>构建底图</li>
-<li>其他功能</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
-</blockquote>
-<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
-
-<blockquote>
-<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
-</blockquote>
-<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>先转换为字符型变量，再转化为数值型变量。</p>
-</blockquote>
-<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
-
-<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
-
-<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
-<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
-</blockquote>
-<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
-
-<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
-<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>tmap</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>tmap</tag>
       </tags>
   </entry>
   <entry>
@@ -689,115 +798,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Spatial data in R</title>
-    <url>/posts/3b068d95/</url>
-    <content><![CDATA[<ul>
-<li>数据结构</li>
-<li>基础作图</li>
-<li>构建缓冲区</li>
-<li>象限分颜色表示</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="加载数据"><a href="#加载数据" class="headerlink" title="加载数据"></a>加载数据</h1><p>第一部分我们已经看了R的语法并安装了必要的包，我们可以开始查看一些真实的空间数据。</p>
-<h2 id="下载"><a href="#下载" class="headerlink" title="下载"></a>下载</h2><p>本教程的数据下载链接：<a href="https://github.com/Robinlovelace/Creating-maps-in-R">Spatial data</a>，打开链接后，依次点击右手边的<kbd>Clone or download</kbd>、<kbd>Download ZIP</kbd>，下载完成后解压即可。</p>
-<h2 id="项目文件"><a href="#项目文件" class="headerlink" title="项目文件"></a>项目文件</h2><p>在RStudio中的所有操作建议在项目文件中进行，刚才下载的文件里已经包含了本教程的下载文件。打开步骤：<br>打开RStudio，依次点击左上角的File -&gt; Open File…，找到上一步下载并解压后的文件夹，双击打开Creating-maps-in-R.Rproj项目文件。如图2所示：</p>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/2-RStudio-project-002.jpg?x-oss-process=style/moon" alt="图2-用RStudio环境打开项目文件">
-
-<h2 id="数据加载"><a href="#数据加载" class="headerlink" title="数据加载"></a>数据加载</h2><p>数据加载之前最好通过其他软件如<a href="http://www.libreoffice.org/download/download/">LibreOffice</a>(免费的办公软件)预览一下数据结构。然后在RStudio输入以下代码：</p>
-<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"><span class="title function_">library</span>(rgdal)  # load package ：<span class="title class_">Geospatial</span> <span class="title class_">Data</span> <span class="title class_">Abstraction</span> <span class="title class_">Library</span></span><br><span class="line">lnd &lt;- <span class="title function_">readOGR</span>(dsn = <span class="string">&quot;data&quot;</span>, layer = <span class="string">&quot;london_sport&quot;</span>) # read data</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>**readOGR():**读取shapfile文件,并在R中赋予它一个新的对象名：lnd<br>第一个参数，dsn &#x3D; shapfile文件所在的文件夹名<br>第二个参数，layer &#x3D; shapfile文件名，省略扩展名<br>文件名均用字符串形式表示(即:”文件名”)<br>R有一个默认参数执行顺序：readOGR(“data”, “london_sport”)效果同上<br>至于如何加载其他不同类型的空间数据，可以通过?readOGR查看帮助文档。</p>
-</blockquote>
-<h1 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h1><h2 id="属性槽"><a href="#属性槽" class="headerlink" title="属性槽"></a>属性槽</h2><p>R中的空间对象由不同的**<code>属性槽</code>**组成，比较重要的：<br>@: 获取对象的属性槽<br>@data: 数据槽，也就是数据属性表。<br>@polygons：多边形槽，顶点的空间位置。</p>
-<h2 id="基本函数"><a href="#基本函数" class="headerlink" title="基本函数"></a>基本函数</h2><p>以2001年的伦敦自治市的体育数据为例:</p>
-<h3 id="head函数"><a href="#head函数" class="headerlink" title="head函数"></a>head函数</h3><figure class="highlight less"><table><tr><td class="code"><pre><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@data</span>, n = <span class="number">2</span>)  # <span class="selector-tag">show</span> <span class="selector-tag">the</span> <span class="selector-tag">first</span> <span class="selector-tag">two</span> <span class="selector-tag">lines</span> <span class="selector-tag">of</span> <span class="selector-tag">data</span></span><br><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@polygons</span>[[<span class="number">1</span>]]<span class="variable">@Polygons</span>[[<span class="number">1</span>]]<span class="variable">@coords</span>, <span class="number">3</span>)</span><br><span class="line"><span class="selector-tag">mean</span>(lnd$Partic_Per)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>1.head(lnd@data):默认输出数据属性表的前六行<br>1.head(lnd@data, n &#x3D; 2):输出数据属性表的前两行<br>2.lnd@polygons[[1]]: 第一个多边形<br>2.lnd@polygons[[1]]@Polygons[[1]]: 第一个多边形的**<code>第一个多边形形状(通常也只有一个)</code>**<br>2.lnd@polygons[[1]]@Polygons[[1]]@coords: 第一个多边形的第一个多边形形状的**<code>坐标</code>**<br>3.$: 获取数据属性表中的变量<br>3.Partic_Per :sports participation per 100 people</p>
-</blockquote>
-<h3 id="sapply函数"><a href="#sapply函数" class="headerlink" title="sapply函数"></a>sapply函数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line"><span class="keyword">a</span> &lt;- <span class="number">1</span>:<span class="number">10</span></span><br><span class="line">sqrt_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,sqrt<span class="punctuation">)</span></span><br><span class="line">double_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,function<span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="number">2</span>*x<span class="punctuation">)</span></span><br><span class="line">sapply<span class="punctuation">(</span>lnd@data, class<span class="punctuation">)</span> # check the classes of all the variables</span><br><span class="line">lnd$Pop_2001 &lt;- as.numeric<span class="punctuation">(</span>as.character<span class="punctuation">(</span>lnd$Pop_2001<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>1.生成整数：1-10<br>2.求a的平方根，sqrt_a的长度与a相等<br>3.求2a，sqrt_a的长度与a相等<br>4.查看变量属性<br>5.将因子变量转化为数值型变量</p>
-</blockquote>
-<h1 id="基础作图"><a href="#基础作图" class="headerlink" title="基础作图"></a>基础作图</h1><h2 id="底图"><a href="#底图" class="headerlink" title="底图"></a>底图</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd)</span></span></span><br></pre></td></tr></table></figure>
-
-<h2 id="条件查询"><a href="#条件查询" class="headerlink" title="条件查询"></a>条件查询</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">lnd</span>@data[<span class="number">1</span>:<span class="number">2</span>, <span class="number">1</span>:<span class="number">3</span>]</span><br><span class="line"><span class="attribute">lnd</span>@data[lnd$Partic_Per &lt; <span class="number">15</span>, ]</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>[1:2, 1:3]：显示数据的前两行，前三列<br>[lnd$Partic_Per &lt; 15, ]：显示数据中变量Partic_Per小于15的所有行，**<code>逗号</code>**后为空：默认显示：所有列</p>
-</blockquote>
-<h2 id="作图"><a href="#作图" class="headerlink" title="作图"></a>作图</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 20 &amp; lnd<span class="variable">$Partic_Per</span> &lt; 25</span><br><span class="line">head(sel)</span><br><span class="line">plot(lnd[sel, ])</span><br><span class="line"></span><br><span class="line">plot(lnd, col = <span class="string">&quot;lightgrey&quot;</span>) # plot the london_sport object</span><br><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 25</span><br><span class="line">plot(lnd[ sel, ], col = <span class="string">&quot;turquoise&quot;</span>, <span class="built_in">add</span> = <span class="literal">TRUE</span>) # <span class="built_in">add</span> selected zones <span class="keyword">to</span> map</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>col &#x3D; “lightgrey”: 浅灰色<br>col &#x3D; “turquoise”: 绿宝石色<br>add &#x3D; TRUE: 在底图**<code>plot(lnd, col = &quot;lightgrey&quot;)</code>**上增加新的图层</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/3-areas-of-high-sports-participation-003.png?x-oss-process=style/moon" alt="图3-伦敦市运动参与率较高区域">
-
-<h1 id="构建缓冲区"><a href="#构建缓冲区" class="headerlink" title="构建缓冲区"></a>构建缓冲区</h1><p>选择地理中心位于伦敦内部地理中心10公里内的所有区域</p>
-<h2 id="质心和缓冲区"><a href="#质心和缓冲区" class="headerlink" title="质心和缓冲区"></a>质心和缓冲区</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgeos<span class="punctuation">)</span>  # Geometry Engine - Open Source <span class="punctuation">(</span>GEOS<span class="punctuation">)</span> </span><br><span class="line">plot<span class="punctuation">(</span>lnd, col = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">cent_lnd &lt;- gCentroid<span class="punctuation">(</span>lnd[lnd$name == <span class="string">&quot;City of London&quot;</span>,]<span class="punctuation">)</span> </span><br><span class="line">points<span class="punctuation">(</span>cent_lnd, cex = <span class="number">3</span><span class="punctuation">)</span></span><br><span class="line">lnd_buffer &lt;- gBuffer<span class="punctuation">(</span>spgeom = cent_lnd, width = <span class="number">10000</span><span class="punctuation">)</span> </span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>2:绘制底图<br>3:寻找质心<br>4:查看质心位置<br>5:构建10km的缓冲区</p>
-</blockquote>
-<h2 id="方法一：相交区域"><a href="#方法一：相交区域" class="headerlink" title="方法一：相交区域"></a>方法一：相交区域</h2><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line">lnd_central &lt;- lnd[lnd_buffer,] <span class="comment"># the selection is too big!</span></span><br><span class="line">plot<span class="params">(lnd_central, <span class="attr">col</span> = &quot;lightblue&quot;, <span class="attr">add</span> = T)</span></span><br><span class="line">plot<span class="params">(lnd_buffer, <span class="attr">add</span> = T)</span> <span class="comment"># some areas just touch the buffer</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1:选取相交区域<br>2:绘图<br>3:绘制缓冲线</p>
-</blockquote>
-<h2 id="方法二：内部缓冲点"><a href="#方法二：内部缓冲点" class="headerlink" title="方法二：内部缓冲点"></a>方法二：内部缓冲点</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">plot<span class="punctuation">(</span>lnd, col = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">lnd_cents &lt;- SpatialPoints<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>,proj4string = CRS<span class="punctuation">(</span>proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span><span class="punctuation">)</span><span class="punctuation">)</span> # create spatialpoints</span><br><span class="line">sel &lt;- lnd_cents[lnd_buffer,] # select points inside buffer</span><br><span class="line">points<span class="punctuation">(</span>sel<span class="punctuation">)</span> # show where the points are located</span><br><span class="line">lnd_central &lt;- lnd[sel,] # select zones intersecting w. sel</span><br><span class="line">plot<span class="punctuation">(</span>lnd_central, add = T, col = <span class="string">&quot;lightslateblue&quot;</span>, border = <span class="string">&quot;grey&quot;</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd_buffer, add = T, border = <span class="string">&quot;green&quot;</span>, lwd = <span class="number">2</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1:由于方法一修改了底图，在此重新绘制底图<br>2:生成空间点<br>3:创建select:选取缓冲区内部的点<br>4:查询符合条件的点<br>5:选取相交区域<br>6:绘图<br>7:绘制缓冲线</p>
-</blockquote>
-<h2 id="图上增加文本"><a href="#图上增加文本" class="headerlink" title="图上增加文本"></a>图上增加文本</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">text<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>cent_lnd<span class="punctuation">)</span>, <span class="string">&quot;Central<span class="char escape_">\n</span>London&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>结果如图4所示：</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/4-set-10km-buffer-004.png?x-oss-process=style/moon" alt="图4-建立10km的缓冲区">
-
-<h1 id="象限分颜色表示"><a href="#象限分颜色表示" class="headerlink" title="象限分颜色表示"></a>象限分颜色表示</h1><h2 id="获取经纬度"><a href="#获取经纬度" class="headerlink" title="获取经纬度"></a>获取经纬度</h2><figure class="highlight lua"><table><tr><td class="code"><pre><span class="line">lng &lt;- coordinates(gCentroid(lnd))<span class="string">[[1]]</span></span><br><span class="line">lat &lt;- coordinates(gCentroid(lnd))<span class="string">[[2]]</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>coordinates(lnd): 返回两列数：第一列**<code>经度</code><strong>，第二列</strong><code>纬度</code>**。<br>2.lng: 获取经度<br>3.lat: 获取纬度<br>这个教程来自github上的一个开源项目，原项目的经纬度写反了，我发现了这个错误。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/5-my-first-pull-005.png?x-oss-process=style/moon" alt="Figure5-My first pull request">
-
-<h2 id="方向布尔值-TRUE-FALSE"><a href="#方向布尔值-TRUE-FALSE" class="headerlink" title="方向布尔值(TRUE&#x2F;FALSE)"></a>方向布尔值(TRUE&#x2F;FALSE)</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">east &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">1</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &gt; lng<span class="punctuation">)</span></span><br><span class="line">west &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">1</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &lt; lng<span class="punctuation">)</span></span><br><span class="line">north &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">2</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &gt; lat<span class="punctuation">)</span></span><br><span class="line">south &lt;- sapply<span class="punctuation">(</span>coordinates<span class="punctuation">(</span>lnd<span class="punctuation">)</span>[,<span class="number">2</span>], function<span class="punctuation">(</span>x<span class="punctuation">)</span> x &lt; lat<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="挑战"><a href="#挑战" class="headerlink" title="挑战"></a>挑战</h2><p><strong>1.以质心为标准，分颜色表示四个象限</strong></p>
-<ul>
-<li>提示1：</li>
-</ul>
-<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd)</span></span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(lnd[east &amp; north,],add = TRUE, col = <span class="string">&quot;red&quot;</span> )</span></span></span><br><span class="line"><span class="function"><span class="title">llgridlines</span><span class="params">(lnd, lty= <span class="number">3</span>, side =<span class="string">&quot;EN&quot;</span>, offset = -<span class="number">0.5</span>)</span></span></span><br></pre></td></tr></table></figure>
-
-<p><strong>2.分别将四个象限的多边形合并，即只留下四个多边形</strong></p>
-<ul>
-<li>提示2：</li>
-</ul>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">london = gUnaryUnion<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # rgeos</span><br><span class="line">plot<span class="punctuation">(</span>london<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<p>参考结果如图6所示：</p>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/6-quads-006.png?x-oss-process=style/moon" alt="图6-参考结果图">
-
-
-
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>Data Structure</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>sapply</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -913,54 +913,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
-
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Excel</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Java Web Learning Notes</title>
     <url>/posts/1689a8fa/</url>
     <content><![CDATA[<ul>
@@ -1016,6 +968,30 @@
       <tags>
         <tag>Front-end</tag>
         <tag>Java Web</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
       </tags>
   </entry>
   <entry>
@@ -1084,6 +1060,30 @@
       </categories>
       <tags>
         <tag>W3C</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
       </tags>
   </entry>
   <entry>
@@ -1172,83 +1172,32 @@
       </tags>
   </entry>
   <entry>
-    <title>别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</title>
-    <url>/posts/a7e4b912/</url>
-    <content><![CDATA[<p>用大模型批量读文献一段时间后，很多科研人都会遇到一种很诡异的体感：</p>
-<p><strong>AI 提取信息的粒度总是在忽粗忽细。</strong> 有时候，它把两篇方法前提截然不同的论文揉进同一个小标题，直接抹平了最关键的边界条件；有时候，它又盯着一段常规背景铺垫大书特书，漏掉了真正决定成败的实验细节。</p>
-<p>结果往往是：一下午“刷”完了二三十篇论文总结，满屏工整的要点让人很有收获感；可一旦合上屏幕、准备自己写方法或设计实验，脑子里留下的却只有几句放之四海而皆准的正确废话。</p>
-<p>问题不在 AI 不够聪明，而在于我们没有给它划清楚<strong>科研读文献的边界</strong>。</p>
+    <title>Impact Factors of Academic Journals in Remote Sensing</title>
+    <url>/posts/455d75bb/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Impact Factors</li>
+<li>Journals in Remote Sensing</li>
+</ul>
 <span id="more"></span>
 
 <hr>
-<h2 id="一、为什么-AI-读文献，容易制造“懂了”的错觉？"><a href="#一、为什么-AI-读文献，容易制造“懂了”的错觉？" class="headerlink" title="一、为什么 AI 读文献，容易制造“懂了”的错觉？"></a>一、为什么 AI 读文献，容易制造“懂了”的错觉？</h2><p>大模型本质上是基于大规模语料的概率生成系统，它最擅长提炼<strong>高概率的主流共识与平滑主干</strong>。</p>
-<p>但真正推动一项研究成立的，往往不是主干上的常识，而是藏在角落里的“低概率细节”：</p>
-<ul>
-<li>作者在方法里做的一项不起眼的数据过滤条件；</li>
-<li>某个模型在特定分布或尺度下的失效边界；</li>
-<li>正文一笔带过、却藏在图表残差或补充材料里的反常现象。</li>
-</ul>
-<p>当你把一篇核心论文直接丢给 AI 总结成 500 字，最先被压缩和平滑掉的，恰恰是这些最硬核、最容易引发新问题的细节。</p>
-<p>2024 年 3 月，Lisa Messeri 与 M. J. Crockett 在 <em>Nature</em> 发表了一篇极具警示意义的综述 <a href="https://doi.org/10.1038/s41586-024-07146-0"><em>Artificial intelligence and illusions of understanding in scientific research</em></a>（DOI: 10.1038&#x2F;s41586-024-07146-0）。文章系统剖析了 AI 介入科研全流程后的认知风险，提出了两个值得所有研究者警惕的概念：</p>
-<ol>
-<li><strong>理解的幻觉（Illusions of understanding）</strong>：借助 AI，我们看起来能读得更快、产得更多、解释得更流畅，但因为跳过了亲手拆解机理的摩擦过程，研究者对问题本质的真实理解反而在萎缩——<strong>“产出更多，理解更少”</strong>。</li>
-<li><strong>科学单一化（Scientific monocultures）</strong>：当大量研究者依赖相似的模型摘要与推荐视角去筛选文献和构思问题时，边缘视角、反直觉线索和冷门方法会被系统性过滤掉，整个领域的研究路径反而越走越窄。</li>
-</ol>
-<p>读完这篇 <em>Nature</em>，我才真正想明白那个“粒度忽粗忽细”的困惑：<strong>AI 不是在帮你建立科学判断，它只是在按语言概率帮你复述一个“最像标准答案的轮廓”。</strong></p>
-<hr>
-<h2 id="二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」"><a href="#二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」" class="headerlink" title="二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」"></a>二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」</h2><p>完全拒绝 AI 读文献既不现实，也没必要；真正决定科研上限的，是把<strong>“海选”</strong>和<strong>“精读”</strong>彻底分开。</p>
-<table>
-<thead>
-<tr>
-<th>环节</th>
-<th>谁来做</th>
-<th>具体做什么</th>
-<th>为什么这样分工</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>广度初筛（海选）</strong></td>
-<td><strong>AI 主导，人复核</strong></td>
-<td>跨学科关键词拓展、批量看摘要分类、剔除明显不相关文献、梳理综述脉络与术语表</td>
-<td>容错率高，省下的机械筛选时间可以全部投入核心思考</td>
-</tr>
-<tr>
-<td><strong>深度精读（基石）</strong></td>
-<td><strong>人主导，AI 仅打下手</strong></td>
-<td>逐段精读课题核心的 5~10 篇基石文献，核对原始公式、图表、附录与局限性</td>
-<td>决定你的研究品味与方法上限，跳过这一步就长不出科学直觉</td>
-</tr>
-</tbody></table>
-<p><strong>凡是构成你当前课题根基的那 5 到 10 篇核心文献，绝对不要让 AI 替你读。</strong></p>
-<p>面对这些基石论文，真正有效的读法依然很“笨”：把原文和图表摊开，顺着作者的逻辑一点点反问——</p>
-<ul>
-<li>他为什么在这里选用这种估计方法，而不是更简单的经典基线？</li>
-<li>实验里为什么排除了这一类样本或时段？如果不排除，结论还会成立吗？</li>
-<li>这张主图里误差棒最大的那几个点，背后对应的究竟是噪声，还是模型没抓住的真实机制？</li>
-</ul>
-<p><strong>AI 可以替你写脚本、理大纲、翻摘要，但它永远替你长不出「科学直觉（Scientific Intuition）」。</strong> 科学直觉不是靠背诵 100 篇摘要堆出来的，而是靠和少数几篇顶尖工作的原始细节反复正面碰撞磨出来的。</p>
-<hr>
-<h2 id="三、三条立即可用的「防幻觉读文献」实操心法"><a href="#三、三条立即可用的「防幻觉读文献」实操心法" class="headerlink" title="三、三条立即可用的「防幻觉读文献」实操心法"></a>三、三条立即可用的「防幻觉读文献」实操心法</h2><p>在日常科研里，我给自己立了三条很轻、但执行起来非常管用的硬规矩：</p>
-<ol>
-<li><strong>先建「核心精读禁区清单」</strong><br>切入任何新课题时，先用 AI 帮你从上百篇检索结果里完成粗筛，但一旦锁定最关键的 5~10 篇基石文献，立刻把它们划入“人工精读区”。对这几篇，只允许 AI 查生僻术语或解释前置数学背景，<strong>严禁用 AI 总结替代逐段阅读原文</strong>。</li>
-<li><strong>用「定位反问」替代「一键总结」</strong><br>即便是读次级辅助文献，也尽量少问“帮我总结这篇论文”。改为给 AI 下达可核验的定位指令：<em>“请指出原文哪一节、哪张图讨论了方法的适用边界和失败案例，并给出原文对应段落。”</em> 然后亲自翻回原文核对那张图、那段话，既提速又不丢精度。</li>
-<li><strong>每周一次「合上屏幕 3 分钟白纸复述」</strong><br>每周挑出你读过最重要的一篇论文，关掉 AI 对话窗和所有笔记，用 3 分钟在空白页上写出四件事：<strong>研究真问题、核心假设、最硬的证据图、以及它的致命局限</strong>。如果笔下只有宏大而空泛的形容词、写不出具体机制和约束条件，那就是明确信号——这篇你其实还没读透，只是产生了“理解的幻觉”。</li>
-</ol>
-<hr>
-<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>AI 工具越强大，<strong>“知道什么不该交给 AI”</strong>就越是一种稀缺能力。把广度检索和机械整理大胆交给模型，把最耗神的基石精读、质疑与直觉训练牢牢攥在自己手里，这大概就是普通研究者在 AI 时代守住专业护城河最朴素的方式。</p>
-<hr>
-<h3 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h3><ul>
-<li>Messeri, L., &amp; Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. <em>Nature</em>, 627(8002), 49–58. <a href="https://doi.org/10.1038/s41586-024-07146-0">https://doi.org/10.1038/s41586-024-07146-0</a></li>
-</ul>
+<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
+<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
 ]]></content>
       <categories>
-        <category>科研方法</category>
+        <category>Paper</category>
+        <category>Remote Sensing</category>
       </categories>
       <tags>
-        <tag>AI4Science</tag>
-        <tag>科研方法</tag>
-        <tag>文献阅读</tag>
-        <tag>科学直觉</tag>
+        <tag>Remote Sensing</tag>
+        <tag>Impact Factors</tag>
       </tags>
   </entry>
   <entry>
@@ -1465,35 +1414,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Impact Factors of Academic Journals in Remote Sensing</title>
-    <url>/posts/455d75bb/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Impact Factors</li>
-<li>Journals in Remote Sensing</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
-<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
-]]></content>
-      <categories>
-        <category>Paper</category>
-        <category>Remote Sensing</category>
-      </categories>
-      <tags>
-        <tag>Remote Sensing</tag>
-        <tag>Impact Factors</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>pyc 反编译为 py 文件</title>
     <url>/posts/7846f4cc/</url>
     <content><![CDATA[<ul>
@@ -1526,6 +1446,86 @@
       <tags>
         <tag>Python</tag>
         <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</title>
+    <url>/posts/a7e4b912/</url>
+    <content><![CDATA[<p>用大模型批量读文献一段时间后，很多科研人都会遇到一种很诡异的体感：</p>
+<p><strong>AI 提取信息的粒度总是在忽粗忽细。</strong> 有时候，它把两篇方法前提截然不同的论文揉进同一个小标题，直接抹平了最关键的边界条件；有时候，它又盯着一段常规背景铺垫大书特书，漏掉了真正决定成败的实验细节。</p>
+<p>结果往往是：一下午“刷”完了二三十篇论文总结，满屏工整的要点让人很有收获感；可一旦合上屏幕、准备自己写方法或设计实验，脑子里留下的却只有几句放之四海而皆准的正确废话。</p>
+<p>问题不在 AI 不够聪明，而在于我们没有给它划清楚<strong>科研读文献的边界</strong>。</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="一、为什么-AI-读文献，容易制造“懂了”的错觉？"><a href="#一、为什么-AI-读文献，容易制造“懂了”的错觉？" class="headerlink" title="一、为什么 AI 读文献，容易制造“懂了”的错觉？"></a>一、为什么 AI 读文献，容易制造“懂了”的错觉？</h2><p>大模型本质上是基于大规模语料的概率生成系统，它最擅长提炼<strong>高概率的主流共识与平滑主干</strong>。</p>
+<p>但真正推动一项研究成立的，往往不是主干上的常识，而是藏在角落里的“低概率细节”：</p>
+<ul>
+<li>作者在方法里做的一项不起眼的数据过滤条件；</li>
+<li>某个模型在特定分布或尺度下的失效边界；</li>
+<li>正文一笔带过、却藏在图表残差或补充材料里的反常现象。</li>
+</ul>
+<p>当你把一篇核心论文直接丢给 AI 总结成 500 字，最先被压缩和平滑掉的，恰恰是这些最硬核、最容易引发新问题的细节。</p>
+<p>2024 年 3 月，Lisa Messeri 与 M. J. Crockett 在 <em>Nature</em> 发表了一篇极具警示意义的综述 <a href="https://doi.org/10.1038/s41586-024-07146-0"><em>Artificial intelligence and illusions of understanding in scientific research</em></a>（DOI: 10.1038&#x2F;s41586-024-07146-0）。文章系统剖析了 AI 介入科研全流程后的认知风险，提出了两个值得所有研究者警惕的概念：</p>
+<ol>
+<li><strong>理解的幻觉（Illusions of understanding）</strong>：借助 AI，我们看起来能读得更快、产得更多、解释得更流畅，但因为跳过了亲手拆解机理的摩擦过程，研究者对问题本质的真实理解反而在萎缩——<strong>“产出更多，理解更少”</strong>。</li>
+<li><strong>科学单一化（Scientific monocultures）</strong>：当大量研究者依赖相似的模型摘要与推荐视角去筛选文献和构思问题时，边缘视角、反直觉线索和冷门方法会被系统性过滤掉，整个领域的研究路径反而越走越窄。</li>
+</ol>
+<p>读完这篇 <em>Nature</em>，我才真正想明白那个“粒度忽粗忽细”的困惑：<strong>AI 不是在帮你建立科学判断，它只是在按语言概率帮你复述一个“最像标准答案的轮廓”。</strong></p>
+<hr>
+<h2 id="二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」"><a href="#二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」" class="headerlink" title="二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」"></a>二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」</h2><p>完全拒绝 AI 读文献既不现实，也没必要；真正决定科研上限的，是把<strong>“海选”</strong>和<strong>“精读”</strong>彻底分开。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>谁来做</th>
+<th>具体做什么</th>
+<th>为什么这样分工</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>广度初筛（海选）</strong></td>
+<td><strong>AI 主导，人复核</strong></td>
+<td>跨学科关键词拓展、批量看摘要分类、剔除明显不相关文献、梳理综述脉络与术语表</td>
+<td>容错率高，省下的机械筛选时间可以全部投入核心思考</td>
+</tr>
+<tr>
+<td><strong>深度精读（基石）</strong></td>
+<td><strong>人主导，AI 仅打下手</strong></td>
+<td>逐段精读课题核心的 5~10 篇基石文献，核对原始公式、图表、附录与局限性</td>
+<td>决定你的研究品味与方法上限，跳过这一步就长不出科学直觉</td>
+</tr>
+</tbody></table>
+<p><strong>凡是构成你当前课题根基的那 5 到 10 篇核心文献，绝对不要让 AI 替你读。</strong></p>
+<p>面对这些基石论文，真正有效的读法依然很“笨”：把原文和图表摊开，顺着作者的逻辑一点点反问——</p>
+<ul>
+<li>他为什么在这里选用这种估计方法，而不是更简单的经典基线？</li>
+<li>实验里为什么排除了这一类样本或时段？如果不排除，结论还会成立吗？</li>
+<li>这张主图里误差棒最大的那几个点，背后对应的究竟是噪声，还是模型没抓住的真实机制？</li>
+</ul>
+<p><strong>AI 可以替你写脚本、理大纲、翻摘要，但它永远替你长不出「科学直觉（Scientific Intuition）」。</strong> 科学直觉不是靠背诵 100 篇摘要堆出来的，而是靠和少数几篇顶尖工作的原始细节反复正面碰撞磨出来的。</p>
+<hr>
+<h2 id="三、三条立即可用的「防幻觉读文献」实操心法"><a href="#三、三条立即可用的「防幻觉读文献」实操心法" class="headerlink" title="三、三条立即可用的「防幻觉读文献」实操心法"></a>三、三条立即可用的「防幻觉读文献」实操心法</h2><p>在日常科研里，我给自己立了三条很轻、但执行起来非常管用的硬规矩：</p>
+<ol>
+<li><strong>先建「核心精读禁区清单」</strong><br>切入任何新课题时，先用 AI 帮你从上百篇检索结果里完成粗筛，但一旦锁定最关键的 5~10 篇基石文献，立刻把它们划入“人工精读区”。对这几篇，只允许 AI 查生僻术语或解释前置数学背景，<strong>严禁用 AI 总结替代逐段阅读原文</strong>。</li>
+<li><strong>用「定位反问」替代「一键总结」</strong><br>即便是读次级辅助文献，也尽量少问“帮我总结这篇论文”。改为给 AI 下达可核验的定位指令：<em>“请指出原文哪一节、哪张图讨论了方法的适用边界和失败案例，并给出原文对应段落。”</em> 然后亲自翻回原文核对那张图、那段话，既提速又不丢精度。</li>
+<li><strong>每周一次「合上屏幕 3 分钟白纸复述」</strong><br>每周挑出你读过最重要的一篇论文，关掉 AI 对话窗和所有笔记，用 3 分钟在空白页上写出四件事：<strong>研究真问题、核心假设、最硬的证据图、以及它的致命局限</strong>。如果笔下只有宏大而空泛的形容词、写不出具体机制和约束条件，那就是明确信号——这篇你其实还没读透，只是产生了“理解的幻觉”。</li>
+</ol>
+<hr>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>AI 工具越强大，<strong>“知道什么不该交给 AI”</strong>就越是一种稀缺能力。把广度检索和机械整理大胆交给模型，把最耗神的基石精读、质疑与直觉训练牢牢攥在自己手里，这大概就是普通研究者在 AI 时代守住专业护城河最朴素的方式。</p>
+<hr>
+<h3 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h3><ul>
+<li>Messeri, L., &amp; Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. <em>Nature</em>, 627(8002), 49–58. <a href="https://doi.org/10.1038/s41586-024-07146-0">https://doi.org/10.1038/s41586-024-07146-0</a></li>
+</ul>
+]]></content>
+      <categories>
+        <category>科研方法</category>
+      </categories>
+      <tags>
+        <tag>AI4Science</tag>
+        <tag>科研方法</tag>
+        <tag>文献阅读</tag>
+        <tag>科学直觉</tag>
       </tags>
   </entry>
   <entry>
@@ -1788,134 +1788,6 @@
       <tags>
         <tag>Ubuntu</tag>
         <tag>Shell命令</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ubuntu 18.04 装机软件</title>
-    <url>/posts/58cb065a/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li><p>QQ</p>
-</li>
-<li><p>网易云</p>
-</li>
-<li><p>MySQL</p>
-</li>
-<li><p>GMIP</p>
-</li>
-<li><p>QGIS</p>
-<p>…</p>
-</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p><a href="https://blog.csdn.net/weixin_32087115/article/details/85261860?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control">企业微信</a></p>
-<p><a href="https://www.cnblogs.com/dunitian/p/9124806.html">微信</a></p>
-<h2 id="QQ"><a href="#QQ" class="headerlink" title="QQ"></a><a href="https://im.qq.com/linuxqq/download.html">QQ</a></h2><h3 id="安装依赖"><a href="#安装依赖" class="headerlink" title="安装依赖"></a>安装依赖</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install libgtk2.0-0 <span class="comment"># Ubuntu</span></span><br><span class="line"><span class="built_in">sudo</span> yum install gtk2.x86_64 <span class="comment"># centos</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="安装deb文件"><a href="#安装deb文件" class="headerlink" title="安装deb文件"></a>安装deb文件</h3><p>双击安装或以下命令安装</p>
-<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">sudo</span> dpkg -i linuxqq_1.<span class="number">0</span>.<span class="number">1</span>-b1-<span class="number">100</span>_armhf.deb</span><br></pre></td></tr></table></figure>
-
-<h3 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> rpm -e linuxqq</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r linuxqq</span><br></pre></td></tr></table></figure>
-
-<p><a href="https://y.qq.com/download/download.html">QQ音乐</a></p>
-<p><a href="https://music.163.com/#/download">网易云</a></p>
-<h2 id="破解软件网站"><a href="#破解软件网站" class="headerlink" title="破解软件网站"></a><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html#download-explan">破解软件网站</a></h2><h2 id="Pychrome"><a href="#Pychrome" class="headerlink" title="Pychrome"></a>Pychrome</h2><p>sudo snap install [pycharm-professional|pycharm-community] –classic</p>
-<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">sudo snap install pycharm-professional <span class="attr">--classic</span></span><br><span class="line">sudo snap install <span class="selector-attr">[pycharm-community]</span> <span class="attr">--classic</span></span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.wuaisite.com/post-116.html">激活码分享网址</a></p>
-<h2 id="软件安装到一半重装"><a href="#软件安装到一半重装" class="headerlink" title="软件安装到一半重装"></a>软件安装到一半重装</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get install --reinstall name</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装Google-Pinyin"><a href="#安装Google-Pinyin" class="headerlink" title="安装Google Pinyin"></a><a href="https://www.jianshu.com/p/180cd9634b4a">安装Google Pinyin</a></h2><p>调整输入法框大小</p>
-<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">cd <span class="regexp">/usr/</span>share<span class="regexp">/fcitx/</span>skin<span class="regexp">/default/</span></span><br><span class="line">sudo vim fcitx_skin.conf</span><br></pre></td></tr></table></figure>
-
-<p>fontsize 15<br>mennu size 15</p>
-<h2 id="Synaptic"><a href="#Synaptic" class="headerlink" title="Synaptic"></a>Synaptic</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install synaptic</span><br></pre></td></tr></table></figure>
-
-<h2 id="Lantern"><a href="#Lantern" class="headerlink" title="Lantern"></a><a href="https://github.com/getlantern/lantern">Lantern</a></h2><h2 id="Typora"><a href="#Typora" class="headerlink" title="Typora"></a><a href="https://www.typora.io/#linux">Typora</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">or run:</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">sudo</span> apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BA300B7755AFCFAE</span></span><br><span class="line">wget -qO - https://typora.io/linux/public-key.asc | sudo apt-key add -</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">add Typora<span class="string">&#x27;s repository</span></span></span><br><span class="line"></span><br><span class="line">sudo add-apt-repository &#x27;deb https://typora.io/linux ./&#x27;</span><br><span class="line"></span><br><span class="line">sudo apt-get update</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="string">install typora</span></span></span><br><span class="line"></span><br><span class="line">sudo apt-get install typora</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h2 id="Pandoc"><a href="#Pandoc" class="headerlink" title="Pandoc"></a><a href="https://github.com/jgm/pandoc/releases/tag/2.9.2">Pandoc</a></h2><p>Pandoc is a Haskell library for converting from one markup format to another, and a command-line tool that uses this library.</p>
-<h2 id="mathpix-snipping-Tool"><a href="#mathpix-snipping-Tool" class="headerlink" title="mathpix snipping Tool"></a><a href="https://mathpix.com/">mathpix snipping Tool</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo snap install mathpix-snipping-tool</span><br></pre></td></tr></table></figure>
-
-<h2 id="R"><a href="#R" class="headerlink" title="R"></a><a href="https://cloud.r-project.org/">R</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install r-base</span><br><span class="line">sudo apt-get install r-base-dev</span><br></pre></td></tr></table></figure>
-
-<h2 id="update-R-packages"><a href="#update-R-packages" class="headerlink" title="update R packages:"></a>update R packages:</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get upgrade</span><br></pre></td></tr></table></figure>
-
-<h2 id="RStudio"><a href="#RStudio" class="headerlink" title="RStudio"></a><a href="https://rstudio.com/products/rstudio/download/#download">RStudio</a></h2><h2 id="Anaconda-3"><a href="#Anaconda-3" class="headerlink" title="Anaconda 3"></a><a href="https://www.anaconda.com/products/individual">Anaconda 3</a></h2><p>download <a href="https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh">64-Bit (x86) Installer (522 MB)</a></p>
-<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">cd <span class="title class_">Downloads</span></span><br><span class="line">bash <span class="title class_">Anaconda3</span>-`<span class="title class_">Press</span> <span class="title class_">Tab</span>`</span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.jianshu.com/p/9a0172ae005f">Python,Anaconda简介安装使用教程</a></p>
-<figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">创建新环境</span><br><span class="line">如果要安装指定的版本号，则只需要在包名后面以=和版本号的形式执行。如：conda <span class="keyword">create</span> <span class="comment">--name python2 python=2.7，即创建一个名为“python2”的环境，环境中安装版本为2.7的python。</span></span><br><span class="line"></span><br><span class="line">如果要在新创建的环境中创建多个包，则直接在后以空格隔开，添加多个包名即可。如：conda <span class="keyword">create</span> -n python3 python=<span class="number">3.5</span> numpy pandas，即创建一个名为“python3”的环境，环境中安装版本为<span class="number">3.5</span>的python，同时也安装了numpy和pandas。</span><br><span class="line"><span class="comment">--name同样可以替换为-n。</span></span><br><span class="line"></span><br><span class="line">显示已创建环境</span><br><span class="line"></span><br><span class="line">conda <span class="keyword">info</span> <span class="comment">--envs</span></span><br><span class="line">或</span><br><span class="line">conda <span class="keyword">info</span> -e</span><br><span class="line">或</span><br><span class="line">conda envlist</span><br><span class="line"></span><br><span class="line">复制环境</span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name--clone</span></span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name py2 --clone python2，即为克隆名为“python2”的环境，克隆后的新环境名为“py2”。此时，环境中将同时存在“python2”和“py2”环境，且两个环境的配置相同。</span></span><br><span class="line"></span><br><span class="line">删除环境</span><br><span class="line">conda remove <span class="comment">--name--all</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h2 id="Shutter"><a href="#Shutter" class="headerlink" title="Shutter"></a><a href="https://shutter-project.org/">Shutter</a></h2><p>截图与快捷编辑软件</p>
-<p>Shutter is a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, <a href="http://www.opensource.org/docs/definition.php">open-source</a>, and licensed under <a href="http://www.gnu.org/licenses/gpl-3.0.html">GPL v3</a>.</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt-get update</span><br><span class="line"><span class="built_in">sudo</span> apt install shutter</span><br></pre></td></tr></table></figure>
-
-<h2 id="GMIP"><a href="#GMIP" class="headerlink" title="GMIP"></a><a href="https://www.gimp.org/">GMIP</a></h2><p>This is the official website of the GNU Image Manipulation Program (GIMP).</p>
-<p>GIMP is a cross-platform image editor available for GNU&#x2F;Linux, OS X, Windows and more operating systems. It is <a href="https://www.gnu.org/philosophy/free-sw.html">free software</a>, you can change its <a href="https://git.gnome.org/browse/gimp">source code</a> and <a href="https://www.gnu.org/licenses/quick-guide-gplv3.en.html">distribute</a> your changes.</p>
-<p>Whether you are a graphic designer, photographer, illustrator, or scientist, GIMP provides you with sophisticated tools to get your job done. You can further enhance your productivity with GIMP thanks to many customization options and 3rd party plugins.</p>
-<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install gimp</span><br></pre></td></tr></table></figure>
-
-<p>安装插件</p>
-<figure class="highlight armasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">sudo</span> apt-<span class="meta">get</span> install gimp-plugin-registry gimp-<span class="meta">data</span>-extras</span><br></pre></td></tr></table></figure>
-
-<h2 id="indicator-stickynotes"><a href="#indicator-stickynotes" class="headerlink" title="indicator-stickynotes"></a><a href="https://launchpad.net/indicator-stickynotes/">indicator-stickynotes</a></h2><p>桌面便签工具，入门级，功能简单</p>
-<figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">sudo<span class="built_in"> add-apt-repository </span>ppa:umang/indicator-stickynotes</span><br><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install indicator-stickynotes</span><br></pre></td></tr></table></figure>
-
-<h2 id="QGIS"><a href="#QGIS" class="headerlink" title="QGIS"></a><a href="https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu">QGIS</a></h2><h2 id="VS-Code"><a href="#VS-Code" class="headerlink" title="VS Code"></a><a href="https://code.visualstudio.com/Download#">VS Code</a></h2><h2 id="向日葵"><a href="#向日葵" class="headerlink" title="向日葵"></a><a href="https://sunlogin.oray.com/download/">向日葵</a></h2><ul>
-<li>卸载向日葵</li>
-</ul>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> dpkg -l | grep sunlogin</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r sunloginclient</span><br></pre></td></tr></table></figure>
-
-<h2 id="MySQL"><a href="#MySQL" class="headerlink" title="MySQL"></a><a href="https://www.cnblogs.com/opsprobe/p/9126864.html">MySQL</a></h2><h2 id="calibre"><a href="#calibre" class="headerlink" title="calibre"></a>calibre</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install calibre</span><br></pre></td></tr></table></figure>
-
-<p>将<code>.desktop</code>启动程序添加到<code>calibre</code>的内置电子书阅读器中：</p>
-<ol>
-<li><p>在<code>~/.local/share/applications</code>中创建一个新的<code>.desktop</code>文件：</p>
-<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">gedit ~<span class="regexp">/.local/</span>share<span class="regexp">/applications/</span>calibre-ebook-viewer.desktop</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>将以下段落复制并粘贴到文件中：</p>
-<figure class="highlight freedesktop"><table><tr><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env xdg-open</span></span><br><span class="line"></span><br><span class="line"><span class="section">[Desktop Entry]</span></span><br><span class="line"><span class="attr">Version</span><span class="operator">=</span>1.0</span><br><span class="line"><span class="attr">Type</span><span class="operator">=</span><span class="literal">Application</span></span><br><span class="line"><span class="attr">Terminal</span><span class="operator">=</span><span class="literal">false</span></span><br><span class="line"><span class="attr">Icon</span><span class="operator">=</span>calibre</span><br><span class="line"><span class="attr">Exec</span><span class="operator">=</span>ebook-viewer</span><br><span class="line"><span class="attr">Name</span><span class="operator">=</span>Calibre Ebook Viewer</span><br><span class="line"><span class="attr">Comment</span><span class="operator">=</span>Display .epub files and other ebook formats</span><br><span class="line"><span class="attr">MimeType</span><span class="operator">=</span>application/x-mobipocket-ebook;application/epub+zip;</span><br><span class="line"><span class="attr">StartupWMClass</span><span class="operator">=</span>calibre-ebook-viewer</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>保存文件。您现在应该可以从短划线和右键单击”Open with”菜单启动Calibre的内置电子书阅读器。</p>
-</li>
-</ol>
-<h2 id="SQL-Server"><a href="#SQL-Server" class="headerlink" title="SQL Server"></a><a href="https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15">SQL Server</a></h2><figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">wget -qO- https://packages.microsoft.com/keys/microsoft.<span class="keyword">asc</span> | sudo apt-key <span class="keyword">add</span> -</span><br><span class="line"></span><br><span class="line">sudo <span class="keyword">add</span>-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/18.04/mssql-server-2019.list)&quot;</span><br><span class="line"></span><br><span class="line">sudo apt-<span class="keyword">get</span> <span class="keyword">update</span></span><br><span class="line">sudo apt-<span class="keyword">get</span> install -y mssql-<span class="keyword">server</span></span><br><span class="line"></span><br><span class="line">sudo /opt/mssql/bin/mssql-conf setup</span><br><span class="line"></span><br><span class="line">systemctl status mssql-<span class="keyword">server</span> <span class="comment">--no-pager</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">If</span> you plan <span class="keyword">to</span> <span class="keyword">connect</span> remotely, you might <span class="keyword">also</span> need <span class="keyword">to</span> <span class="keyword">open</span> the <span class="keyword">SQL</span> <span class="keyword">Server</span> TCP port (<span class="keyword">default</span> <span class="number">1433</span>) <span class="keyword">on</span> your firewall.</span><br><span class="line"></span><br><span class="line">主机 | 端口</span><br><span class="line">localhost</span><br><span class="line"><span class="number">1433</span></span><br><span class="line">用户名 | 密码</span><br><span class="line">sa</span><br><span class="line">Aasdf1234</span><br></pre></td></tr></table></figure>
-
-<h2 id="配置和安装-SQL-Server"><a href="#配置和安装-SQL-Server" class="headerlink" title="配置和安装 SQL Server"></a><a href="https://blog.csdn.net/li528405176/article/details/83414061">配置和安装 SQL Server</a></h2><h2 id="Tweak"><a href="#Tweak" class="headerlink" title="Tweak"></a>Tweak</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install gnome-tweak-tool</span><br></pre></td></tr></table></figure>
-
-<h2 id="Navicat-备用地址"><a href="#Navicat-备用地址" class="headerlink" title="Navicat 备用地址"></a><a href="https://gitee.com/kaleozhou/navicat">Navicat</a> <a href="https://www.kaleozhou.top/topics/125/activation-of-navicat15-premium-under-ubuntu-1804">备用地址</a></h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">sudo mount -o loop navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line">sudo mount -o remount,rw navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line"></span><br><span class="line">./appimagetool-x86_64.<span class="title class_">AppImage</span> navicat15 navicat15-premium-cs-pathed.<span class="title class_">AppImage</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html">破解版下载地址</a></p>
-<h2 id="Workbench"><a href="#Workbench" class="headerlink" title="Workbench"></a><a href="https://dev.mysql.com/downloads/workbench/">Workbench</a></h2><h2 id="百度网盘"><a href="#百度网盘" class="headerlink" title="百度网盘"></a><a href="http://pan.baidu.com/download">百度网盘</a></h2><h2 id="搜狗输入法"><a href="#搜狗输入法" class="headerlink" title="搜狗输入法"></a><a href="https://pinyin.sogou.com/linux/?r=pinyin">搜狗输入法</a></h2><h2 id="Citrix-Receiver"><a href="#Citrix-Receiver" class="headerlink" title="Citrix Receiver"></a>Citrix Receiver</h2><ul>
-<li><p>访问<a href="https://www.citrix.com/downloads/citrix-receiver/linux/receiver-for-linux-latest.html">下载地址</a></p>
-</li>
-<li><p>选择 Debian Packages</p>
-</li>
-<li><p>下载deb安装包</p>
-</li>
-<li><p>下载完毕后双击安装</p>
-</li>
-</ul>
-<h1 id="安装-Python-库"><a href="#安装-Python-库" class="headerlink" title="安装 Python 库"></a>安装 Python 库</h1><h2 id="安装Open-CV"><a href="#安装Open-CV" class="headerlink" title="安装Open CV"></a>安装<a href="https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html">Open CV</a></h2><h2 id="GeoPandas"><a href="#GeoPandas" class="headerlink" title="GeoPandas"></a><a href="https://geopandas.org/">GeoPandas</a></h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">conda create -n geo_env</span><br><span class="line">conda activate geo_env</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">add</span> channels conda-forge</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">set</span> channel_priority strict</span><br><span class="line">conda install <span class="attribute">python</span>=3 geopandas</span><br></pre></td></tr></table></figure>
-
-<h2 id="jupyter-切换-conda-虚拟环境"><a href="#jupyter-切换-conda-虚拟环境" class="headerlink" title="jupyter 切换 conda 虚拟环境"></a>jupyter 切换 conda 虚拟环境</h2><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">conda env list <span class="comment"># 列出虚拟环境</span></span><br><span class="line">conda activate 环境name</span><br><span class="line">conda deactivate</span><br><span class="line">conda <span class="keyword">install </span>ipykernel</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--name <span class="keyword">adda</span></span><br><span class="line"><span class="keyword"></span>或者</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--user --name geo_env --<span class="keyword">display-name </span><span class="string">&quot;Python geo_env&quot;</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="Conda环境"><a href="#Conda环境" class="headerlink" title="Conda环境"></a>Conda环境</h2><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line">conda create <span class="operator">-</span>n <span class="symbol">&lt;env_name&gt;</span> python<span class="operator">=</span><span class="number">3.6</span> <span class="comment"># 新建环境</span></span><br><span class="line">conda activate <span class="symbol">&lt;env_name&gt;</span>             <span class="comment"># 激活环境</span></span><br><span class="line">conda deactivate <span class="symbol">&lt;env_name&gt;</span>           <span class="comment"># 推出</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Software</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Software</tag>
       </tags>
   </entry>
   <entry>
@@ -2230,6 +2102,134 @@
       </tags>
   </entry>
   <entry>
+    <title>Ubuntu 18.04 装机软件</title>
+    <url>/posts/58cb065a/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li><p>QQ</p>
+</li>
+<li><p>网易云</p>
+</li>
+<li><p>MySQL</p>
+</li>
+<li><p>GMIP</p>
+</li>
+<li><p>QGIS</p>
+<p>…</p>
+</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p><a href="https://blog.csdn.net/weixin_32087115/article/details/85261860?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control">企业微信</a></p>
+<p><a href="https://www.cnblogs.com/dunitian/p/9124806.html">微信</a></p>
+<h2 id="QQ"><a href="#QQ" class="headerlink" title="QQ"></a><a href="https://im.qq.com/linuxqq/download.html">QQ</a></h2><h3 id="安装依赖"><a href="#安装依赖" class="headerlink" title="安装依赖"></a>安装依赖</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install libgtk2.0-0 <span class="comment"># Ubuntu</span></span><br><span class="line"><span class="built_in">sudo</span> yum install gtk2.x86_64 <span class="comment"># centos</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="安装deb文件"><a href="#安装deb文件" class="headerlink" title="安装deb文件"></a>安装deb文件</h3><p>双击安装或以下命令安装</p>
+<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">sudo</span> dpkg -i linuxqq_1.<span class="number">0</span>.<span class="number">1</span>-b1-<span class="number">100</span>_armhf.deb</span><br></pre></td></tr></table></figure>
+
+<h3 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> rpm -e linuxqq</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r linuxqq</span><br></pre></td></tr></table></figure>
+
+<p><a href="https://y.qq.com/download/download.html">QQ音乐</a></p>
+<p><a href="https://music.163.com/#/download">网易云</a></p>
+<h2 id="破解软件网站"><a href="#破解软件网站" class="headerlink" title="破解软件网站"></a><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html#download-explan">破解软件网站</a></h2><h2 id="Pychrome"><a href="#Pychrome" class="headerlink" title="Pychrome"></a>Pychrome</h2><p>sudo snap install [pycharm-professional|pycharm-community] –classic</p>
+<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">sudo snap install pycharm-professional <span class="attr">--classic</span></span><br><span class="line">sudo snap install <span class="selector-attr">[pycharm-community]</span> <span class="attr">--classic</span></span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.wuaisite.com/post-116.html">激活码分享网址</a></p>
+<h2 id="软件安装到一半重装"><a href="#软件安装到一半重装" class="headerlink" title="软件安装到一半重装"></a>软件安装到一半重装</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get install --reinstall name</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装Google-Pinyin"><a href="#安装Google-Pinyin" class="headerlink" title="安装Google Pinyin"></a><a href="https://www.jianshu.com/p/180cd9634b4a">安装Google Pinyin</a></h2><p>调整输入法框大小</p>
+<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">cd <span class="regexp">/usr/</span>share<span class="regexp">/fcitx/</span>skin<span class="regexp">/default/</span></span><br><span class="line">sudo vim fcitx_skin.conf</span><br></pre></td></tr></table></figure>
+
+<p>fontsize 15<br>mennu size 15</p>
+<h2 id="Synaptic"><a href="#Synaptic" class="headerlink" title="Synaptic"></a>Synaptic</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install synaptic</span><br></pre></td></tr></table></figure>
+
+<h2 id="Lantern"><a href="#Lantern" class="headerlink" title="Lantern"></a><a href="https://github.com/getlantern/lantern">Lantern</a></h2><h2 id="Typora"><a href="#Typora" class="headerlink" title="Typora"></a><a href="https://www.typora.io/#linux">Typora</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">or run:</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">sudo</span> apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BA300B7755AFCFAE</span></span><br><span class="line">wget -qO - https://typora.io/linux/public-key.asc | sudo apt-key add -</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">add Typora<span class="string">&#x27;s repository</span></span></span><br><span class="line"></span><br><span class="line">sudo add-apt-repository &#x27;deb https://typora.io/linux ./&#x27;</span><br><span class="line"></span><br><span class="line">sudo apt-get update</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="string">install typora</span></span></span><br><span class="line"></span><br><span class="line">sudo apt-get install typora</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h2 id="Pandoc"><a href="#Pandoc" class="headerlink" title="Pandoc"></a><a href="https://github.com/jgm/pandoc/releases/tag/2.9.2">Pandoc</a></h2><p>Pandoc is a Haskell library for converting from one markup format to another, and a command-line tool that uses this library.</p>
+<h2 id="mathpix-snipping-Tool"><a href="#mathpix-snipping-Tool" class="headerlink" title="mathpix snipping Tool"></a><a href="https://mathpix.com/">mathpix snipping Tool</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo snap install mathpix-snipping-tool</span><br></pre></td></tr></table></figure>
+
+<h2 id="R"><a href="#R" class="headerlink" title="R"></a><a href="https://cloud.r-project.org/">R</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install r-base</span><br><span class="line">sudo apt-get install r-base-dev</span><br></pre></td></tr></table></figure>
+
+<h2 id="update-R-packages"><a href="#update-R-packages" class="headerlink" title="update R packages:"></a>update R packages:</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get upgrade</span><br></pre></td></tr></table></figure>
+
+<h2 id="RStudio"><a href="#RStudio" class="headerlink" title="RStudio"></a><a href="https://rstudio.com/products/rstudio/download/#download">RStudio</a></h2><h2 id="Anaconda-3"><a href="#Anaconda-3" class="headerlink" title="Anaconda 3"></a><a href="https://www.anaconda.com/products/individual">Anaconda 3</a></h2><p>download <a href="https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh">64-Bit (x86) Installer (522 MB)</a></p>
+<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">cd <span class="title class_">Downloads</span></span><br><span class="line">bash <span class="title class_">Anaconda3</span>-`<span class="title class_">Press</span> <span class="title class_">Tab</span>`</span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.jianshu.com/p/9a0172ae005f">Python,Anaconda简介安装使用教程</a></p>
+<figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">创建新环境</span><br><span class="line">如果要安装指定的版本号，则只需要在包名后面以=和版本号的形式执行。如：conda <span class="keyword">create</span> <span class="comment">--name python2 python=2.7，即创建一个名为“python2”的环境，环境中安装版本为2.7的python。</span></span><br><span class="line"></span><br><span class="line">如果要在新创建的环境中创建多个包，则直接在后以空格隔开，添加多个包名即可。如：conda <span class="keyword">create</span> -n python3 python=<span class="number">3.5</span> numpy pandas，即创建一个名为“python3”的环境，环境中安装版本为<span class="number">3.5</span>的python，同时也安装了numpy和pandas。</span><br><span class="line"><span class="comment">--name同样可以替换为-n。</span></span><br><span class="line"></span><br><span class="line">显示已创建环境</span><br><span class="line"></span><br><span class="line">conda <span class="keyword">info</span> <span class="comment">--envs</span></span><br><span class="line">或</span><br><span class="line">conda <span class="keyword">info</span> -e</span><br><span class="line">或</span><br><span class="line">conda envlist</span><br><span class="line"></span><br><span class="line">复制环境</span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name--clone</span></span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name py2 --clone python2，即为克隆名为“python2”的环境，克隆后的新环境名为“py2”。此时，环境中将同时存在“python2”和“py2”环境，且两个环境的配置相同。</span></span><br><span class="line"></span><br><span class="line">删除环境</span><br><span class="line">conda remove <span class="comment">--name--all</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h2 id="Shutter"><a href="#Shutter" class="headerlink" title="Shutter"></a><a href="https://shutter-project.org/">Shutter</a></h2><p>截图与快捷编辑软件</p>
+<p>Shutter is a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, <a href="http://www.opensource.org/docs/definition.php">open-source</a>, and licensed under <a href="http://www.gnu.org/licenses/gpl-3.0.html">GPL v3</a>.</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt-get update</span><br><span class="line"><span class="built_in">sudo</span> apt install shutter</span><br></pre></td></tr></table></figure>
+
+<h2 id="GMIP"><a href="#GMIP" class="headerlink" title="GMIP"></a><a href="https://www.gimp.org/">GMIP</a></h2><p>This is the official website of the GNU Image Manipulation Program (GIMP).</p>
+<p>GIMP is a cross-platform image editor available for GNU&#x2F;Linux, OS X, Windows and more operating systems. It is <a href="https://www.gnu.org/philosophy/free-sw.html">free software</a>, you can change its <a href="https://git.gnome.org/browse/gimp">source code</a> and <a href="https://www.gnu.org/licenses/quick-guide-gplv3.en.html">distribute</a> your changes.</p>
+<p>Whether you are a graphic designer, photographer, illustrator, or scientist, GIMP provides you with sophisticated tools to get your job done. You can further enhance your productivity with GIMP thanks to many customization options and 3rd party plugins.</p>
+<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install gimp</span><br></pre></td></tr></table></figure>
+
+<p>安装插件</p>
+<figure class="highlight armasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">sudo</span> apt-<span class="meta">get</span> install gimp-plugin-registry gimp-<span class="meta">data</span>-extras</span><br></pre></td></tr></table></figure>
+
+<h2 id="indicator-stickynotes"><a href="#indicator-stickynotes" class="headerlink" title="indicator-stickynotes"></a><a href="https://launchpad.net/indicator-stickynotes/">indicator-stickynotes</a></h2><p>桌面便签工具，入门级，功能简单</p>
+<figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">sudo<span class="built_in"> add-apt-repository </span>ppa:umang/indicator-stickynotes</span><br><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install indicator-stickynotes</span><br></pre></td></tr></table></figure>
+
+<h2 id="QGIS"><a href="#QGIS" class="headerlink" title="QGIS"></a><a href="https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu">QGIS</a></h2><h2 id="VS-Code"><a href="#VS-Code" class="headerlink" title="VS Code"></a><a href="https://code.visualstudio.com/Download#">VS Code</a></h2><h2 id="向日葵"><a href="#向日葵" class="headerlink" title="向日葵"></a><a href="https://sunlogin.oray.com/download/">向日葵</a></h2><ul>
+<li>卸载向日葵</li>
+</ul>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> dpkg -l | grep sunlogin</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r sunloginclient</span><br></pre></td></tr></table></figure>
+
+<h2 id="MySQL"><a href="#MySQL" class="headerlink" title="MySQL"></a><a href="https://www.cnblogs.com/opsprobe/p/9126864.html">MySQL</a></h2><h2 id="calibre"><a href="#calibre" class="headerlink" title="calibre"></a>calibre</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install calibre</span><br></pre></td></tr></table></figure>
+
+<p>将<code>.desktop</code>启动程序添加到<code>calibre</code>的内置电子书阅读器中：</p>
+<ol>
+<li><p>在<code>~/.local/share/applications</code>中创建一个新的<code>.desktop</code>文件：</p>
+<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">gedit ~<span class="regexp">/.local/</span>share<span class="regexp">/applications/</span>calibre-ebook-viewer.desktop</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>将以下段落复制并粘贴到文件中：</p>
+<figure class="highlight freedesktop"><table><tr><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env xdg-open</span></span><br><span class="line"></span><br><span class="line"><span class="section">[Desktop Entry]</span></span><br><span class="line"><span class="attr">Version</span><span class="operator">=</span>1.0</span><br><span class="line"><span class="attr">Type</span><span class="operator">=</span><span class="literal">Application</span></span><br><span class="line"><span class="attr">Terminal</span><span class="operator">=</span><span class="literal">false</span></span><br><span class="line"><span class="attr">Icon</span><span class="operator">=</span>calibre</span><br><span class="line"><span class="attr">Exec</span><span class="operator">=</span>ebook-viewer</span><br><span class="line"><span class="attr">Name</span><span class="operator">=</span>Calibre Ebook Viewer</span><br><span class="line"><span class="attr">Comment</span><span class="operator">=</span>Display .epub files and other ebook formats</span><br><span class="line"><span class="attr">MimeType</span><span class="operator">=</span>application/x-mobipocket-ebook;application/epub+zip;</span><br><span class="line"><span class="attr">StartupWMClass</span><span class="operator">=</span>calibre-ebook-viewer</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>保存文件。您现在应该可以从短划线和右键单击”Open with”菜单启动Calibre的内置电子书阅读器。</p>
+</li>
+</ol>
+<h2 id="SQL-Server"><a href="#SQL-Server" class="headerlink" title="SQL Server"></a><a href="https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15">SQL Server</a></h2><figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">wget -qO- https://packages.microsoft.com/keys/microsoft.<span class="keyword">asc</span> | sudo apt-key <span class="keyword">add</span> -</span><br><span class="line"></span><br><span class="line">sudo <span class="keyword">add</span>-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/18.04/mssql-server-2019.list)&quot;</span><br><span class="line"></span><br><span class="line">sudo apt-<span class="keyword">get</span> <span class="keyword">update</span></span><br><span class="line">sudo apt-<span class="keyword">get</span> install -y mssql-<span class="keyword">server</span></span><br><span class="line"></span><br><span class="line">sudo /opt/mssql/bin/mssql-conf setup</span><br><span class="line"></span><br><span class="line">systemctl status mssql-<span class="keyword">server</span> <span class="comment">--no-pager</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">If</span> you plan <span class="keyword">to</span> <span class="keyword">connect</span> remotely, you might <span class="keyword">also</span> need <span class="keyword">to</span> <span class="keyword">open</span> the <span class="keyword">SQL</span> <span class="keyword">Server</span> TCP port (<span class="keyword">default</span> <span class="number">1433</span>) <span class="keyword">on</span> your firewall.</span><br><span class="line"></span><br><span class="line">主机 | 端口</span><br><span class="line">localhost</span><br><span class="line"><span class="number">1433</span></span><br><span class="line">用户名 | 密码</span><br><span class="line">sa</span><br><span class="line">Aasdf1234</span><br></pre></td></tr></table></figure>
+
+<h2 id="配置和安装-SQL-Server"><a href="#配置和安装-SQL-Server" class="headerlink" title="配置和安装 SQL Server"></a><a href="https://blog.csdn.net/li528405176/article/details/83414061">配置和安装 SQL Server</a></h2><h2 id="Tweak"><a href="#Tweak" class="headerlink" title="Tweak"></a>Tweak</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install gnome-tweak-tool</span><br></pre></td></tr></table></figure>
+
+<h2 id="Navicat-备用地址"><a href="#Navicat-备用地址" class="headerlink" title="Navicat 备用地址"></a><a href="https://gitee.com/kaleozhou/navicat">Navicat</a> <a href="https://www.kaleozhou.top/topics/125/activation-of-navicat15-premium-under-ubuntu-1804">备用地址</a></h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">sudo mount -o loop navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line">sudo mount -o remount,rw navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line"></span><br><span class="line">./appimagetool-x86_64.<span class="title class_">AppImage</span> navicat15 navicat15-premium-cs-pathed.<span class="title class_">AppImage</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html">破解版下载地址</a></p>
+<h2 id="Workbench"><a href="#Workbench" class="headerlink" title="Workbench"></a><a href="https://dev.mysql.com/downloads/workbench/">Workbench</a></h2><h2 id="百度网盘"><a href="#百度网盘" class="headerlink" title="百度网盘"></a><a href="http://pan.baidu.com/download">百度网盘</a></h2><h2 id="搜狗输入法"><a href="#搜狗输入法" class="headerlink" title="搜狗输入法"></a><a href="https://pinyin.sogou.com/linux/?r=pinyin">搜狗输入法</a></h2><h2 id="Citrix-Receiver"><a href="#Citrix-Receiver" class="headerlink" title="Citrix Receiver"></a>Citrix Receiver</h2><ul>
+<li><p>访问<a href="https://www.citrix.com/downloads/citrix-receiver/linux/receiver-for-linux-latest.html">下载地址</a></p>
+</li>
+<li><p>选择 Debian Packages</p>
+</li>
+<li><p>下载deb安装包</p>
+</li>
+<li><p>下载完毕后双击安装</p>
+</li>
+</ul>
+<h1 id="安装-Python-库"><a href="#安装-Python-库" class="headerlink" title="安装 Python 库"></a>安装 Python 库</h1><h2 id="安装Open-CV"><a href="#安装Open-CV" class="headerlink" title="安装Open CV"></a>安装<a href="https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html">Open CV</a></h2><h2 id="GeoPandas"><a href="#GeoPandas" class="headerlink" title="GeoPandas"></a><a href="https://geopandas.org/">GeoPandas</a></h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">conda create -n geo_env</span><br><span class="line">conda activate geo_env</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">add</span> channels conda-forge</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">set</span> channel_priority strict</span><br><span class="line">conda install <span class="attribute">python</span>=3 geopandas</span><br></pre></td></tr></table></figure>
+
+<h2 id="jupyter-切换-conda-虚拟环境"><a href="#jupyter-切换-conda-虚拟环境" class="headerlink" title="jupyter 切换 conda 虚拟环境"></a>jupyter 切换 conda 虚拟环境</h2><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">conda env list <span class="comment"># 列出虚拟环境</span></span><br><span class="line">conda activate 环境name</span><br><span class="line">conda deactivate</span><br><span class="line">conda <span class="keyword">install </span>ipykernel</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--name <span class="keyword">adda</span></span><br><span class="line"><span class="keyword"></span>或者</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--user --name geo_env --<span class="keyword">display-name </span><span class="string">&quot;Python geo_env&quot;</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="Conda环境"><a href="#Conda环境" class="headerlink" title="Conda环境"></a>Conda环境</h2><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line">conda create <span class="operator">-</span>n <span class="symbol">&lt;env_name&gt;</span> python<span class="operator">=</span><span class="number">3.6</span> <span class="comment"># 新建环境</span></span><br><span class="line">conda activate <span class="symbol">&lt;env_name&gt;</span>             <span class="comment"># 激活环境</span></span><br><span class="line">conda deactivate <span class="symbol">&lt;env_name&gt;</span>           <span class="comment"># 推出</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Software</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>如果“苏格拉底”会说话</title>
     <url>/posts/dbf3ad77/</url>
     <content><![CDATA[<ul>
@@ -2248,6 +2248,195 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 下篇：理性的衰落！哲学家们都干了些什么...</title>
+    <url>/posts/1828c993/</url>
+    <content><![CDATA[<ul>
+<li>西方哲学史</li>
+<li>哲学家</li>
+<li>科学</li>
+</ul>
+<p>上篇最后的结论是： 追求个人幸福的最高境界，不是纵欲，而是内心的平静。<br>下篇又将得到什么呢？人生的终极意义真的存在吗？</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="第一章-傲慢与偏见"><a href="#第一章-傲慢与偏见" class="headerlink" title="第一章 傲慢与偏见"></a>第一章 傲慢与偏见</h2><blockquote>
+<p>黑格尔是形而上学的巅峰，他创造了一个史上最完备、最庞大的形而上学世界。黑格尔在生前就获得了巨大的声望。在他50岁的时候，黑格尔正在柏林大学当教授。不久以后，他将会出任柏林大学的校长，他的学说将被钦定为国家的官方学说。此时的他虽然还没有混到被举国崇拜的地步，可名气也已经很大了。</p>
+<p>然而，这时候突然有一个人站出来对黑格尔破口大骂，而且骂得超级狠。</p>
+<p>他说黑格尔是“一个平庸、无知、愚蠢、令人讨厌恶心的江湖骗子”。</p>
+<p>这人叫叔本华，没什么背景，也没正经工作，整天闲晃着。出过一两本哲学书。</p>
+</blockquote>
+<h2 id="第二章-悲观主义"><a href="#第二章-悲观主义" class="headerlink" title="第二章 悲观主义"></a>第二章 悲观主义</h2><blockquote>
+<p>因为满足不了欲望，人会痛苦。满足了欲望，人又会产生新的、更高的欲望，还是会痛苦。</p>
+<p>叔本华还引用一句法国谚语，说明人们无止境的欲望：“更好是好的敌人。</p>
+<p>叔本华说，没用。知识越多反而越痛苦。比如植物就没什么痛苦，而越高级的生物痛苦就越多。</p>
+<p>如果相信叔本华的理论，你会觉得，无论挣再多的钱、获取再高的社会地位，得到的仍旧是不能满足的欲望和空虚。这不比混吃等死好到哪去，反而还会因为追名逐利而放纵了自己的欲望，让自己更加痛苦。这么一想，也就没有什么生活压力了。</p>
+</blockquote>
+<h2 id="第三章-理性的危机"><a href="#第三章-理性的危机" class="headerlink" title="第三章 理性的危机"></a>第三章 理性的危机</h2><blockquote>
+<p>对于哲学史来说，叔本华最大的价值不在于悲观主义的世界观，而在于他暗示了一个巨大的危机——理性没落的危机。</p>
+<p>我们研究西方哲学一直到黑格尔这里，不难看出，哲学家们都在坚守着理性不放。没有理性，我们就谈不上怀疑，谈不上辩论，谈不上构建理论。然而在叔本华的理论里，最重要的东西是什么呢？</p>
+<p>是非理性的生命意志，比理性更本质、更重要。</p>
+</blockquote>
+<h2 id="第四章-瞧！这个人"><a href="#第四章-瞧！这个人" class="headerlink" title="第四章 瞧！这个人"></a>第四章 瞧！这个人</h2><img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/Philosophy/尼采1.jpg?x-oss-process=style/moon" alt="">
+
+<blockquote>
+<p>这个年轻人就是尼采。在莱比锡的旧书店里看到《作为意志和表象的世界》的时候，他才21岁。</p>
+<p>尼采回忆说，那天他无意间拿起《作为意志和表象的世界》，突然有一个声音在耳边响起：“拿起来吧，拿回去读吧！”</p>
+<p>于是他买下这本书跑回家读，很快就对叔本华的学说着了迷，甚至于崇拜叔本华本人，模仿叔本华那极有规律的生活。</p>
+</blockquote>
+<h2 id="第五章-钢铁之躯"><a href="#第五章-钢铁之躯" class="headerlink" title="第五章 钢铁之躯"></a>第五章 钢铁之躯</h2><blockquote>
+<p>尼采把人分成了强者和弱者。强者体现了权力意志，他们的特征是积极向上、勇于进取、勇于牺牲、善于创造。弱者相反，特点是胆小、保守、善妒、虚伪。</p>
+<p>尼采把道德分成了两种。<br>他谈的第一种道德是属于弱者的道德，尼采叫它奴隶道德（又叫“畜群道德”）。<br>表面的内容是同情、仁慈、谦卑、平等。其实本质上，是弱者为了掩盖自己对强者的恐惧、嫉妒和自私，借助奴隶道德去限制强者。</p>
+<p>尼采说：“迄今为止用来使人变得道德的一切手段都是不道德的。”</p>
+<p>尼采反对人人平等，这和法国大革命也有一定的关系。在法国大革命中，带着民主之名的雅</p>
+<p>各宾派进行了恐怖统治和血腥屠杀，这让很多欧洲思想家看到了“多数暴政”的危险。在尼采看来，最聪明、最有创造力的人在这个社会里是少数，庸人总是多数，而原始的民主模式总是要少数人听多数人的话，这就等于让少数的聪明人屈服于庸常的大多数。</p>
+</blockquote>
+<h2 id="第六章-被侮辱的与被损害的"><a href="#第六章-被侮辱的与被损害的" class="headerlink" title="第六章 被侮辱的与被损害的"></a>第六章 被侮辱的与被损害的</h2><blockquote>
+<p>叔本华讨厌黑格尔，尼采喜欢叔本华，也讨厌黑格尔。现在我们要讲的，是第三个讨厌黑格尔的人。他叫克尔凯郭尔（又译祈克果），差不多和叔本华一个时代，比尼采要大一辈。</p>
+</blockquote>
+<h2 id="第七章-科学新发现：理性的反击"><a href="#第七章-科学新发现：理性的反击" class="headerlink" title="第七章 科学新发现：理性的反击"></a>第七章 科学新发现：理性的反击</h2><blockquote>
+<p>康德的形而上学很厉害，可是叔本华说的似乎也有道理，控制我们生活的，似乎是不受抑制的欲望，而不是冷静的理性。尤其是第一次和第二次世界大战，世界到处都是癫狂、绝望与毁灭，这怎么能让人相信世界是在纯理性的形而上学的统治之下呢？这更像是控制不住的生命意志在到处肆虐吧！</p>
+</blockquote>
+<h2 id="第八章-人猿星球"><a href="#第八章-人猿星球" class="headerlink" title="第八章 人猿星球"></a>第八章 人猿星球</h2><blockquote>
+<p>历史上，有两次撼动人类最根本价值观的环球航行。大家都能想到，其中一次是麦哲伦的航行，它证明了地球是圆的。但很少有人知道另一次航行。</p>
+<p>它发生在1831年底，此时的东方，道光皇帝正开开心心地统治着他的大帝国，根本意识不到，还有九年，鸦片战争的第一枚炮弹就要落在中国的土地上了。在地球的另一边，一艘名为“小猎犬”号的英国军舰开始了它的第二次航行。这次航行意义之大，以至于在一百多年后，英国人把自己的火星登陆器命名为“小猎犬2”号。</p>
+<p>在“小猎犬”号上，有一个叫作达尔文的年轻人，他是个博物学家。</p>
+</blockquote>
+<h2 id="第九章-科学倒打一耙"><a href="#第九章-科学倒打一耙" class="headerlink" title="第九章 科学倒打一耙"></a>第九章 科学倒打一耙</h2><blockquote>
+<p>1826年，在俄罗斯的喀山，一位叫罗巴切夫斯基的数学家发表了一篇古怪的演讲。在严肃的学术会议上，他突然谈起什么平行线可以相交、三角形内角之和不等于180度等等古怪的定理</p>
+<p>在黎曼去世50年后，爱因斯坦创立了震惊世界的相对论。爱因斯坦证明，牛顿描述的世界不够准确，相对论才描述了世界的真实样子。<br>然而，爱因斯坦有物理理论却找不到数学工具来表达它。为此爱因斯坦苦苦思索了三年也没有结果，直到他的一位数学家朋友从旧纸堆中发现了黎曼的著作，并惊喜地发现，这理论能完美地表达相对论。</p>
+<p>从此，学术界才意识到，非欧几何学不是疯人的臆想，反倒能揭示世界的真相。</p>
+<p>我们知道，自然数包括奇数和偶数，偶数只是自然数的一部分。但是我们却可以认为偶数和全体自然数一样多！因为每提出一个自然数，都可以将它乘2，找到一个和它对应的偶数。按照这个方法，无论找到多少自然数，我们都能找到一样多的偶数。所以，“整体大于部分”的概念在无穷大的集合中是有问题的</p>
+<p>第一，光速是永恒不变的。我们在前进的自行车上打手电筒发出的光速，和我们站着不动打手电筒的光速一样。</p>
+<p>第二，说一个宇宙飞船接近光速，飞船之外的人去看这个飞船，会发现飞船的时间变慢了，长度也缩短了。然而飞船内部的人却没有感觉。</p>
+<p>广义相对论的意思是说，当空间中存在物质和能量的时候，空间就会受到影响而弯曲，质能越大，空间弯曲得越厉害。引力就是这种空间弯曲产生的。</p>
+<p>有一个非常形象的比喻。好比我们的空间是一张抻平的床单，当我们往上放一个木球的时候，床单会被压下去，那么木球周围其他更轻的小球就会滚向木球，看上去就好像小球被木球吸引了一样。假如放的是铅球呢，床单会被压得更严重，造成的空间扭曲更大，引力也就更大。</p>
+<p>相对论的发现也正好证明休谟怀疑论的正确。休谟说，无论我们过去看到多少重复发生的事件，我们也不能断言这事件</p>
+<p>在未来一定会再次发生。无论太阳升起过多少次，也不能肯定明天太阳一定会再次升起。当时很多人都觉得他是抬杠。</p>
+<p>可是在相对论出现之前，全世界范围内的各种科学实验、天文观测和机械生产，无数次证明了牛顿力学是正确的。可接下来的结果呢，有一天人们发现：哇咧，新的观测数据真的就出现例外了，真的就不符合预测了！这不就是休谟的预言吗？</p>
+<p>比如目前能观测到的最远距离好像是120亿光年。但光速是恒定的，120亿光年的意思就是说，来自那个地方的光得花120亿年才能照到地球上来。因此我们所看到的120亿光年远的宇宙，只能是它120亿年前的样子。后来它变成什么样子了，今天它是什么样子，因为它发出的光线还没到地球，我们就不知道了。</p>
+<p>物理学家们在研究量子的时候发现了一个奇怪的现象。物理学家观测一个电子，越是精确地确定其位置，就越无法确定它的动量；越是想更精确地测定它的动量，就越测量不到它的位置。这并不是因为科学家的观测技术不行，而是由严格的理论决定的。这个规律叫作“海森堡测不准原理”或者“海森堡不确定性原理”。</p>
+<p>还有电子的“波粒二象性”。从传统意义上说，电子不可能既是波又是粒子。然而科学家在实验中发现，电子既能显示波的特性，又能显示粒子的特性，关键看科学家们用什么方法去检测它。用一种方式观测就是波，用另一种方式观测就成了粒子了。</p>
+<p>在这个问题上，爱因斯坦扮演了顽固派的角色，试图用各种办法来驳倒测不准原理，爱因斯坦有一句名言：“上帝不掷骰子。”意思是说，世界不可能真正是随机的，一切都是确定的。</p>
+<p>哲学家们很早以前就意识到了人类认识能力的局限。比如休谟认为人类不可能了解因果律，康德认为人类认识不到物自体。这些科学新发现等于佐证了哲学家们的结论。</p>
+<p>我们再说点量子力学的其他影响。<br>那就是彻底打败机械论和决定论。这对于坚持人有自由意志的学者来说是一件好事。</p>
+<p>量子的运动状态充满了随机性。</p>
+<p>海森堡则是实实在在开发过原子弹，但是在战争中，他站在了纳粹一方。</p>
+<p>美国人专门组织了特种部队，抢在其他盟国之前搜捕德国的著名科学家。结果海森堡等人就这么被美国抓去了。不过美国也不能强迫人家投靠，打探够了情报就把海森堡放了。</p>
+</blockquote>
+<h2 id="第十章-寻欢作乐"><a href="#第十章-寻欢作乐" class="headerlink" title="第十章 寻欢作乐"></a>第十章 寻欢作乐</h2><blockquote>
+<p>科学虽然倒打了理性一耙，但这一耙还不是很厉害。我们可以承认理性在宏观和微观上都有局限，但这并不是说理性在现实生活中就没地位了。在日常生活里，我们不还在用牛顿定律嘛。</p>
+<p>时间进入20世纪，理性还没有被打倒，还有很多哲学家在为理性的尊严而奋斗。</p>
+<p>这次冲到前面的，是罗素老师。</p>
+<p>罗素高寿，活了98岁。他出生的时候是中国同治十一年，颐和园还没开始建。</p>
+</blockquote>
+<h2 id="第十一章-快乐王子"><a href="#第十一章-快乐王子" class="headerlink" title="第十一章 快乐王子"></a>第十一章 快乐王子</h2><blockquote>
+<p>说到逻辑实证主义，虽然罗素也是一位干将，但贡献最大的不是罗素，而是他的学生维特根斯坦。这兄弟可能很多人没听说过，但他的经历可比罗素猛多了。<br>如果我们按照现在的习惯，管罗素叫“高富帅”的话，那么维特根斯坦的正确称呼应该是：<br>高富富富富富富富富富富帅。</p>
+</blockquote>
+<h2 id="第十二章-逻辑实证主义"><a href="#第十二章-逻辑实证主义" class="headerlink" title="第十二章 逻辑实证主义"></a>第十二章 逻辑实证主义</h2><blockquote>
+<p>维特根斯坦说：“凡是可说的事情，都可以说清楚，凡是不可说的事情，我们必须保持沉默。”</p>
+</blockquote>
+<h2 id="第十三章-实用主义"><a href="#第十三章-实用主义" class="headerlink" title="第十三章 实用主义"></a>第十三章 实用主义</h2><blockquote>
+<p>实用主义则看重科学的实用性，看到科学家没哲学家那么多废话，在科学研究中什么理论好用就相信什么。实用主义者觉得，哲学也得像科学这样，不再说空话，不再讨论空泛的大问题，而是重视哲学的实用性。</p>
+</blockquote>
+<h2 id="第十四章-终结形而上学"><a href="#第十四章-终结形而上学" class="headerlink" title="第十四章 终结形而上学"></a>第十四章 终结形而上学</h2><blockquote>
+<p>这个理论叫作“概率真理”，说科学家不可能找到绝对真理，但起码能不断提高科学理论为真的概率。可惜的是，这个理论也有问题。<br>最经典的反驳是“亨普尔悖论”。<br>概率真理认为，我们多发现一只乌鸦是黑色的，就可以增加“所有的乌鸦都是黑色的”（设为命题A）为真的概率。<br>但是，“所有的乌鸦都是黑色的”这个命题的逆否命题为“所有不是黑色的东西都不是乌鸦”（设为命题B）。从逻辑上说，A和B这两个命题是等价的。那么按照概率真理观，每发现一个不是乌鸦且不是黑色的东西，就可以增加命题A为真的概率。</p>
+<p>更荒谬的是，当这个生物学家发现一个红杯子的时候，这个观测不仅增加了“所有的乌鸦都是黑色的”为真的概率，还增加了“所有的乌鸦都是白色的”为真的概率。</p>
+<p>好，现在轮到在理论上拯救科学、又终结形而上学的家伙上场了。</p>
+<p>他叫波普尔。</p>
+<p>第二年，波普尔就意识到，在中学里除了数学学科外，学其他的科目都是在浪费光阴。16岁的时候，他决定离开学校自学</p>
+<p>波普尔看出了其中的问题，提出了一个检验科学理论的重要标准：证伪。什么是科学理论，什么不是？其中关键的标准，是看这个理论有没有可以被证伪的可能。</p>
+<p>具体来说：科学理论必须能提出一个可供证伪的事实，假如这个事实一经验证，便承认该理论是错的。<br>如果暂时没有人能证明它是错的，那它暂时就是真的。<br>比如“所有的乌鸦都是黑色的”，这就是一个可证伪的命题。这等于说“只要你能找到一只不是黑色的乌鸦，就能说明这个命题是错的”。既然我们尚未找到不是黑色的乌鸦，那么到目前为止这个命题就是暂时正确的。</p>
+<p>换句话说，所有的科学理论都是一种假说，科学家没有办法证实任何一种科学理论。但是科学理论可以给别人提供验错的机会。</p>
+<p>证伪主义的科学观是，人类提出的各种科学理论有点像是基因突变，科学家们发散思维，想出各种充满想象力的假说。证伪就如同自然环境对基因的筛选，经不住证伪的假说都被淘汰，留下的都是经得住检验的，也就是暂时正确的科学理论。<br>那些留下来的理论，科学家们也在不断地尝试证伪，一旦证明是错的，就进行修改。这样科学理论就会越来越完善。这个试错、修改、完善的过程是无休止的，科学也因此会越来越接近真理。</p>
+<p>再看宗教，大部分宗教理论都是不可证伪的。如宗教说，“神灵存在，但是人类不可主动检测神”，我们无法设计出任何一个实验来证明不存在“一个人类不可主动检测的神”，因此这个命题无法证伪。</p>
+<p>这个命题不可证伪，所以这个问题毫无意义。</p>
+<p>假如你坚持“未经检验的道理不值得相信”，坚持苏格拉底的怀疑论，那么不可证伪的命题就等同于“没有意义的问题”。</p>
+<p>我们有的人可能会简单地以为，民主就是“大家一起投票，多数说了算”，就是“少数服从多数”。其实这种原始的民主制度有极大的缺陷，这个缺陷在雅典人判苏格拉底死刑、法国大革命的屠杀、希特勒被民众选上台等事件中已经暴露无遗，早就被现代社会抛弃了。</p>
+<p>我们常说“人民大众的意见最正确”，这句话对吗？在证伪主义看来，这话就有问题。因为证伪主义认为世上没有绝对真理，那怎么可能说某个意见“最正确”呢？就算全世界99%的人同意的一件事，也不能说这件事最正确。否则，布鲁诺时代就不用怀疑地心说了。</p>
+<p>形而上学的目的是找到终极真理。可是证伪主义却说：凡是终极真理，都是毫无意义的命题，不值一提。</p>
+<p>比如“运动是绝对的，静止是相对的，没有绝对静止的事物”，这就是一个典型的不可证伪的命题。要证伪这个命题，就要找到一个永远静止的事物，但是人不可能观测“永远”那么长的时间。</p>
+<p>再比如“物质不依赖意识存在，物质决定意识”这个命题，如何证伪呢？那就必须找出一个“不依赖物质存在的意识”。那么，能设计出一个实验来证明这一点吗？</p>
+</blockquote>
+<h2 id="第十五章-实用主义的科学"><a href="#第十五章-实用主义的科学" class="headerlink" title="第十五章 实用主义的科学"></a>第十五章 实用主义的科学</h2><blockquote>
+<p>我们生活的空间是弯曲的，我们随便摆放一块橡皮就可以改变空间的弯曲程度。我们坐了一趟汽车，表就和标准时间有了一点点偏差。</p>
+<p>当非欧几何出现的时候，人们意识到，欧氏几何不过是人们研究世界的一个工具而已，它被人们崇拜并不是因为它揭示了永恒不变的真理，仅仅是因为它是众多几何工具中最实用、最好用的一个。</p>
+</blockquote>
+<h2 id="第十六章-科学是什么"><a href="#第十六章-科学是什么" class="headerlink" title="第十六章 科学是什么"></a>第十六章 科学是什么</h2><blockquote>
+<p>科学坚持经验主义、坚持实用主义，并且完全开放，允许证伪、允许质疑，反对独断论。</p>
+</blockquote>
+<h2 id="第十七章-永恒的终结"><a href="#第十七章-永恒的终结" class="headerlink" title="第十七章 永恒的终结"></a>第十七章 永恒的终结</h2><blockquote>
+<p>形而上学走不通，形而上学的问题都没有答案。</p>
+<p>我们说过，形而上学的任务，是用理性思维去研究世界本质等“大问题”。<br>形而上学走不通，也就是说，理性不可能回答“世界的本质是什么” “有没有终极真理” “终极真理是什么” “人生的意义是什么”等大问题。硬要回答，答案一定是独断论的，或者在推理上有错误。</p>
+</blockquote>
+<h2 id="第十八章-存在与虚无"><a href="#第十八章-存在与虚无" class="headerlink" title="第十八章 存在与虚无"></a>第十八章 存在与虚无</h2><blockquote>
+<p>但是不难看出，在敌我分明的冷战时代，罗素大爷跟萨特能干出审判美国总统这种猛事，他们的胆识和社会责任心都是无愧于“知识分子”这个称号的。</p>
+<p>过去的哲学家们——如理性主义者，如康德——都相信存在着某种先验真理。这些真理先于人类存在，它们是世界的本质。这世上是先有的先验真理，然后才有了万物和人类，所以万物的本质先于万物的存在。</p>
+<p>萨特提醒我们，既然有选择的自由，就要承担选择的责任啊。而且萨特还强调，不能逃避选择，哪怕是什么都不选，你也是在选择，也要承担责任。</p>
+</blockquote>
+<h2 id="第十九章-西西弗的神话"><a href="#第十九章-西西弗的神话" class="headerlink" title="第十九章 西西弗的神话"></a>第十九章 西西弗的神话</h2><blockquote>
+<p>假如这个世界上有终极真理，那么就意味着在这个世界里有某种高于一切、比任何事物都重要的东西。那么人的存在就是有目的的，目的就是找到这个最最重要的真理，或者按照这个真理的指导来生活。<br>这就是形而上学下的人生意义。</p>
+<p>过去的形而上学家们，在相信自己发现了真理后，都认为人生是有目的的。比如宗教信徒认为，在教义的指导下生活就是人生目的；叔本华认为，对抗生命意志是人生目的；尼采认为，努力当超人是人生目的；黑格尔更是认为整个历史都是有目的的，个人的人生目的是去努力实现历史的目的。<br>可是，当形而上学不存在以后，这些目的就都不存在了。这世上没有终极真理，那就没有什么必须无条件为之奋斗的目的，那么，人到底为什么活着？人来到这个世上也不具备什么特别的目的。萨特就说，世间万物的存在都是偶然的。也就是说，稀里糊涂，没有任何理由，人类和世界就这么存在了。</p>
+<p>因为虚无主义告诉我们，人生没有意义，人生没有目的。人活着就是活着，没有任何的理由，没有任何值得我们做的事情。</p>
+<p>在生命最后的旅程里，自己的每一个行动似乎都增加了一层别样的意义。就像电影里演的那样，那些面对死亡的人对人生多了一层思考（这是对的），因此超越了平凡的人生，找到了很多更有意义的行为（这不一定）。</p>
+<p>加缪的名篇《西西弗的神话》里讲了一个希腊神话。说西西弗被众神惩罚，必须把一块巨石推上山顶。但是石头一到山顶，马上又自己滚下来。西西弗必须再次重复这苦役，一直到永远。<br>加缪用这个例子来说明我们生活的荒谬。人们的世俗生活就像工人每天重复着机械的工作、却不知道自己工作的意义何在一样。</p>
+</blockquote>
+<h2 id="第二十章-人生的意义"><a href="#第二十章-人生的意义" class="headerlink" title="第二十章 人生的意义"></a>第二十章 人生的意义</h2><blockquote>
+<p>对于客观经验领域，也就是对于我们能看得见、摸得着的物质世界，最好的研究方法是“基于经验主义和实用主义的、可证伪的理论”。</p>
+<p>我们问人生的意义是什么，其实就是在给自己的人生找一个目标，就是在问：“我为什么活着？”<br>这也就等于在问：“我为什么不立刻自杀？”<br>加缪说过：“真正严肃的哲学问题只有一个，那就是自杀。</p>
+<p>一个无神论者在面临死亡的巨大恐惧的时候，有时，求生的本能会让头脑拼命地给自己寻找活下去的理由。这个理由，也就是每个人的人生意义。</p>
+<p>有些和死神擦肩而过的人说，经过这一场磨难，自己大彻大悟，对人生有了更高层次的看法了。可是，我们每个人都知道自己早晚会死，为什么非要死到临头的时候才会大彻大悟呢？那就是因为绝大部分人平时从不愿意直面死亡，潜意识里认为自己可以永远逃避死亡。所以只有死到临头，才会开始反省人生。</p>
+<p>维特根斯坦在《逻辑哲学论》中说：“人生问题的解答在于对这个问题的消除。”</p>
+</blockquote>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
@@ -2454,156 +2643,6 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 下篇：理性的衰落！哲学家们都干了些什么...</title>
-    <url>/posts/1828c993/</url>
-    <content><![CDATA[<ul>
-<li>西方哲学史</li>
-<li>哲学家</li>
-<li>科学</li>
-</ul>
-<p>上篇最后的结论是： 追求个人幸福的最高境界，不是纵欲，而是内心的平静。<br>下篇又将得到什么呢？人生的终极意义真的存在吗？</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="第一章-傲慢与偏见"><a href="#第一章-傲慢与偏见" class="headerlink" title="第一章 傲慢与偏见"></a>第一章 傲慢与偏见</h2><blockquote>
-<p>黑格尔是形而上学的巅峰，他创造了一个史上最完备、最庞大的形而上学世界。黑格尔在生前就获得了巨大的声望。在他50岁的时候，黑格尔正在柏林大学当教授。不久以后，他将会出任柏林大学的校长，他的学说将被钦定为国家的官方学说。此时的他虽然还没有混到被举国崇拜的地步，可名气也已经很大了。</p>
-<p>然而，这时候突然有一个人站出来对黑格尔破口大骂，而且骂得超级狠。</p>
-<p>他说黑格尔是“一个平庸、无知、愚蠢、令人讨厌恶心的江湖骗子”。</p>
-<p>这人叫叔本华，没什么背景，也没正经工作，整天闲晃着。出过一两本哲学书。</p>
-</blockquote>
-<h2 id="第二章-悲观主义"><a href="#第二章-悲观主义" class="headerlink" title="第二章 悲观主义"></a>第二章 悲观主义</h2><blockquote>
-<p>因为满足不了欲望，人会痛苦。满足了欲望，人又会产生新的、更高的欲望，还是会痛苦。</p>
-<p>叔本华还引用一句法国谚语，说明人们无止境的欲望：“更好是好的敌人。</p>
-<p>叔本华说，没用。知识越多反而越痛苦。比如植物就没什么痛苦，而越高级的生物痛苦就越多。</p>
-<p>如果相信叔本华的理论，你会觉得，无论挣再多的钱、获取再高的社会地位，得到的仍旧是不能满足的欲望和空虚。这不比混吃等死好到哪去，反而还会因为追名逐利而放纵了自己的欲望，让自己更加痛苦。这么一想，也就没有什么生活压力了。</p>
-</blockquote>
-<h2 id="第三章-理性的危机"><a href="#第三章-理性的危机" class="headerlink" title="第三章 理性的危机"></a>第三章 理性的危机</h2><blockquote>
-<p>对于哲学史来说，叔本华最大的价值不在于悲观主义的世界观，而在于他暗示了一个巨大的危机——理性没落的危机。</p>
-<p>我们研究西方哲学一直到黑格尔这里，不难看出，哲学家们都在坚守着理性不放。没有理性，我们就谈不上怀疑，谈不上辩论，谈不上构建理论。然而在叔本华的理论里，最重要的东西是什么呢？</p>
-<p>是非理性的生命意志，比理性更本质、更重要。</p>
-</blockquote>
-<h2 id="第四章-瞧！这个人"><a href="#第四章-瞧！这个人" class="headerlink" title="第四章 瞧！这个人"></a>第四章 瞧！这个人</h2><img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/post/Philosophy/尼采1.jpg?x-oss-process=style/moon" alt="">
-
-<blockquote>
-<p>这个年轻人就是尼采。在莱比锡的旧书店里看到《作为意志和表象的世界》的时候，他才21岁。</p>
-<p>尼采回忆说，那天他无意间拿起《作为意志和表象的世界》，突然有一个声音在耳边响起：“拿起来吧，拿回去读吧！”</p>
-<p>于是他买下这本书跑回家读，很快就对叔本华的学说着了迷，甚至于崇拜叔本华本人，模仿叔本华那极有规律的生活。</p>
-</blockquote>
-<h2 id="第五章-钢铁之躯"><a href="#第五章-钢铁之躯" class="headerlink" title="第五章 钢铁之躯"></a>第五章 钢铁之躯</h2><blockquote>
-<p>尼采把人分成了强者和弱者。强者体现了权力意志，他们的特征是积极向上、勇于进取、勇于牺牲、善于创造。弱者相反，特点是胆小、保守、善妒、虚伪。</p>
-<p>尼采把道德分成了两种。<br>他谈的第一种道德是属于弱者的道德，尼采叫它奴隶道德（又叫“畜群道德”）。<br>表面的内容是同情、仁慈、谦卑、平等。其实本质上，是弱者为了掩盖自己对强者的恐惧、嫉妒和自私，借助奴隶道德去限制强者。</p>
-<p>尼采说：“迄今为止用来使人变得道德的一切手段都是不道德的。”</p>
-<p>尼采反对人人平等，这和法国大革命也有一定的关系。在法国大革命中，带着民主之名的雅</p>
-<p>各宾派进行了恐怖统治和血腥屠杀，这让很多欧洲思想家看到了“多数暴政”的危险。在尼采看来，最聪明、最有创造力的人在这个社会里是少数，庸人总是多数，而原始的民主模式总是要少数人听多数人的话，这就等于让少数的聪明人屈服于庸常的大多数。</p>
-</blockquote>
-<h2 id="第六章-被侮辱的与被损害的"><a href="#第六章-被侮辱的与被损害的" class="headerlink" title="第六章 被侮辱的与被损害的"></a>第六章 被侮辱的与被损害的</h2><blockquote>
-<p>叔本华讨厌黑格尔，尼采喜欢叔本华，也讨厌黑格尔。现在我们要讲的，是第三个讨厌黑格尔的人。他叫克尔凯郭尔（又译祈克果），差不多和叔本华一个时代，比尼采要大一辈。</p>
-</blockquote>
-<h2 id="第七章-科学新发现：理性的反击"><a href="#第七章-科学新发现：理性的反击" class="headerlink" title="第七章 科学新发现：理性的反击"></a>第七章 科学新发现：理性的反击</h2><blockquote>
-<p>康德的形而上学很厉害，可是叔本华说的似乎也有道理，控制我们生活的，似乎是不受抑制的欲望，而不是冷静的理性。尤其是第一次和第二次世界大战，世界到处都是癫狂、绝望与毁灭，这怎么能让人相信世界是在纯理性的形而上学的统治之下呢？这更像是控制不住的生命意志在到处肆虐吧！</p>
-</blockquote>
-<h2 id="第八章-人猿星球"><a href="#第八章-人猿星球" class="headerlink" title="第八章 人猿星球"></a>第八章 人猿星球</h2><blockquote>
-<p>历史上，有两次撼动人类最根本价值观的环球航行。大家都能想到，其中一次是麦哲伦的航行，它证明了地球是圆的。但很少有人知道另一次航行。</p>
-<p>它发生在1831年底，此时的东方，道光皇帝正开开心心地统治着他的大帝国，根本意识不到，还有九年，鸦片战争的第一枚炮弹就要落在中国的土地上了。在地球的另一边，一艘名为“小猎犬”号的英国军舰开始了它的第二次航行。这次航行意义之大，以至于在一百多年后，英国人把自己的火星登陆器命名为“小猎犬2”号。</p>
-<p>在“小猎犬”号上，有一个叫作达尔文的年轻人，他是个博物学家。</p>
-</blockquote>
-<h2 id="第九章-科学倒打一耙"><a href="#第九章-科学倒打一耙" class="headerlink" title="第九章 科学倒打一耙"></a>第九章 科学倒打一耙</h2><blockquote>
-<p>1826年，在俄罗斯的喀山，一位叫罗巴切夫斯基的数学家发表了一篇古怪的演讲。在严肃的学术会议上，他突然谈起什么平行线可以相交、三角形内角之和不等于180度等等古怪的定理</p>
-<p>在黎曼去世50年后，爱因斯坦创立了震惊世界的相对论。爱因斯坦证明，牛顿描述的世界不够准确，相对论才描述了世界的真实样子。<br>然而，爱因斯坦有物理理论却找不到数学工具来表达它。为此爱因斯坦苦苦思索了三年也没有结果，直到他的一位数学家朋友从旧纸堆中发现了黎曼的著作，并惊喜地发现，这理论能完美地表达相对论。</p>
-<p>从此，学术界才意识到，非欧几何学不是疯人的臆想，反倒能揭示世界的真相。</p>
-<p>我们知道，自然数包括奇数和偶数，偶数只是自然数的一部分。但是我们却可以认为偶数和全体自然数一样多！因为每提出一个自然数，都可以将它乘2，找到一个和它对应的偶数。按照这个方法，无论找到多少自然数，我们都能找到一样多的偶数。所以，“整体大于部分”的概念在无穷大的集合中是有问题的</p>
-<p>第一，光速是永恒不变的。我们在前进的自行车上打手电筒发出的光速，和我们站着不动打手电筒的光速一样。</p>
-<p>第二，说一个宇宙飞船接近光速，飞船之外的人去看这个飞船，会发现飞船的时间变慢了，长度也缩短了。然而飞船内部的人却没有感觉。</p>
-<p>广义相对论的意思是说，当空间中存在物质和能量的时候，空间就会受到影响而弯曲，质能越大，空间弯曲得越厉害。引力就是这种空间弯曲产生的。</p>
-<p>有一个非常形象的比喻。好比我们的空间是一张抻平的床单，当我们往上放一个木球的时候，床单会被压下去，那么木球周围其他更轻的小球就会滚向木球，看上去就好像小球被木球吸引了一样。假如放的是铅球呢，床单会被压得更严重，造成的空间扭曲更大，引力也就更大。</p>
-<p>相对论的发现也正好证明休谟怀疑论的正确。休谟说，无论我们过去看到多少重复发生的事件，我们也不能断言这事件</p>
-<p>在未来一定会再次发生。无论太阳升起过多少次，也不能肯定明天太阳一定会再次升起。当时很多人都觉得他是抬杠。</p>
-<p>可是在相对论出现之前，全世界范围内的各种科学实验、天文观测和机械生产，无数次证明了牛顿力学是正确的。可接下来的结果呢，有一天人们发现：哇咧，新的观测数据真的就出现例外了，真的就不符合预测了！这不就是休谟的预言吗？</p>
-<p>比如目前能观测到的最远距离好像是120亿光年。但光速是恒定的，120亿光年的意思就是说，来自那个地方的光得花120亿年才能照到地球上来。因此我们所看到的120亿光年远的宇宙，只能是它120亿年前的样子。后来它变成什么样子了，今天它是什么样子，因为它发出的光线还没到地球，我们就不知道了。</p>
-<p>物理学家们在研究量子的时候发现了一个奇怪的现象。物理学家观测一个电子，越是精确地确定其位置，就越无法确定它的动量；越是想更精确地测定它的动量，就越测量不到它的位置。这并不是因为科学家的观测技术不行，而是由严格的理论决定的。这个规律叫作“海森堡测不准原理”或者“海森堡不确定性原理”。</p>
-<p>还有电子的“波粒二象性”。从传统意义上说，电子不可能既是波又是粒子。然而科学家在实验中发现，电子既能显示波的特性，又能显示粒子的特性，关键看科学家们用什么方法去检测它。用一种方式观测就是波，用另一种方式观测就成了粒子了。</p>
-<p>在这个问题上，爱因斯坦扮演了顽固派的角色，试图用各种办法来驳倒测不准原理，爱因斯坦有一句名言：“上帝不掷骰子。”意思是说，世界不可能真正是随机的，一切都是确定的。</p>
-<p>哲学家们很早以前就意识到了人类认识能力的局限。比如休谟认为人类不可能了解因果律，康德认为人类认识不到物自体。这些科学新发现等于佐证了哲学家们的结论。</p>
-<p>我们再说点量子力学的其他影响。<br>那就是彻底打败机械论和决定论。这对于坚持人有自由意志的学者来说是一件好事。</p>
-<p>量子的运动状态充满了随机性。</p>
-<p>海森堡则是实实在在开发过原子弹，但是在战争中，他站在了纳粹一方。</p>
-<p>美国人专门组织了特种部队，抢在其他盟国之前搜捕德国的著名科学家。结果海森堡等人就这么被美国抓去了。不过美国也不能强迫人家投靠，打探够了情报就把海森堡放了。</p>
-</blockquote>
-<h2 id="第十章-寻欢作乐"><a href="#第十章-寻欢作乐" class="headerlink" title="第十章 寻欢作乐"></a>第十章 寻欢作乐</h2><blockquote>
-<p>科学虽然倒打了理性一耙，但这一耙还不是很厉害。我们可以承认理性在宏观和微观上都有局限，但这并不是说理性在现实生活中就没地位了。在日常生活里，我们不还在用牛顿定律嘛。</p>
-<p>时间进入20世纪，理性还没有被打倒，还有很多哲学家在为理性的尊严而奋斗。</p>
-<p>这次冲到前面的，是罗素老师。</p>
-<p>罗素高寿，活了98岁。他出生的时候是中国同治十一年，颐和园还没开始建。</p>
-</blockquote>
-<h2 id="第十一章-快乐王子"><a href="#第十一章-快乐王子" class="headerlink" title="第十一章 快乐王子"></a>第十一章 快乐王子</h2><blockquote>
-<p>说到逻辑实证主义，虽然罗素也是一位干将，但贡献最大的不是罗素，而是他的学生维特根斯坦。这兄弟可能很多人没听说过，但他的经历可比罗素猛多了。<br>如果我们按照现在的习惯，管罗素叫“高富帅”的话，那么维特根斯坦的正确称呼应该是：<br>高富富富富富富富富富富帅。</p>
-</blockquote>
-<h2 id="第十二章-逻辑实证主义"><a href="#第十二章-逻辑实证主义" class="headerlink" title="第十二章 逻辑实证主义"></a>第十二章 逻辑实证主义</h2><blockquote>
-<p>维特根斯坦说：“凡是可说的事情，都可以说清楚，凡是不可说的事情，我们必须保持沉默。”</p>
-</blockquote>
-<h2 id="第十三章-实用主义"><a href="#第十三章-实用主义" class="headerlink" title="第十三章 实用主义"></a>第十三章 实用主义</h2><blockquote>
-<p>实用主义则看重科学的实用性，看到科学家没哲学家那么多废话，在科学研究中什么理论好用就相信什么。实用主义者觉得，哲学也得像科学这样，不再说空话，不再讨论空泛的大问题，而是重视哲学的实用性。</p>
-</blockquote>
-<h2 id="第十四章-终结形而上学"><a href="#第十四章-终结形而上学" class="headerlink" title="第十四章 终结形而上学"></a>第十四章 终结形而上学</h2><blockquote>
-<p>这个理论叫作“概率真理”，说科学家不可能找到绝对真理，但起码能不断提高科学理论为真的概率。可惜的是，这个理论也有问题。<br>最经典的反驳是“亨普尔悖论”。<br>概率真理认为，我们多发现一只乌鸦是黑色的，就可以增加“所有的乌鸦都是黑色的”（设为命题A）为真的概率。<br>但是，“所有的乌鸦都是黑色的”这个命题的逆否命题为“所有不是黑色的东西都不是乌鸦”（设为命题B）。从逻辑上说，A和B这两个命题是等价的。那么按照概率真理观，每发现一个不是乌鸦且不是黑色的东西，就可以增加命题A为真的概率。</p>
-<p>更荒谬的是，当这个生物学家发现一个红杯子的时候，这个观测不仅增加了“所有的乌鸦都是黑色的”为真的概率，还增加了“所有的乌鸦都是白色的”为真的概率。</p>
-<p>好，现在轮到在理论上拯救科学、又终结形而上学的家伙上场了。</p>
-<p>他叫波普尔。</p>
-<p>第二年，波普尔就意识到，在中学里除了数学学科外，学其他的科目都是在浪费光阴。16岁的时候，他决定离开学校自学</p>
-<p>波普尔看出了其中的问题，提出了一个检验科学理论的重要标准：证伪。什么是科学理论，什么不是？其中关键的标准，是看这个理论有没有可以被证伪的可能。</p>
-<p>具体来说：科学理论必须能提出一个可供证伪的事实，假如这个事实一经验证，便承认该理论是错的。<br>如果暂时没有人能证明它是错的，那它暂时就是真的。<br>比如“所有的乌鸦都是黑色的”，这就是一个可证伪的命题。这等于说“只要你能找到一只不是黑色的乌鸦，就能说明这个命题是错的”。既然我们尚未找到不是黑色的乌鸦，那么到目前为止这个命题就是暂时正确的。</p>
-<p>换句话说，所有的科学理论都是一种假说，科学家没有办法证实任何一种科学理论。但是科学理论可以给别人提供验错的机会。</p>
-<p>证伪主义的科学观是，人类提出的各种科学理论有点像是基因突变，科学家们发散思维，想出各种充满想象力的假说。证伪就如同自然环境对基因的筛选，经不住证伪的假说都被淘汰，留下的都是经得住检验的，也就是暂时正确的科学理论。<br>那些留下来的理论，科学家们也在不断地尝试证伪，一旦证明是错的，就进行修改。这样科学理论就会越来越完善。这个试错、修改、完善的过程是无休止的，科学也因此会越来越接近真理。</p>
-<p>再看宗教，大部分宗教理论都是不可证伪的。如宗教说，“神灵存在，但是人类不可主动检测神”，我们无法设计出任何一个实验来证明不存在“一个人类不可主动检测的神”，因此这个命题无法证伪。</p>
-<p>这个命题不可证伪，所以这个问题毫无意义。</p>
-<p>假如你坚持“未经检验的道理不值得相信”，坚持苏格拉底的怀疑论，那么不可证伪的命题就等同于“没有意义的问题”。</p>
-<p>我们有的人可能会简单地以为，民主就是“大家一起投票，多数说了算”，就是“少数服从多数”。其实这种原始的民主制度有极大的缺陷，这个缺陷在雅典人判苏格拉底死刑、法国大革命的屠杀、希特勒被民众选上台等事件中已经暴露无遗，早就被现代社会抛弃了。</p>
-<p>我们常说“人民大众的意见最正确”，这句话对吗？在证伪主义看来，这话就有问题。因为证伪主义认为世上没有绝对真理，那怎么可能说某个意见“最正确”呢？就算全世界99%的人同意的一件事，也不能说这件事最正确。否则，布鲁诺时代就不用怀疑地心说了。</p>
-<p>形而上学的目的是找到终极真理。可是证伪主义却说：凡是终极真理，都是毫无意义的命题，不值一提。</p>
-<p>比如“运动是绝对的，静止是相对的，没有绝对静止的事物”，这就是一个典型的不可证伪的命题。要证伪这个命题，就要找到一个永远静止的事物，但是人不可能观测“永远”那么长的时间。</p>
-<p>再比如“物质不依赖意识存在，物质决定意识”这个命题，如何证伪呢？那就必须找出一个“不依赖物质存在的意识”。那么，能设计出一个实验来证明这一点吗？</p>
-</blockquote>
-<h2 id="第十五章-实用主义的科学"><a href="#第十五章-实用主义的科学" class="headerlink" title="第十五章 实用主义的科学"></a>第十五章 实用主义的科学</h2><blockquote>
-<p>我们生活的空间是弯曲的，我们随便摆放一块橡皮就可以改变空间的弯曲程度。我们坐了一趟汽车，表就和标准时间有了一点点偏差。</p>
-<p>当非欧几何出现的时候，人们意识到，欧氏几何不过是人们研究世界的一个工具而已，它被人们崇拜并不是因为它揭示了永恒不变的真理，仅仅是因为它是众多几何工具中最实用、最好用的一个。</p>
-</blockquote>
-<h2 id="第十六章-科学是什么"><a href="#第十六章-科学是什么" class="headerlink" title="第十六章 科学是什么"></a>第十六章 科学是什么</h2><blockquote>
-<p>科学坚持经验主义、坚持实用主义，并且完全开放，允许证伪、允许质疑，反对独断论。</p>
-</blockquote>
-<h2 id="第十七章-永恒的终结"><a href="#第十七章-永恒的终结" class="headerlink" title="第十七章 永恒的终结"></a>第十七章 永恒的终结</h2><blockquote>
-<p>形而上学走不通，形而上学的问题都没有答案。</p>
-<p>我们说过，形而上学的任务，是用理性思维去研究世界本质等“大问题”。<br>形而上学走不通，也就是说，理性不可能回答“世界的本质是什么” “有没有终极真理” “终极真理是什么” “人生的意义是什么”等大问题。硬要回答，答案一定是独断论的，或者在推理上有错误。</p>
-</blockquote>
-<h2 id="第十八章-存在与虚无"><a href="#第十八章-存在与虚无" class="headerlink" title="第十八章 存在与虚无"></a>第十八章 存在与虚无</h2><blockquote>
-<p>但是不难看出，在敌我分明的冷战时代，罗素大爷跟萨特能干出审判美国总统这种猛事，他们的胆识和社会责任心都是无愧于“知识分子”这个称号的。</p>
-<p>过去的哲学家们——如理性主义者，如康德——都相信存在着某种先验真理。这些真理先于人类存在，它们是世界的本质。这世上是先有的先验真理，然后才有了万物和人类，所以万物的本质先于万物的存在。</p>
-<p>萨特提醒我们，既然有选择的自由，就要承担选择的责任啊。而且萨特还强调，不能逃避选择，哪怕是什么都不选，你也是在选择，也要承担责任。</p>
-</blockquote>
-<h2 id="第十九章-西西弗的神话"><a href="#第十九章-西西弗的神话" class="headerlink" title="第十九章 西西弗的神话"></a>第十九章 西西弗的神话</h2><blockquote>
-<p>假如这个世界上有终极真理，那么就意味着在这个世界里有某种高于一切、比任何事物都重要的东西。那么人的存在就是有目的的，目的就是找到这个最最重要的真理，或者按照这个真理的指导来生活。<br>这就是形而上学下的人生意义。</p>
-<p>过去的形而上学家们，在相信自己发现了真理后，都认为人生是有目的的。比如宗教信徒认为，在教义的指导下生活就是人生目的；叔本华认为，对抗生命意志是人生目的；尼采认为，努力当超人是人生目的；黑格尔更是认为整个历史都是有目的的，个人的人生目的是去努力实现历史的目的。<br>可是，当形而上学不存在以后，这些目的就都不存在了。这世上没有终极真理，那就没有什么必须无条件为之奋斗的目的，那么，人到底为什么活着？人来到这个世上也不具备什么特别的目的。萨特就说，世间万物的存在都是偶然的。也就是说，稀里糊涂，没有任何理由，人类和世界就这么存在了。</p>
-<p>因为虚无主义告诉我们，人生没有意义，人生没有目的。人活着就是活着，没有任何的理由，没有任何值得我们做的事情。</p>
-<p>在生命最后的旅程里，自己的每一个行动似乎都增加了一层别样的意义。就像电影里演的那样，那些面对死亡的人对人生多了一层思考（这是对的），因此超越了平凡的人生，找到了很多更有意义的行为（这不一定）。</p>
-<p>加缪的名篇《西西弗的神话》里讲了一个希腊神话。说西西弗被众神惩罚，必须把一块巨石推上山顶。但是石头一到山顶，马上又自己滚下来。西西弗必须再次重复这苦役，一直到永远。<br>加缪用这个例子来说明我们生活的荒谬。人们的世俗生活就像工人每天重复着机械的工作、却不知道自己工作的意义何在一样。</p>
-</blockquote>
-<h2 id="第二十章-人生的意义"><a href="#第二十章-人生的意义" class="headerlink" title="第二十章 人生的意义"></a>第二十章 人生的意义</h2><blockquote>
-<p>对于客观经验领域，也就是对于我们能看得见、摸得着的物质世界，最好的研究方法是“基于经验主义和实用主义的、可证伪的理论”。</p>
-<p>我们问人生的意义是什么，其实就是在给自己的人生找一个目标，就是在问：“我为什么活着？”<br>这也就等于在问：“我为什么不立刻自杀？”<br>加缪说过：“真正严肃的哲学问题只有一个，那就是自杀。</p>
-<p>一个无神论者在面临死亡的巨大恐惧的时候，有时，求生的本能会让头脑拼命地给自己寻找活下去的理由。这个理由，也就是每个人的人生意义。</p>
-<p>有些和死神擦肩而过的人说，经过这一场磨难，自己大彻大悟，对人生有了更高层次的看法了。可是，我们每个人都知道自己早晚会死，为什么非要死到临头的时候才会大彻大悟呢？那就是因为绝大部分人平时从不愿意直面死亡，潜意识里认为自己可以永远逃避死亡。所以只有死到临头，才会开始反省人生。</p>
-<p>维特根斯坦在《逻辑哲学论》中说：“人生问题的解答在于对这个问题的消除。”</p>
-</blockquote>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2753,42 +2792,44 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
+    <title>hexo next pjax实现音乐全局播放</title>
+    <url>/posts/cba5eed1/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>hexo next</li>
+<li>pjax 实现页面跳转刷新后音乐不间断播放</li>
 </ul>
 <span id="more"></span>
 
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
 <hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
+<ul>
+<li>打开<code>themes\next\layout</code>文件夹找到<code>_layout.swig</code></li>
+<li>在’<head>‘与<code>&lt;\head&gt;</code>之间添加下面代码，并保存。</li>
+</ul>
+<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&lt;!--pjax：防止跳转页面音乐暂停--&gt;</span><br><span class="line"><span class="language-xml"><span class="tag">&lt;<span class="name">script</span> <span class="attr">src</span>=<span class="string">&quot;https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span></span><br></pre></td></tr></table></figure>
 
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
+<ul>
+<li>在主题的配置文件中找到<code>pajx</code>，将它设置为<code>true</code>，并保存。</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"># <span class="title class_">Easily</span> enable fast <span class="title class_">Ajax</span> navigation <span class="keyword">on</span> your website.</span><br><span class="line"># <span class="title class_">Dependencies</span>: https:<span class="comment">//github.com/theme-next/theme-next-pjax</span></span><br><span class="line">pjax: <span class="keyword">true</span></span><br></pre></td></tr></table></figure>
+
+<p>在博客文件夹打开<code>GitBash</code>执行<code>hexo clean</code>、<code>hexo g</code>、<code>hexo s</code>，跳转页面时即可看到效果。</p>
 ]]></content>
       <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
+        <category>Hexo</category>
+        <category>next</category>
+        <category>pjax</category>
       </categories>
       <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
+        <tag>Hexo</tag>
+        <tag>next</tag>
+        <tag>pjax</tag>
       </tags>
   </entry>
   <entry>
@@ -2909,47 +2950,6 @@ $ hexo init blog
       <tags>
         <tag>Hexo</tag>
         <tag>Next</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>hexo next pjax实现音乐全局播放</title>
-    <url>/posts/cba5eed1/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>hexo next</li>
-<li>pjax 实现页面跳转刷新后音乐不间断播放</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<ul>
-<li>打开<code>themes\next\layout</code>文件夹找到<code>_layout.swig</code></li>
-<li>在’<head>‘与<code>&lt;\head&gt;</code>之间添加下面代码，并保存。</li>
-</ul>
-<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&lt;!--pjax：防止跳转页面音乐暂停--&gt;</span><br><span class="line"><span class="language-xml"><span class="tag">&lt;<span class="name">script</span> <span class="attr">src</span>=<span class="string">&quot;https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span></span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>在主题的配置文件中找到<code>pajx</code>，将它设置为<code>true</code>，并保存。</li>
-</ul>
-<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"># <span class="title class_">Easily</span> enable fast <span class="title class_">Ajax</span> navigation <span class="keyword">on</span> your website.</span><br><span class="line"># <span class="title class_">Dependencies</span>: https:<span class="comment">//github.com/theme-next/theme-next-pjax</span></span><br><span class="line">pjax: <span class="keyword">true</span></span><br></pre></td></tr></table></figure>
-
-<p>在博客文件夹打开<code>GitBash</code>执行<code>hexo clean</code>、<code>hexo g</code>、<code>hexo s</code>，跳转页面时即可看到效果。</p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-        <category>next</category>
-        <category>pjax</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>next</tag>
-        <tag>pjax</tag>
       </tags>
   </entry>
   <entry>

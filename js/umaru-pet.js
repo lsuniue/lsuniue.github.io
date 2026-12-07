@@ -350,11 +350,12 @@
 
   function triggerLive2DFeedFx() {
     var st = document.getElementById('oml2d-stage');
-    if (st) {
-      st.classList.remove('oml2d-happy-hop');
-      void st.offsetWidth;
-      st.classList.add('oml2d-happy-hop');
-      setTimeout(function () { st.classList.remove('oml2d-happy-hop'); }, 1150);
+    var cv = document.getElementById('oml2d-canvas') || (st && st.querySelector('canvas'));
+    if (cv) {
+      cv.classList.remove('oml2d-happy-hop');
+      void cv.offsetWidth;
+      cv.classList.add('oml2d-happy-hop');
+      setTimeout(function () { cv.classList.remove('oml2d-happy-hop'); }, 1150);
     }
     var icons = ['🥤', '🍟', '✨', '🧡', '🥤', '🍟'];
     var rect = st ? st.getBoundingClientRect() : { left: window.innerWidth - 180, top: window.innerHeight - 200, width: 160, height: 180 };
