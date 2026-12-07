@@ -1,92 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Markdown editing grammar</title>
-    <url>/posts/fedb1f39/</url>
-    <content><![CDATA[<ul>
-<li>Write post in markdown</li>
-<li>Markdown grammar</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h2><ul>
-<li><p>大标题<br></p>
-<p>  &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;</p>
-</li>
-<li><p>中标题<br>-———————————-  </p>
-</li>
-<li><p>### 小标题</p>
-</li>
-</ul>
-<hr>
-<ul>
-<li><h3 id="虚线-空行-（3个以上）"><a href="#虚线-空行-（3个以上）" class="headerlink" title="虚线  空行 + -（3个以上）"></a>虚线  空行 + -（3个以上）</h3></li>
-<li><h3 id="换行"><a href="#换行" class="headerlink" title="换行"></a>换行</h3></li>
-</ul>
-<p>&lt;br&gt;</p>
-<hr>
-<h2 id="文本"><a href="#文本" class="headerlink" title="文本"></a>文本</h2><ul>
-<li><h3 id="部分文字高亮显示"><a href="#部分文字高亮显示" class="headerlink" title="部分文字高亮显示"></a>部分文字高亮显示</h3>  如果你想使一段话中部分文字高亮显示，来起到突出强调的作用，那么可以把它用 <code>  </code> 包围起来。注意这不是单引号，而是Tab上方，数字1左边的按键（注意使用英文输入法）。<br>`文字`</li>
-</ul>
-<p><code>文字</code></p>
-<ul>
-<li><h3 id="单行文本框"><a href="#单行文本框" class="headerlink" title="单行文本框"></a>单行文本框</h3></li>
-</ul>
-<p>    这是一个单行的文本框,只要两个Tab再输入文字即可  </p>
-<ul>
-<li><h3 id="多行文本框"><a href="#多行文本框" class="headerlink" title="多行文本框"></a>多行文本框</h3>  这是一个有多行的文本框<br>  你可以写入代码等,每行文字只要输入两个Tab再输入文字即可<br>    这里你可以输入一段代码</li>
-</ul>
-<p>  </p>
-<hr>
-<h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><ul>
-<li><h3 id="文字链接"><a href="#文字链接" class="headerlink" title="文字链接"></a>文字链接</h3></li>
-</ul>
-<p>1.<a href="https://langiue.cn/">点击此处文字链接到langiue.cn</a><br />  </p>
-<p>###想点击某个图片进入一个网页<br><a href="http://www.github.com/">![image]</a><br>[image]: <a href="http://github.com/github.png">http://github.com/github.png</a> “github”  </p>
-<figure class="highlight node-repl"><table><tr><td class="code"><pre><span class="line">* ### 文字被些字符包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 文字被些字符包围,多重包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围开始  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; 只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> &gt; &gt; 如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; &gt; &gt; 但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 特殊字符处理   </span><br><span class="line">有一些特殊字符如&lt;,#等,只要在特殊字符前面加上转义字符\即可&lt;br /&gt;  </span><br><span class="line">你想换行的话其实可以直接用html标签\&lt;br&gt;  </span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Markdown</category>
-      </categories>
-      <tags>
-        <tag>Markdown</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 latex 制作个人简历</title>
-    <url>/posts/35c4a57b/</url>
-    <content><![CDATA[<ul>
-<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
-<li>个人简历</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
-<p>注册账号并登录</p>
-<p>在 Templates 输入 resume 并搜索</p>
-<p>下载喜欢的模板</p>
-<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
-<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
-<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
-<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
-<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
-<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
-
-
-
-]]></content>
-      <categories>
-        <category>CV</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>CV</tag>
-        <tag>Latex</tag>
-        <tag>Overleaf</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Introduction to install theme of NexT</title>
     <url>/posts/aaad910/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -171,8 +85,149 @@
         <category>Latex</category>
       </categories>
       <tags>
-        <tag>Latex</tag>
         <tag>IUE</tag>
+        <tag>Latex</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Markdown editing grammar</title>
+    <url>/posts/fedb1f39/</url>
+    <content><![CDATA[<ul>
+<li>Write post in markdown</li>
+<li>Markdown grammar</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="标题"><a href="#标题" class="headerlink" title="标题"></a>标题</h2><ul>
+<li><p>大标题<br></p>
+<p>  &#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;&#x3D;</p>
+</li>
+<li><p>中标题<br>-———————————-  </p>
+</li>
+<li><p>### 小标题</p>
+</li>
+</ul>
+<hr>
+<ul>
+<li><h3 id="虚线-空行-（3个以上）"><a href="#虚线-空行-（3个以上）" class="headerlink" title="虚线  空行 + -（3个以上）"></a>虚线  空行 + -（3个以上）</h3></li>
+<li><h3 id="换行"><a href="#换行" class="headerlink" title="换行"></a>换行</h3></li>
+</ul>
+<p>&lt;br&gt;</p>
+<hr>
+<h2 id="文本"><a href="#文本" class="headerlink" title="文本"></a>文本</h2><ul>
+<li><h3 id="部分文字高亮显示"><a href="#部分文字高亮显示" class="headerlink" title="部分文字高亮显示"></a>部分文字高亮显示</h3>  如果你想使一段话中部分文字高亮显示，来起到突出强调的作用，那么可以把它用 <code>  </code> 包围起来。注意这不是单引号，而是Tab上方，数字1左边的按键（注意使用英文输入法）。<br>`文字`</li>
+</ul>
+<p><code>文字</code></p>
+<ul>
+<li><h3 id="单行文本框"><a href="#单行文本框" class="headerlink" title="单行文本框"></a>单行文本框</h3></li>
+</ul>
+<p>    这是一个单行的文本框,只要两个Tab再输入文字即可  </p>
+<ul>
+<li><h3 id="多行文本框"><a href="#多行文本框" class="headerlink" title="多行文本框"></a>多行文本框</h3>  这是一个有多行的文本框<br>  你可以写入代码等,每行文字只要输入两个Tab再输入文字即可<br>    这里你可以输入一段代码</li>
+</ul>
+<p>  </p>
+<hr>
+<h2 id="链接"><a href="#链接" class="headerlink" title="链接"></a>链接</h2><ul>
+<li><h3 id="文字链接"><a href="#文字链接" class="headerlink" title="文字链接"></a>文字链接</h3></li>
+</ul>
+<p>1.<a href="https://langiue.cn/">点击此处文字链接到langiue.cn</a><br />  </p>
+<p>###想点击某个图片进入一个网页<br><a href="http://www.github.com/">![image]</a><br>[image]: <a href="http://github.com/github.png">http://github.com/github.png</a> “github”  </p>
+<figure class="highlight node-repl"><table><tr><td class="code"><pre><span class="line">* ### 文字被些字符包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 文字被些字符包围,多重包围   </span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">文字被些字符包围开始  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; 只要再文字前面加上&gt;空格即可  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> &gt; &gt; 如果你要换行的话,新起一行,输入&gt;空格即可,后面不接文字  </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript"> </span></span><br><span class="line"><span class="meta prompt_">&gt;</span> <span class="language-javascript">&gt; &gt; &gt; 但&gt; 只能放在行首才有效  </span></span><br><span class="line">  </span><br><span class="line">* ### 特殊字符处理   </span><br><span class="line">有一些特殊字符如&lt;,#等,只要在特殊字符前面加上转义字符\即可&lt;br /&gt;  </span><br><span class="line">你想换行的话其实可以直接用html标签\&lt;br&gt;  </span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Markdown</category>
+      </categories>
+      <tags>
+        <tag>Markdown</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 latex 制作个人简历</title>
+    <url>/posts/35c4a57b/</url>
+    <content><![CDATA[<ul>
+<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
+<li>个人简历</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
+<p>注册账号并登录</p>
+<p>在 Templates 输入 resume 并搜索</p>
+<p>下载喜欢的模板</p>
+<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
+<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
+<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
+<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
+<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
+<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
+
+
+
+]]></content>
+      <categories>
+        <category>CV</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>CV</tag>
+        <tag>Overleaf</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to Use Python in Arcgis</title>
+    <url>/posts/ebfecfce/</url>
+    <content><![CDATA[<ul>
+<li>Python窗口</li>
+<li>执行工具</li>
+<li>设置环境变量</li>
+<li>创建工作流</li>
+<li>自定义工具箱</li>
+<li>自定义窗口</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
+<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
+<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
+
+<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
+<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
+<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
+<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
+<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
+<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
+<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
+<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
+<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
+</blockquote>
+<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
+<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>Arcgis</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -253,61 +308,6 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to Use Python in Arcgis</title>
-    <url>/posts/ebfecfce/</url>
-    <content><![CDATA[<ul>
-<li>Python窗口</li>
-<li>执行工具</li>
-<li>设置环境变量</li>
-<li>创建工作流</li>
-<li>自定义工具箱</li>
-<li>自定义窗口</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
-<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
-<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
-
-<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
-<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
-<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
-<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
-<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
-<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
-<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
-<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
-<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
-</blockquote>
-<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
-<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>Arcgis</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -790,88 +790,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Java Web Learning Notes</title>
-    <url>/posts/1689a8fa/</url>
-    <content><![CDATA[<ul>
-<li>超链接与图片标记</li>
-<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
-<li>JavaScript</li>
-<li><abbr title="Java Server Pages">JSP</abbr></li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
-<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
-<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
-<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
-<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
-</ul>
-<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
-<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
-<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
-</ul>
-<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
-<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>Java代码注释:</strong></li>
-</ul>
-<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
-</li>
-<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
-<ul>
-<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Front-end</category>
-        <category>Java Web</category>
-      </categories>
-      <tags>
-        <tag>Front-end</tag>
-        <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Spatial autocorrelation</title>
     <url>/posts/5f35651b/</url>
     <content><![CDATA[<p>空间自相关是空间统计学中的一个重要概念。它允许空间插值；但它使统计测试复杂化。其计算和属性经常被误解。 自相关（无论空间还是不空间）是附近观测之间的相似度（相关性）的度量。</p>
@@ -995,6 +913,30 @@
       </tags>
   </entry>
   <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>使用 Python 快速遍历Excel的多个sheet</title>
     <url>/posts/5fbc4a11/</url>
     <content><![CDATA[<ul>
@@ -1016,6 +958,64 @@
       <tags>
         <tag>Python</tag>
         <tag>Excel</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Java Web Learning Notes</title>
+    <url>/posts/1689a8fa/</url>
+    <content><![CDATA[<ul>
+<li>超链接与图片标记</li>
+<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
+<li>JavaScript</li>
+<li><abbr title="Java Server Pages">JSP</abbr></li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
+<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
+<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
+<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
+<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
+</ul>
+<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
+<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
+<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
+</ul>
+<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
+<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>Java代码注释:</strong></li>
+</ul>
+<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
+</li>
+<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
+<ul>
+<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Front-end</category>
+        <category>Java Web</category>
+      </categories>
+      <tags>
+        <tag>Front-end</tag>
+        <tag>Java Web</tag>
       </tags>
   </entry>
   <entry>
@@ -1169,89 +1169,6 @@
         <tag>Sublime</tag>
         <tag>MarkdownPreview</tag>
         <tag>Emment</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</title>
-    <url>/posts/a7e4b912/</url>
-    <content><![CDATA[<p>用大模型批量读文献一段时间后，很多科研人都会遇到一种很诡异的体感：</p>
-<p><strong>AI 提取信息的粒度总是在忽粗忽细。</strong> 有时候，它把两篇方法前提截然不同的论文揉进同一个小标题，直接抹平了最关键的边界条件；有时候，它又盯着一段常规背景铺垫大书特书，漏掉了真正决定成败的实验细节。</p>
-<p>结果往往是：一下午“刷”完了二三十篇论文总结，满屏工整的要点让人很有收获感；可一旦合上屏幕、准备自己写方法或设计实验，脑子里留下的却只有几句放之四海而皆准的正确废话。</p>
-<p>问题不在 AI 不够聪明，而在于我们没有给它划清楚<strong>科研读文献的边界</strong>。</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="一、为什么-AI-读文献，容易制造“懂了”的错觉？"><a href="#一、为什么-AI-读文献，容易制造“懂了”的错觉？" class="headerlink" title="一、为什么 AI 读文献，容易制造“懂了”的错觉？"></a>一、为什么 AI 读文献，容易制造“懂了”的错觉？</h2><p>大模型本质上是基于大规模语料的概率生成系统，它最擅长提炼<strong>高概率的主流共识与平滑主干</strong>。</p>
-<p>但真正推动一项研究成立的，往往不是主干上的常识，而是藏在角落里的“低概率细节”：</p>
-<ul>
-<li>作者在方法里做的一项不起眼的数据过滤条件；</li>
-<li>某个模型在特定分布或尺度下的失效边界；</li>
-<li>正文一笔带过、却藏在图表残差或补充材料里的反常现象。</li>
-</ul>
-<p>当你把一篇核心论文直接丢给 AI 总结成 500 字，最先被压缩和平滑掉的，恰恰是这些最硬核、最容易引发新问题的细节。</p>
-<p>2024 年 3 月，Lisa Messeri 与 M. J. Crockett 在 <em><strong>Nature</strong></em> 发表了一篇极具警示意义的综述 <a href="https://doi.org/10.1038/s41586-024-07146-0"><em>Artificial intelligence and illusions of understanding in scientific research</em></a>（DOI: <code>10.1038/s41586-024-07146-0</code>）。文章系统剖析了 AI 介入科研全流程后的认知风险，提出了两个值得所有研究者警惕的概念：</p>
-<ol>
-<li><strong>理解的幻觉（Illusions of understanding）</strong>：借助 AI，我们看起来能读得更快、产得更多、解释得更流畅，但因为跳过了亲手拆解机理的摩擦过程，研究者对问题本质的真实理解反而在萎缩——<strong>“产出更多，理解更少”</strong>。</li>
-<li><strong>科学单一化（Scientific monocultures）</strong>：当大量研究者依赖相似的模型摘要与推荐视角去筛选文献和构思问题时，边缘视角、反直觉线索和冷门方法会被系统性过滤掉，整个领域的研究路径反而越走越窄。</li>
-</ol>
-<p>读完这篇 <em>Nature</em>，我才真正想明白那个“粒度忽粗忽细”的困惑：<strong>AI 不是在帮你建立科学判断，它只是在按语言概率帮你复述一个“最像标准答案的轮廓”。</strong></p>
-<hr>
-<h2 id="二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」"><a href="#二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」" class="headerlink" title="二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」"></a>二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」</h2><p>完全拒绝 AI 读文献既不现实，也没必要；真正决定科研上限的，是把<strong>“海选”</strong>和<strong>“精读”</strong>彻底分开。</p>
-<table>
-<thead>
-<tr>
-<th>环节</th>
-<th>谁来做</th>
-<th>具体做什么</th>
-<th>为什么这样分工</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><strong>广度初筛（海选）</strong></td>
-<td><strong>AI 主导，人复核</strong></td>
-<td>跨学科关键词拓展、批量看摘要分类、剔除明显不相关文献、梳理综述脉络与术语表</td>
-<td>容错率高，省下的机械筛选时间可以全部投入核心思考</td>
-</tr>
-<tr>
-<td><strong>深度精读（基石）</strong></td>
-<td><strong>人主导，AI 仅打下手</strong></td>
-<td>逐段精读课题核心的 5~10 篇基石文献，核对原始公式、图表、附录与局限性</td>
-<td>决定你的研究品味与方法上限，跳过这一步就长不出科学直觉</td>
-</tr>
-</tbody></table>
-<p><strong>凡是构成你当前课题根基的那 5 到 10 篇核心文献，绝对不要让 AI 替你读。</strong></p>
-<p>面对这些基石论文，真正有效的读法依然很“笨”：把原文和图表摊开，顺着作者的逻辑一点点反问——</p>
-<ul>
-<li>他为什么在这里选用这种估计方法，而不是更简单的经典基线？</li>
-<li>实验里为什么排除了这一类样本或时段？如果不排除，结论还会成立吗？</li>
-<li>这张主图里误差棒最大的那几个点，背后对应的究竟是噪声，还是模型没抓住的真实机制？</li>
-</ul>
-<p><strong>AI 可以替你写脚本、理大纲、翻摘要，但它永远替你长不出「科学直觉（Scientific Intuition）」。</strong> 科学直觉不是靠背诵 100 篇摘要堆出来的，而是靠和少数几篇顶尖工作的原始细节反复正面碰撞磨出来的。</p>
-<hr>
-<h2 id="三、三条立即可用的「防幻觉读文献」实操心法"><a href="#三、三条立即可用的「防幻觉读文献」实操心法" class="headerlink" title="三、三条立即可用的「防幻觉读文献」实操心法"></a>三、三条立即可用的「防幻觉读文献」实操心法</h2><p>在日常科研里，我给自己立了三条很轻、但执行起来非常管用的硬规矩：</p>
-<ol>
-<li><strong>先建「核心精读禁区清单」</strong><br>切入任何新课题时，先用 AI 帮你从上百篇检索结果里完成粗筛，但一旦锁定最关键的 5~10 篇基石文献，立刻把它们划入“人工精读区”。对这几篇，只允许 AI 查生僻术语或解释前置数学背景，<strong>严禁用 AI 总结替代逐段阅读原文</strong>。</li>
-<li><strong>用「定位反问」替代「一键总结」</strong><br>即便是读次级辅助文献，也尽量少问“帮我总结这篇论文”。改为给 AI 下达可核验的定位指令：<em>“请指出原文哪一节、哪张图讨论了方法的适用边界和失败案例，并给出原文对应段落。”</em> 然后亲自翻回原文核对那张图、那段话，既提速又不丢精度。</li>
-<li><strong>每周一次「合上屏幕 3 分钟白纸复述」</strong><br>每周挑出你读过最重要的一篇论文，关掉 AI 对话窗和所有笔记，用 3 分钟在空白页上写出四件事：<strong>研究真问题、核心假设、最硬的证据图、以及它的致命局限</strong>。如果笔下只有宏大而空泛的形容词、写不出具体机制和约束条件，那就是明确信号——这篇你其实还没读透，只是产生了“理解的幻觉”。</li>
-</ol>
-<hr>
-<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>AI 工具越强大，<strong>“知道什么不该交给 AI”</strong>就越是一种稀缺能力。把广度检索和机械整理大胆交给模型，把最耗神的基石精读、质疑与直觉训练牢牢攥在自己手里，这大概就是普通研究者在 AI 时代守住专业护城河最朴素的方式。</p>
-<blockquote>
-<p><strong>下篇预告（AI 科研方法论系列 · 02）</strong>：解决了读文献的边界，日常科研里还有另一个更让人头疼的新问题——<strong>当多个 AI 助手给出截然不同的技术方案时，到底该听谁的？为什么不能靠让智能体互相“辩论”做决策，而只能让真实数据当裁判？</strong> 下一篇我们结合实证论文接着拆解。</p>
-</blockquote>
-<hr>
-<h3 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h3><ul>
-<li>Messeri, L., &amp; Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. <em>Nature</em>, 627(8002), 49–58. <a href="https://doi.org/10.1038/s41586-024-07146-0">https://doi.org/10.1038/s41586-024-07146-0</a></li>
-</ul>
-]]></content>
-      <categories>
-        <category>科研方法</category>
-      </categories>
-      <tags>
-        <tag>AI4Science</tag>
-        <tag>科研方法</tag>
-        <tag>文献阅读</tag>
-        <tag>科学直觉</tag>
       </tags>
   </entry>
   <entry>
@@ -1739,6 +1656,61 @@
       </tags>
   </entry>
   <entry>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Ubuntu 18.04 装机软件</title>
     <url>/posts/58cb065a/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -2141,82 +2113,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>如果“苏格拉底”会说话</title>
-    <url>/posts/dbf3ad77/</url>
-    <content><![CDATA[<ul>
-<li>哲学思考</li>
-<li>人物关系</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>实用资料官方链接</title>
     <url>/posts/1ec1a7b2/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -2251,6 +2147,27 @@
       <tags>
         <tag>Resources</tag>
         <tag>Link</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>如果“苏格拉底”会说话</title>
+    <url>/posts/dbf3ad77/</url>
+    <content><![CDATA[<ul>
+<li>哲学思考</li>
+<li>人物关系</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
       </tags>
   </entry>
   <entry>
@@ -2607,6 +2524,45 @@
       </tags>
   </entry>
   <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2753,45 +2709,6 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
