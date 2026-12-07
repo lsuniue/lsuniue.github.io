@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ed21fe;
+    background: #55ff39;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3633,6 +3633,18 @@ mjx-container svg,
   background: #d35400;
   transform: translateY(-1px);
 }
+#oml2d-stage.oml2d-happy-hop {
+  animation: oml2d-hop-bounce 0.52s ease 2 !important;
+}
+.umaru-feed-particle {
+  position: fixed;
+  z-index: 10005;
+  font-size: 20px;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  animation: umaru-feed-float 1.05s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
+}
 .umaru-stage:hover .umaru-sprite {
   transform: scale(1.05);
 }
@@ -3933,6 +3945,28 @@ mjx-container svg,
   display: inline-block;
   margin: 0 5px;
   animation: footer-heart-beat 1.35s ease-in-out infinite, footer-heart-rainbow 6s linear infinite !important;
+}
+@keyframes oml2d-hop-bounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  45% {
+    transform: translateY(-16px) scale(1.04);
+  }
+}
+@keyframes umaru-feed-float {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0) scale(0.6) rotate(-10deg);
+  }
+  22% {
+    opacity: 1;
+    transform: translate(-50%, -22px) scale(1.18) rotate(8deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -86px) scale(0.95) rotate(-6deg);
+  }
 }
 @keyframes umaru-music-sway {
   0%, 100% {

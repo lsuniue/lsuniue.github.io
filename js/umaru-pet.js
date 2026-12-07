@@ -2,7 +2,7 @@
   if (window.__umaruPetMounted) return;
   window.__umaruPetMounted = true;
 
-  var STORAGE_BASE = 'isaiah_pet_base_v2';  // 'chibi' (default) | 'elegant'
+  var STORAGE_BASE = 'isaiah_pet_base_v3';  // 'chibi' (default) | 'elegant'
   var STORAGE_DOCK = 'isaiah_pet_dock';     // '0' | '1'
   var STORAGE_ENGINE = 'isaiah_pet_engine'; // 'sprite' | 'live2d'
   var IDLE_SLEEP_MS = 45000;
@@ -203,7 +203,8 @@
         sayHello: true,
         menus: {
           style: {
-            left: '-10px'
+            left: 'auto',
+            right: '6px'
           },
           items: [
             {
@@ -226,6 +227,12 @@
               title: '投喂可乐 🥤',
               onClick: function (oml2d) {
                 oml2d.tipsMessage(pick(QUOTES.cola), 3600, 10);
+                triggerLive2DFeedFx();
+                try {
+                  if (oml2d.models && oml2d.models.model && typeof oml2d.models.model.motion === 'function') {
+                    oml2d.models.model.motion('tap_head');
+                  }
+                } catch (_) {}
               }
             },
             {
@@ -321,9 +328,9 @@
           {
             name: 'umaru',
             path: 'https://cdn.jsdelivr.net/gh/evrstr/live2d-widget-models/live2d_evrstr/umaru/model.json',
-            position: [10, 32],
+            position: [-14, 32],
             scale: 0.145,
-            stageStyle: { height: 265, width: 215 }
+            stageStyle: { height: 265, width: 232 }
           }
         ]
       });
@@ -334,6 +341,31 @@
       switchToSpriteEngine('Live2D CDN 暂时不可达，已自动切回原画小埋～');
     };
     document.head.appendChild(script);
+  }
+
+  function triggerLive2DFeedFx() {
+    var st = document.getElementById('oml2d-stage');
+    if (st) {
+      st.classList.remove('oml2d-happy-hop');
+      void st.offsetWidth;
+      st.classList.add('oml2d-happy-hop');
+      setTimeout(function () { st.classList.remove('oml2d-happy-hop'); }, 1150);
+    }
+    var icons = ['🥤', '🍟', '✨', '🧡', '🥤', '🍟'];
+    var rect = st ? st.getBoundingClientRect() : { left: window.innerWidth - 180, top: window.innerHeight - 200, width: 160, height: 180 };
+    icons.forEach(function (emoji, idx) {
+      setTimeout(function () {
+        var el = document.createElement('span');
+        el.className = 'umaru-feed-particle';
+        el.textContent = emoji;
+        el.style.left = Math.round(rect.left + rect.width * (0.22 + Math.random() * 0.56)) + 'px';
+        el.style.top = Math.round(rect.top + rect.height * (0.35 + Math.random() * 0.25)) + 'px';
+        document.body.appendChild(el);
+        setTimeout(function () {
+          if (el.parentNode) el.parentNode.removeChild(el);
+        }, 1150);
+      }, idx * 95);
+    });
   }
 
   function switchToSpriteEngine(msg) {
@@ -451,18 +483,16 @@
     applyDock(!docked, !isNarrowViewport());
   });
 
-  // React to OS dark-mode switches automatically
+  // Keep Q-version Chibi as steady default even when OS color scheme toggles
   if (window.matchMedia) {
     var mq = window.matchMedia('(prefers-color-scheme: dark)');
     var onScheme = function (ev) {
-      baseMode = ev.matches ? 'chibi' : 'elegant';
-      localStorage.setItem(STORAGE_BASE, baseMode);
-      if (engine === 'sprite' && !musicPlaying) {
-        applyState(
-          resolveRestingState(),
-          true,
-          ev.matches ? '深色模式开启，砰！换上仓鼠斗篷～' : '浅色模式开启，恢复优雅形态 ✨'
-        );
+      if (ev.matches && baseMode !== 'chibi') {
+        baseMode = 'chibi';
+        localStorage.setItem(STORAGE_BASE, baseMode);
+        if (engine === 'sprite' && !musicPlaying) {
+          applyState(resolveRestingState(), true, '深色模式开启，砰！换上仓鼠斗篷～');
+        }
       }
     };
     if (mq.addEventListener) mq.addEventListener('change', onScheme);

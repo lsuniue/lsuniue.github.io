@@ -1,6 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>Introduction to install theme of NexT</title>
+    <url>/posts/aaad910/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Get Start</li>
+<li>Next</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
+<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
+<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
+<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
+<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
+<ul>
+<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
+<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
+<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
+</ul>
+<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
+<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
+
+<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
+<ul>
+<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
+</ul>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+        <category>Next</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+        <tag>Next</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Markdown editing grammar</title>
     <url>/posts/fedb1f39/</url>
     <content><![CDATA[<ul>
@@ -84,53 +131,6 @@
         <tag>CV</tag>
         <tag>Latex</tag>
         <tag>Overleaf</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to install theme of NexT</title>
-    <url>/posts/aaad910/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Get Start</li>
-<li>Next</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
-<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
-<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
-<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
-<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
-<ul>
-<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
-<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
-<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
-</ul>
-<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
-<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
-
-<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
-<ul>
-<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
-</ul>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-        <category>Next</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>Next</tag>
       </tags>
   </entry>
   <entry>
@@ -311,78 +311,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Spatial Visualization with tmap</title>
-    <url>/posts/1fdf3f4a/</url>
-    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
-<ul>
-<li>tmap简介</li>
-<li>并排地图</li>
-<li>构建底图</li>
-<li>其他功能</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
-</blockquote>
-<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
-
-<blockquote>
-<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
-</blockquote>
-<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>先转换为字符型变量，再转化为数值型变量。</p>
-</blockquote>
-<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
-
-<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
-
-<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
-<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
-</blockquote>
-<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
-
-<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
-<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>tmap</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>tmap</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Spatial data in R</title>
     <url>/posts/3b068d95/</url>
     <content><![CDATA[<ul>
@@ -489,6 +417,188 @@
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
         <tag>sapply</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Creating and Manipulating Spatial Data</title>
+    <url>/posts/365c6061/</url>
+    <content><![CDATA[<p>除了可视化和访问之外，GIS还必须能够创建和修改空间数据。 R的空间包为处理和创建空间数据提供了非常广泛和强大的功能套件。<br>复制、联结&#x2F;剪裁是GIS的基础操作，因此在本节中我们将探讨如何在R中进行这些操作。<br>首先，我们将非空间数据加入到空间数据中，以便映射。 最后，我们将介绍空间连接，从而基于空间位置组合来自两个空间对象的信息。</p>
+<ul>
+<li>创建空间数据</li>
+<li>设置空间参考系</li>
+<li>属性连接</li>
+<li>剪切和空间连接</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="创建空间数据"><a href="#创建空间数据" class="headerlink" title="创建空间数据"></a>创建空间数据</h1><h2 id="创建矢量对象"><a href="#创建矢量对象" class="headerlink" title="创建矢量对象"></a>创建矢量对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">vec &lt;- vector<span class="punctuation">(</span><span class="string">&quot;numeric&quot;</span>, <span class="number">3</span><span class="punctuation">)</span></span><br><span class="line">class<span class="punctuation">(</span>vec<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.第一个参数：数据类型；第二个参数：数据长度<br>2.返回数据类型</p>
+</blockquote>
+<h2 id="创建数据帧对象"><a href="#创建数据帧对象" class="headerlink" title="创建数据帧对象"></a>创建数据帧对象</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">df</span> &lt;- data.frame(x = <span class="number">1</span>:<span class="number">3</span>, y = c(<span class="number">1</span>/<span class="number">2</span>, <span class="number">2</span>/<span class="number">3</span>, <span class="number">3</span>/<span class="number">4</span>))</span><br><span class="line"><span class="attribute">class</span>(df)</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>Data Frame: 相当于R中的Excel表<br>以上均为非空间数据</p>
+</blockquote>
+<h2 id="创建空间点对象"><a href="#创建空间点对象" class="headerlink" title="创建空间点对象"></a>创建空间点对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">sp1 &lt;- SpatialPoints<span class="punctuation">(</span>coords = df<span class="punctuation">)</span> # input：<span class="keyword">a</span> numeric matrix or data.frame</span><br><span class="line">class<span class="punctuation">(</span>sp1<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>SpatialPoints():来自SP安装包，输入必须为<code>数值矩阵</code>或<code>数据帧</code>。</p>
+</blockquote>
+<h2 id="增加数据"><a href="#增加数据" class="headerlink" title="增加数据"></a>增加数据</h2><figure class="highlight haskell"><table><tr><td class="code"><pre><span class="line"><span class="title">spdf</span> &lt;- <span class="type">SpatialPointsDataFrame</span>(sp1, <span class="class"><span class="keyword">data</span> = df)  # adding <span class="keyword">data</span> from df</span></span><br><span class="line"><span class="class"><span class="keyword">class</span>(<span class="title">spdf</span>)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.将<code>非空间数据</code>(df)增加到<code>空间点对象</code>(sp1)中，并命名为spdf</p>
+</blockquote>
+<p>在现实情况下，与上面创建的空间对象不同，您的空间数据将从外部创建的文件读取，例如，使用readOGR()。大多数空间数据都带有关联的CRS。</p>
+<h1 id="投影：设置和转换空间参考系"><a href="#投影：设置和转换空间参考系" class="headerlink" title="投影：设置和转换空间参考系"></a>投影：设置和转换空间参考系</h1><p>每个空间对象都应有一个坐标参考系<abbr title="Coordinate Reference System">CRS</abbr>。<br>比较常见的：<abbr title="World Geodetic System 1984">WGS84</abbr>，是为GPS全球定位系统使用而建立的坐标系统。</p>
+<h2 id="设置CRS"><a href="#设置CRS" class="headerlink" title="设置CRS"></a>设置CRS</h2><figure class="highlight r"><table><tr><td class="code"><pre><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> <span class="operator">&lt;-</span> <span class="literal">NA_character_</span> <span class="comment"># remove CRS information from lnd</span></span><br><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> <span class="operator">&lt;-</span> CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:27700&quot;</span><span class="punctuation">)</span> <span class="comment"># assign a new CRS</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>从lnd中移除坐标系<br>设置新的坐标系（此坐标系为已知坐标系）</p>
+</blockquote>
+<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span></span><br><span class="line">EPSG &lt;- make_EPSG<span class="punctuation">(</span><span class="punctuation">)</span> # create data frame of available EPSG codes</span><br><span class="line">EPSG[grepl<span class="punctuation">(</span><span class="string">&quot;WGS 84$&quot;</span>, EPSG$note<span class="punctuation">)</span>, ] # search for WGS <span class="number">84</span> code</span><br><span class="line">lnd84 &lt;- spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span> # reproject</span><br></pre></td></tr></table></figure>
+<h2 id="保存坐标系"><a href="#保存坐标系" class="headerlink" title="保存坐标系"></a>保存坐标系</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">saveRDS</span><span class="params">(object = lnd84, file = <span class="string">&quot;data/lnd84.Rds&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>saveRDS():第一个参数：对象名称；第二个参数：对象存储位置。</p>
+</blockquote>
+<h2 id="移除中间对象"><a href="#移除中间对象" class="headerlink" title="移除中间对象"></a>移除中间对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">rm<span class="punctuation">(</span>lnd84<span class="punctuation">)</span> # remove the lnd object</span><br><span class="line"># we will load it back <span class="type">in</span> later with readRDS<span class="punctuation">(</span>file = <span class="string">&quot;data/lnd84.Rds&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h1 id="属性连接"><a href="#属性连接" class="headerlink" title="属性连接"></a>属性连接</h1><h2 id="读取矢量数据"><a href="#读取矢量数据" class="headerlink" title="读取矢量数据"></a>读取矢量数据</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span> # ensure rgdal is loaded</span><br><span class="line"># Create new object called <span class="string">&quot;lnd&quot;</span> from <span class="string">&quot;london_sport&quot;</span> shapefile</span><br><span class="line">lnd &lt;- readOGR<span class="punctuation">(</span>dsn = <span class="string">&quot;data&quot;</span>, <span class="string">&quot;london_sport&quot;</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # plot the lnd object <span class="punctuation">(</span>not shown<span class="punctuation">)</span></span><br><span class="line">nrow<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # return the number of rows <span class="punctuation">(</span>not shown<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="select-theft"><a href="#select-theft" class="headerlink" title="select theft"></a>select theft</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">crime_data &lt;- read<span class="selector-class">.csv</span>(<span class="string">&quot;data/mps-recordedcrime-borough.csv&quot;</span>,stringsAsFactors = FALSE)</span><br><span class="line"><span class="function"><span class="title">head</span><span class="params">(crime_data<span class="variable">$CrimeType</span>)</span></span></span><br><span class="line">crime_theft &lt;- crime_data<span class="selector-attr">[crime_data$CrimeType == <span class="string">&quot;Theft &amp; Handling&quot;</span>, ]</span></span><br><span class="line"><span class="function"><span class="title">head</span><span class="params">(crime_theft, <span class="number">2</span>)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p><code>.CSV</code>格式的数据在R中读取后是数据帧格式</p>
+</blockquote>
+<h2 id="aggregate"><a href="#aggregate" class="headerlink" title="aggregate"></a>aggregate</h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">crime_ag &lt;- <span class="title function_">aggregate</span>(<span class="title class_">CrimeCount</span> ~ <span class="title class_">Borough</span>, data = crime_theft, sum)</span><br><span class="line"><span class="title function_">head</span>(crime_ag, <span class="number">2</span>)</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>aggregate()三个参数:汇总规则，数据帧名称，函数<br>The <code>~</code> symbol means “by”: 按区名(Borough)汇总CrimeCount变量</p>
+</blockquote>
+<h2 id="高级查询-in"><a href="#高级查询-in" class="headerlink" title="高级查询 %in%"></a>高级查询 %in%</h2><figure class="highlight cos"><table><tr><td class="code"><pre><span class="line">lnd<span class="built_in">$name</span> <span class="built_in">%in</span>% crime_ag<span class="built_in">$Borough</span></span><br><span class="line">lnd<span class="built_in">$name</span>[!lnd<span class="built_in">$name</span> <span class="built_in">%in</span>% crime_ag<span class="built_in">$Borough</span>]</span><br><span class="line">crime_ag<span class="built_in">$Borough</span>[!crime_ag<span class="built_in">$Borough</span><span class="built_in">%in</span>% lnd<span class="built_in">$name</span>]</span><br><span class="line">crime_ag[crime_ag<span class="built_in">$Borough</span> == <span class="string">&quot;NULL&quot;</span>,]</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p><code>a %in% b</code>: 返回一串逻辑布尔值：若a1在b1中，返回TRUE；反之，返回False。以此类推…<br><code>a[!a %in% b]</code>: 返回属于a但不属于b的具体值。</p>
+</blockquote>
+<h2 id="连接空间数据和非空间数据"><a href="#连接空间数据和非空间数据" class="headerlink" title="连接空间数据和非空间数据"></a>连接空间数据和非空间数据</h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"><span class="title function_">library</span>(dplyr)</span><br><span class="line">lnd<span class="meta">@data</span> &lt;- <span class="title function_">left_join</span>(lnd<span class="meta">@data</span>, crime_ag, by = <span class="title function_">c</span>(<span class="string">&#x27;name&#x27;</span> = <span class="string">&#x27;Borough&#x27;</span>))</span><br><span class="line">lnd$<span class="title class_">CrimeCount</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>left_join():返回x中的所有行和x与y的所有列<br>属于x不属于y的行 返回NA</p>
+</blockquote>
+<h2 id="快速专题地图"><a href="#快速专题地图" class="headerlink" title="快速专题地图"></a>快速专题地图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>tmap<span class="punctuation">)</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;CrimeCount&quot;</span><span class="punctuation">)</span> # input:shape object</span><br><span class="line">lnd$Thefts  &lt;- lnd$CrimeCount / <span class="number">10000</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;Thefts&quot;</span>,style = <span class="string">&quot;bw&quot;</span><span class="punctuation">)</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;Thefts&quot;</span>,format = <span class="string">&quot;World&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><code>qtm():</code>第一个参数输入为shape object, 包括：<br>SpatialPolygons(DataFrame)<br>SpatialPoints(DataFrame)<br>SpatialLines(DataFrame)<br>SpatialGrid(DataFrame)<br>SpatialPixels(DataFrame)<br>RasterLayer, RasterStack, or RasterBrick<br>第二个参数输入为：填充颜色<br>结果如图7所示。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/7-Fig-thefts-per-borough-007.png?x-oss-process=style/moon" alt="Figure7-Number of thefts per borough">
+
+<h2 id="tmap"><a href="#tmap" class="headerlink" title="tmap"></a>tmap</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>tmap<span class="punctuation">)</span></span><br><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">lnd_wgs$Thefts &lt;- lnd$CrimeCount / <span class="number">10000</span> </span><br><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> +</span><br><span class="line">  tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Thefts&quot;</span>, fill.title = <span class="string">&quot;Thefts<span class="char escape_">\n</span>(10000)&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">89</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><abbr title="Read Open Street Map data"><strong>read_osm()</strong></abbr>读取开放的街道地图数据。1.读取OSM文件返回栅格数据。2.查询矢量化的OSM数据返回为空间多边形、线或点。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/8-Fig-London-thefts-2001-008.png?x-oss-process=style/moon" alt="Figure8-London’s thefts in 2001">
+
+<h1 id="剪切和空间连接"><a href="#剪切和空间连接" class="headerlink" title="剪切和空间连接"></a>剪切和空间连接</h1><p>除了属性（例如通过自治市镇名称）连接，还可以在R中进行空间连接，以伦敦自治市交通基础设施点为例。</p>
+<h2 id="bbox"><a href="#bbox" class="headerlink" title="bbox()"></a>bbox()</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">x</span> &lt;- c(<span class="number">1</span>,<span class="number">1</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">3</span>,<span class="number">3</span>)</span><br><span class="line"><span class="attribute">y</span> &lt;- c(<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>)</span><br><span class="line"><span class="attribute">xy</span> &lt;- cbind(x,y)</span><br><span class="line"><span class="attribute">S</span> &lt;- SpatialPoints(xy)</span><br><span class="line"><span class="attribute">S</span>@coords</span><br><span class="line"><span class="attribute">bbox</span>(S)</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>bbox():从空间数据中检索空间边界框</p>
+</blockquote>
+<h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span></span><br><span class="line">stations &lt;- readOGR<span class="punctuation">(</span>dsn = <span class="string">&quot;data&quot;</span>, layer = <span class="string">&quot;lnd-stns&quot;</span><span class="punctuation">)</span></span><br><span class="line"># stations = read_shape<span class="punctuation">(</span><span class="string">&quot;data/lnd-stns.shp&quot;</span><span class="punctuation">)</span> # from tmap</span><br><span class="line">proj4string<span class="punctuation">(</span>stations<span class="punctuation">)</span> # this is the full geographical detail.</span><br><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # what&#x27;s the coordinate reference system <span class="punctuation">(</span>CRS<span class="punctuation">)</span></span><br><span class="line">bbox<span class="punctuation">(</span>stations<span class="punctuation">)</span></span><br><span class="line">bbox<span class="punctuation">(</span>lnd<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>2.读取车站数据<br>4.5. proj4string()的结果表明：车站的坐标参考系与lnd不同，因此需要转换坐标系。<br>6.7. bbox():返回空间数据的空间边界框，即经纬度的最大值与最小值。</p>
+</blockquote>
+<h2 id="重新投影"><a href="#重新投影" class="headerlink" title="重新投影"></a>重新投影</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">stations &lt;- spTransform<span class="punctuation">(</span>stations, CRS<span class="punctuation">(</span>proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # plot London </span><br><span class="line">points<span class="punctuation">(</span>stations<span class="punctuation">)</span> # overlay the station points</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>车站的空间范围大于lnd，因此需要剪切。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/9-Fig-plot-stations-009.png?x-oss-process=style/moon" alt="Figure9-Sampling and plotting stations">
+
+<h2 id="剪切"><a href="#剪切" class="headerlink" title="剪切"></a>剪切</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">stations11 &lt;- stations[lnd, ] </span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span></span><br><span class="line">points<span class="punctuation">(</span>stations11<span class="punctuation">)</span></span><br><span class="line"># save<span class="punctuation">(</span>lnd, file=<span class="string">&quot;data/lnd.RData&quot;</span><span class="punctuation">)</span></span><br><span class="line"># save<span class="punctuation">(</span>stations, file=<span class="string">&quot;data/stations.RData&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.选取lnd内部的车站空间点数据<br>2.绘图<br>3.4.保存数据<br>除了<code>[]</code>方法外，还有sp:over和gIntersects方法实现剪切。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/10-Fig-clip-stations-dataset-0010.png?x-oss-process=style/moon" alt="Figure10-The clipped stations dataset">
+
+
+
+
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>readOGR</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Spatial Visualization with tmap</title>
+    <url>/posts/1fdf3f4a/</url>
+    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
+<ul>
+<li>tmap简介</li>
+<li>并排地图</li>
+<li>构建底图</li>
+<li>其他功能</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
+</blockquote>
+<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
+
+<blockquote>
+<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
+</blockquote>
+<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>先转换为字符型变量，再转化为数值型变量。</p>
+</blockquote>
+<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
+
+<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
+
+<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
+<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
+</blockquote>
+<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
+
+<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
+<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>tmap</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>tmap</tag>
       </tags>
   </entry>
   <entry>
@@ -688,116 +798,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Creating and Manipulating Spatial Data</title>
-    <url>/posts/365c6061/</url>
-    <content><![CDATA[<p>除了可视化和访问之外，GIS还必须能够创建和修改空间数据。 R的空间包为处理和创建空间数据提供了非常广泛和强大的功能套件。<br>复制、联结&#x2F;剪裁是GIS的基础操作，因此在本节中我们将探讨如何在R中进行这些操作。<br>首先，我们将非空间数据加入到空间数据中，以便映射。 最后，我们将介绍空间连接，从而基于空间位置组合来自两个空间对象的信息。</p>
-<ul>
-<li>创建空间数据</li>
-<li>设置空间参考系</li>
-<li>属性连接</li>
-<li>剪切和空间连接</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="创建空间数据"><a href="#创建空间数据" class="headerlink" title="创建空间数据"></a>创建空间数据</h1><h2 id="创建矢量对象"><a href="#创建矢量对象" class="headerlink" title="创建矢量对象"></a>创建矢量对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">vec &lt;- vector<span class="punctuation">(</span><span class="string">&quot;numeric&quot;</span>, <span class="number">3</span><span class="punctuation">)</span></span><br><span class="line">class<span class="punctuation">(</span>vec<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.第一个参数：数据类型；第二个参数：数据长度<br>2.返回数据类型</p>
-</blockquote>
-<h2 id="创建数据帧对象"><a href="#创建数据帧对象" class="headerlink" title="创建数据帧对象"></a>创建数据帧对象</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">df</span> &lt;- data.frame(x = <span class="number">1</span>:<span class="number">3</span>, y = c(<span class="number">1</span>/<span class="number">2</span>, <span class="number">2</span>/<span class="number">3</span>, <span class="number">3</span>/<span class="number">4</span>))</span><br><span class="line"><span class="attribute">class</span>(df)</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>Data Frame: 相当于R中的Excel表<br>以上均为非空间数据</p>
-</blockquote>
-<h2 id="创建空间点对象"><a href="#创建空间点对象" class="headerlink" title="创建空间点对象"></a>创建空间点对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">sp1 &lt;- SpatialPoints<span class="punctuation">(</span>coords = df<span class="punctuation">)</span> # input：<span class="keyword">a</span> numeric matrix or data.frame</span><br><span class="line">class<span class="punctuation">(</span>sp1<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>SpatialPoints():来自SP安装包，输入必须为<code>数值矩阵</code>或<code>数据帧</code>。</p>
-</blockquote>
-<h2 id="增加数据"><a href="#增加数据" class="headerlink" title="增加数据"></a>增加数据</h2><figure class="highlight haskell"><table><tr><td class="code"><pre><span class="line"><span class="title">spdf</span> &lt;- <span class="type">SpatialPointsDataFrame</span>(sp1, <span class="class"><span class="keyword">data</span> = df)  # adding <span class="keyword">data</span> from df</span></span><br><span class="line"><span class="class"><span class="keyword">class</span>(<span class="title">spdf</span>)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.将<code>非空间数据</code>(df)增加到<code>空间点对象</code>(sp1)中，并命名为spdf</p>
-</blockquote>
-<p>在现实情况下，与上面创建的空间对象不同，您的空间数据将从外部创建的文件读取，例如，使用readOGR()。大多数空间数据都带有关联的CRS。</p>
-<h1 id="投影：设置和转换空间参考系"><a href="#投影：设置和转换空间参考系" class="headerlink" title="投影：设置和转换空间参考系"></a>投影：设置和转换空间参考系</h1><p>每个空间对象都应有一个坐标参考系<abbr title="Coordinate Reference System">CRS</abbr>。<br>比较常见的：<abbr title="World Geodetic System 1984">WGS84</abbr>，是为GPS全球定位系统使用而建立的坐标系统。</p>
-<h2 id="设置CRS"><a href="#设置CRS" class="headerlink" title="设置CRS"></a>设置CRS</h2><figure class="highlight r"><table><tr><td class="code"><pre><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> <span class="operator">&lt;-</span> <span class="literal">NA_character_</span> <span class="comment"># remove CRS information from lnd</span></span><br><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> <span class="operator">&lt;-</span> CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:27700&quot;</span><span class="punctuation">)</span> <span class="comment"># assign a new CRS</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>从lnd中移除坐标系<br>设置新的坐标系（此坐标系为已知坐标系）</p>
-</blockquote>
-<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span></span><br><span class="line">EPSG &lt;- make_EPSG<span class="punctuation">(</span><span class="punctuation">)</span> # create data frame of available EPSG codes</span><br><span class="line">EPSG[grepl<span class="punctuation">(</span><span class="string">&quot;WGS 84$&quot;</span>, EPSG$note<span class="punctuation">)</span>, ] # search for WGS <span class="number">84</span> code</span><br><span class="line">lnd84 &lt;- spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span> # reproject</span><br></pre></td></tr></table></figure>
-<h2 id="保存坐标系"><a href="#保存坐标系" class="headerlink" title="保存坐标系"></a>保存坐标系</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">saveRDS</span><span class="params">(object = lnd84, file = <span class="string">&quot;data/lnd84.Rds&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>saveRDS():第一个参数：对象名称；第二个参数：对象存储位置。</p>
-</blockquote>
-<h2 id="移除中间对象"><a href="#移除中间对象" class="headerlink" title="移除中间对象"></a>移除中间对象</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">rm<span class="punctuation">(</span>lnd84<span class="punctuation">)</span> # remove the lnd object</span><br><span class="line"># we will load it back <span class="type">in</span> later with readRDS<span class="punctuation">(</span>file = <span class="string">&quot;data/lnd84.Rds&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h1 id="属性连接"><a href="#属性连接" class="headerlink" title="属性连接"></a>属性连接</h1><h2 id="读取矢量数据"><a href="#读取矢量数据" class="headerlink" title="读取矢量数据"></a>读取矢量数据</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span> # ensure rgdal is loaded</span><br><span class="line"># Create new object called <span class="string">&quot;lnd&quot;</span> from <span class="string">&quot;london_sport&quot;</span> shapefile</span><br><span class="line">lnd &lt;- readOGR<span class="punctuation">(</span>dsn = <span class="string">&quot;data&quot;</span>, <span class="string">&quot;london_sport&quot;</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # plot the lnd object <span class="punctuation">(</span>not shown<span class="punctuation">)</span></span><br><span class="line">nrow<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # return the number of rows <span class="punctuation">(</span>not shown<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="select-theft"><a href="#select-theft" class="headerlink" title="select theft"></a>select theft</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">crime_data &lt;- read<span class="selector-class">.csv</span>(<span class="string">&quot;data/mps-recordedcrime-borough.csv&quot;</span>,stringsAsFactors = FALSE)</span><br><span class="line"><span class="function"><span class="title">head</span><span class="params">(crime_data<span class="variable">$CrimeType</span>)</span></span></span><br><span class="line">crime_theft &lt;- crime_data<span class="selector-attr">[crime_data$CrimeType == <span class="string">&quot;Theft &amp; Handling&quot;</span>, ]</span></span><br><span class="line"><span class="function"><span class="title">head</span><span class="params">(crime_theft, <span class="number">2</span>)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p><code>.CSV</code>格式的数据在R中读取后是数据帧格式</p>
-</blockquote>
-<h2 id="aggregate"><a href="#aggregate" class="headerlink" title="aggregate"></a>aggregate</h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">crime_ag &lt;- <span class="title function_">aggregate</span>(<span class="title class_">CrimeCount</span> ~ <span class="title class_">Borough</span>, data = crime_theft, sum)</span><br><span class="line"><span class="title function_">head</span>(crime_ag, <span class="number">2</span>)</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>aggregate()三个参数:汇总规则，数据帧名称，函数<br>The <code>~</code> symbol means “by”: 按区名(Borough)汇总CrimeCount变量</p>
-</blockquote>
-<h2 id="高级查询-in"><a href="#高级查询-in" class="headerlink" title="高级查询 %in%"></a>高级查询 %in%</h2><figure class="highlight cos"><table><tr><td class="code"><pre><span class="line">lnd<span class="built_in">$name</span> <span class="built_in">%in</span>% crime_ag<span class="built_in">$Borough</span></span><br><span class="line">lnd<span class="built_in">$name</span>[!lnd<span class="built_in">$name</span> <span class="built_in">%in</span>% crime_ag<span class="built_in">$Borough</span>]</span><br><span class="line">crime_ag<span class="built_in">$Borough</span>[!crime_ag<span class="built_in">$Borough</span><span class="built_in">%in</span>% lnd<span class="built_in">$name</span>]</span><br><span class="line">crime_ag[crime_ag<span class="built_in">$Borough</span> == <span class="string">&quot;NULL&quot;</span>,]</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p><code>a %in% b</code>: 返回一串逻辑布尔值：若a1在b1中，返回TRUE；反之，返回False。以此类推…<br><code>a[!a %in% b]</code>: 返回属于a但不属于b的具体值。</p>
-</blockquote>
-<h2 id="连接空间数据和非空间数据"><a href="#连接空间数据和非空间数据" class="headerlink" title="连接空间数据和非空间数据"></a>连接空间数据和非空间数据</h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"><span class="title function_">library</span>(dplyr)</span><br><span class="line">lnd<span class="meta">@data</span> &lt;- <span class="title function_">left_join</span>(lnd<span class="meta">@data</span>, crime_ag, by = <span class="title function_">c</span>(<span class="string">&#x27;name&#x27;</span> = <span class="string">&#x27;Borough&#x27;</span>))</span><br><span class="line">lnd$<span class="title class_">CrimeCount</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>left_join():返回x中的所有行和x与y的所有列<br>属于x不属于y的行 返回NA</p>
-</blockquote>
-<h2 id="快速专题地图"><a href="#快速专题地图" class="headerlink" title="快速专题地图"></a>快速专题地图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>tmap<span class="punctuation">)</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;CrimeCount&quot;</span><span class="punctuation">)</span> # input:shape object</span><br><span class="line">lnd$Thefts  &lt;- lnd$CrimeCount / <span class="number">10000</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;Thefts&quot;</span>,style = <span class="string">&quot;bw&quot;</span><span class="punctuation">)</span></span><br><span class="line">qtm<span class="punctuation">(</span>lnd, <span class="string">&quot;Thefts&quot;</span>,format = <span class="string">&quot;World&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><code>qtm():</code>第一个参数输入为shape object, 包括：<br>SpatialPolygons(DataFrame)<br>SpatialPoints(DataFrame)<br>SpatialLines(DataFrame)<br>SpatialGrid(DataFrame)<br>SpatialPixels(DataFrame)<br>RasterLayer, RasterStack, or RasterBrick<br>第二个参数输入为：填充颜色<br>结果如图7所示。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/7-Fig-thefts-per-borough-007.png?x-oss-process=style/moon" alt="Figure7-Number of thefts per borough">
-
-<h2 id="tmap"><a href="#tmap" class="headerlink" title="tmap"></a>tmap</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>tmap<span class="punctuation">)</span></span><br><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">lnd_wgs$Thefts &lt;- lnd$CrimeCount / <span class="number">10000</span> </span><br><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> +</span><br><span class="line">  tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Thefts&quot;</span>, fill.title = <span class="string">&quot;Thefts<span class="char escape_">\n</span>(10000)&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">89</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><abbr title="Read Open Street Map data"><strong>read_osm()</strong></abbr>读取开放的街道地图数据。1.读取OSM文件返回栅格数据。2.查询矢量化的OSM数据返回为空间多边形、线或点。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/8-Fig-London-thefts-2001-008.png?x-oss-process=style/moon" alt="Figure8-London’s thefts in 2001">
-
-<h1 id="剪切和空间连接"><a href="#剪切和空间连接" class="headerlink" title="剪切和空间连接"></a>剪切和空间连接</h1><p>除了属性（例如通过自治市镇名称）连接，还可以在R中进行空间连接，以伦敦自治市交通基础设施点为例。</p>
-<h2 id="bbox"><a href="#bbox" class="headerlink" title="bbox()"></a>bbox()</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">x</span> &lt;- c(<span class="number">1</span>,<span class="number">1</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">3</span>,<span class="number">3</span>)</span><br><span class="line"><span class="attribute">y</span> &lt;- c(<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>,<span class="number">1</span>,<span class="number">2</span>,<span class="number">3</span>)</span><br><span class="line"><span class="attribute">xy</span> &lt;- cbind(x,y)</span><br><span class="line"><span class="attribute">S</span> &lt;- SpatialPoints(xy)</span><br><span class="line"><span class="attribute">S</span>@coords</span><br><span class="line"><span class="attribute">bbox</span>(S)</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>bbox():从空间数据中检索空间边界框</p>
-</blockquote>
-<h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgdal<span class="punctuation">)</span></span><br><span class="line">stations &lt;- readOGR<span class="punctuation">(</span>dsn = <span class="string">&quot;data&quot;</span>, layer = <span class="string">&quot;lnd-stns&quot;</span><span class="punctuation">)</span></span><br><span class="line"># stations = read_shape<span class="punctuation">(</span><span class="string">&quot;data/lnd-stns.shp&quot;</span><span class="punctuation">)</span> # from tmap</span><br><span class="line">proj4string<span class="punctuation">(</span>stations<span class="punctuation">)</span> # this is the full geographical detail.</span><br><span class="line">proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # what&#x27;s the coordinate reference system <span class="punctuation">(</span>CRS<span class="punctuation">)</span></span><br><span class="line">bbox<span class="punctuation">(</span>stations<span class="punctuation">)</span></span><br><span class="line">bbox<span class="punctuation">(</span>lnd<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>2.读取车站数据<br>4.5. proj4string()的结果表明：车站的坐标参考系与lnd不同，因此需要转换坐标系。<br>6.7. bbox():返回空间数据的空间边界框，即经纬度的最大值与最小值。</p>
-</blockquote>
-<h2 id="重新投影"><a href="#重新投影" class="headerlink" title="重新投影"></a>重新投影</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">stations &lt;- spTransform<span class="punctuation">(</span>stations, CRS<span class="punctuation">(</span>proj4string<span class="punctuation">(</span>lnd<span class="punctuation">)</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # plot London </span><br><span class="line">points<span class="punctuation">(</span>stations<span class="punctuation">)</span> # overlay the station points</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>车站的空间范围大于lnd，因此需要剪切。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/9-Fig-plot-stations-009.png?x-oss-process=style/moon" alt="Figure9-Sampling and plotting stations">
-
-<h2 id="剪切"><a href="#剪切" class="headerlink" title="剪切"></a>剪切</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">stations11 &lt;- stations[lnd, ] </span><br><span class="line">plot<span class="punctuation">(</span>lnd<span class="punctuation">)</span></span><br><span class="line">points<span class="punctuation">(</span>stations11<span class="punctuation">)</span></span><br><span class="line"># save<span class="punctuation">(</span>lnd, file=<span class="string">&quot;data/lnd.RData&quot;</span><span class="punctuation">)</span></span><br><span class="line"># save<span class="punctuation">(</span>stations, file=<span class="string">&quot;data/stations.RData&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.选取lnd内部的车站空间点数据<br>2.绘图<br>3.4.保存数据<br>除了<code>[]</code>方法外，还有sp:over和gIntersects方法实现剪切。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/10-Fig-clip-stations-dataset-0010.png?x-oss-process=style/moon" alt="Figure10-The clipped stations dataset">
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>readOGR</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -913,6 +913,98 @@
       </tags>
   </entry>
   <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to W3C and the Web</title>
+    <url>/posts/91411631/</url>
+    <content><![CDATA[<ul>
+<li>What is W3C?</li>
+<li>Sir Tim Berners-Lee and Turing Award</li>
+<li>What is Web accessibility?</li>
+<li>What is internationalization?</li>
+<li>International Web design 7 quick tips</li>
+</ul>
+<span id="more"></span>
+
+<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
+<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
+<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
+<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
+<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
+<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
+<blockquote>
+<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
+</blockquote>
+<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
+<p><strong>Who is impacted?</strong></p>
+<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
+<ul>
+<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
+<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
+<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
+<li>Text alternatives for people with visual disabilities and using screen readers;</li>
+</ul>
+<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
+<p>Web accessibility features also benefit many more users, such as:</p>
+<ul>
+<li>People with temporary situational limitations, such as a broken arm;</li>
+<li>People using mobile devices, televisions, and other access channels;</li>
+<li>People using older computers, with low bandwidth, and other limitations;</li>
+<li>People who are new to computers, to the Web, or to your own website;</li>
+<li>People who are not fluent in the language of your particular website;</li>
+</ul>
+<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
+<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
+<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
+<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
+<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
+<p><strong>Unicode</strong></p>
+<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
+<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
+<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
+<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
+<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
+<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
+<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
+<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
+<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
+<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
+<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
+</ol>
+<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
+<p><strong>Internationalization checker</strong></p>
+<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
+]]></content>
+      <categories>
+        <category>W3C</category>
+      </categories>
+      <tags>
+        <tag>W3C</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Sublime Plug-in Introduction</title>
     <url>/posts/d8fd9f62/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -998,30 +1090,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>使用 Python 快速遍历Excel的多个sheet</title>
     <url>/posts/5fbc4a11/</url>
     <content><![CDATA[<ul>
@@ -1104,71 +1172,115 @@
       </tags>
   </entry>
   <entry>
-    <title>Introduction to W3C and the Web</title>
-    <url>/posts/91411631/</url>
-    <content><![CDATA[<ul>
-<li>What is W3C?</li>
-<li>Sir Tim Berners-Lee and Turing Award</li>
-<li>What is Web accessibility?</li>
-<li>What is internationalization?</li>
-<li>International Web design 7 quick tips</li>
+    <title>别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</title>
+    <url>/posts/a7e4b912/</url>
+    <content><![CDATA[<p>用大模型批量读文献一段时间后，很多科研人都会遇到一种很诡异的体感：</p>
+<p><strong>AI 提取信息的粒度总是在忽粗忽细。</strong> 有时候，它把两篇方法前提截然不同的论文揉进同一个小标题，直接抹平了最关键的边界条件；有时候，它又盯着一段常规背景铺垫大书特书，漏掉了真正决定成败的实验细节。</p>
+<p>结果往往是：一下午“刷”完了二三十篇论文总结，满屏工整的要点让人很有收获感；可一旦合上屏幕、准备自己写方法或设计实验，脑子里留下的却只有几句放之四海而皆准的正确废话。</p>
+<p>问题不在 AI 不够聪明，而在于我们没有给它划清楚<strong>科研读文献的边界</strong>。</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="一、为什么-AI-读文献，容易制造“懂了”的错觉？"><a href="#一、为什么-AI-读文献，容易制造“懂了”的错觉？" class="headerlink" title="一、为什么 AI 读文献，容易制造“懂了”的错觉？"></a>一、为什么 AI 读文献，容易制造“懂了”的错觉？</h2><p>大模型本质上是基于大规模语料的概率生成系统，它最擅长提炼<strong>高概率的主流共识与平滑主干</strong>。</p>
+<p>但真正推动一项研究成立的，往往不是主干上的常识，而是藏在角落里的“低概率细节”：</p>
+<ul>
+<li>作者在方法里做的一项不起眼的数据过滤条件；</li>
+<li>某个模型在特定分布或尺度下的失效边界；</li>
+<li>正文一笔带过、却藏在图表残差或补充材料里的反常现象。</li>
+</ul>
+<p>当你把一篇核心论文直接丢给 AI 总结成 500 字，最先被压缩和平滑掉的，恰恰是这些最硬核、最容易引发新问题的细节。</p>
+<p>2024 年 3 月，Lisa Messeri 与 M. J. Crockett 在 <em><strong>Nature</strong></em> 发表了一篇极具警示意义的综述 <a href="https://doi.org/10.1038/s41586-024-07146-0"><em>Artificial intelligence and illusions of understanding in scientific research</em></a>（DOI: <code>10.1038/s41586-024-07146-0</code>）。文章系统剖析了 AI 介入科研全流程后的认知风险，提出了两个值得所有研究者警惕的概念：</p>
+<ol>
+<li><strong>理解的幻觉（Illusions of understanding）</strong>：借助 AI，我们看起来能读得更快、产得更多、解释得更流畅，但因为跳过了亲手拆解机理的摩擦过程，研究者对问题本质的真实理解反而在萎缩——<strong>“产出更多，理解更少”</strong>。</li>
+<li><strong>科学单一化（Scientific monocultures）</strong>：当大量研究者依赖相似的模型摘要与推荐视角去筛选文献和构思问题时，边缘视角、反直觉线索和冷门方法会被系统性过滤掉，整个领域的研究路径反而越走越窄。</li>
+</ol>
+<p>读完这篇 <em>Nature</em>，我才真正想明白那个“粒度忽粗忽细”的困惑：<strong>AI 不是在帮你建立科学判断，它只是在按语言概率帮你复述一个“最像标准答案的轮廓”。</strong></p>
+<hr>
+<h2 id="二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」"><a href="#二、划清一条分界线：AI-管「广度海选」，人管「深度啃噬」" class="headerlink" title="二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」"></a>二、划清一条分界线：AI 管「广度海选」，人管「深度啃噬」</h2><p>完全拒绝 AI 读文献既不现实，也没必要；真正决定科研上限的，是把<strong>“海选”</strong>和<strong>“精读”</strong>彻底分开。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>谁来做</th>
+<th>具体做什么</th>
+<th>为什么这样分工</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>广度初筛（海选）</strong></td>
+<td><strong>AI 主导，人复核</strong></td>
+<td>跨学科关键词拓展、批量看摘要分类、剔除明显不相关文献、梳理综述脉络与术语表</td>
+<td>容错率高，省下的机械筛选时间可以全部投入核心思考</td>
+</tr>
+<tr>
+<td><strong>深度精读（基石）</strong></td>
+<td><strong>人主导，AI 仅打下手</strong></td>
+<td>逐段精读课题核心的 5~10 篇基石文献，核对原始公式、图表、附录与局限性</td>
+<td>决定你的研究品味与方法上限，跳过这一步就长不出科学直觉</td>
+</tr>
+</tbody></table>
+<p><strong>凡是构成你当前课题根基的那 5 到 10 篇核心文献，绝对不要让 AI 替你读。</strong></p>
+<p>面对这些基石论文，真正有效的读法依然很“笨”：把原文和图表摊开，顺着作者的逻辑一点点反问——</p>
+<ul>
+<li>他为什么在这里选用这种估计方法，而不是更简单的经典基线？</li>
+<li>实验里为什么排除了这一类样本或时段？如果不排除，结论还会成立吗？</li>
+<li>这张主图里误差棒最大的那几个点，背后对应的究竟是噪声，还是模型没抓住的真实机制？</li>
+</ul>
+<p><strong>AI 可以替你写脚本、理大纲、翻摘要，但它永远替你长不出「科学直觉（Scientific Intuition）」。</strong> 科学直觉不是靠背诵 100 篇摘要堆出来的，而是靠和少数几篇顶尖工作的原始细节反复正面碰撞磨出来的。</p>
+<hr>
+<h2 id="三、三条立即可用的「防幻觉读文献」实操心法"><a href="#三、三条立即可用的「防幻觉读文献」实操心法" class="headerlink" title="三、三条立即可用的「防幻觉读文献」实操心法"></a>三、三条立即可用的「防幻觉读文献」实操心法</h2><p>在日常科研里，我给自己立了三条很轻、但执行起来非常管用的硬规矩：</p>
+<ol>
+<li><strong>先建「核心精读禁区清单」</strong><br>切入任何新课题时，先用 AI 帮你从上百篇检索结果里完成粗筛，但一旦锁定最关键的 5~10 篇基石文献，立刻把它们划入“人工精读区”。对这几篇，只允许 AI 查生僻术语或解释前置数学背景，<strong>严禁用 AI 总结替代逐段阅读原文</strong>。</li>
+<li><strong>用「定位反问」替代「一键总结」</strong><br>即便是读次级辅助文献，也尽量少问“帮我总结这篇论文”。改为给 AI 下达可核验的定位指令：<em>“请指出原文哪一节、哪张图讨论了方法的适用边界和失败案例，并给出原文对应段落。”</em> 然后亲自翻回原文核对那张图、那段话，既提速又不丢精度。</li>
+<li><strong>每周一次「合上屏幕 3 分钟白纸复述」</strong><br>每周挑出你读过最重要的一篇论文，关掉 AI 对话窗和所有笔记，用 3 分钟在空白页上写出四件事：<strong>研究真问题、核心假设、最硬的证据图、以及它的致命局限</strong>。如果笔下只有宏大而空泛的形容词、写不出具体机制和约束条件，那就是明确信号——这篇你其实还没读透，只是产生了“理解的幻觉”。</li>
+</ol>
+<hr>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>AI 工具越强大，<strong>“知道什么不该交给 AI”</strong>就越是一种稀缺能力。把广度检索和机械整理大胆交给模型，把最耗神的基石精读、质疑与直觉训练牢牢攥在自己手里，这大概就是普通研究者在 AI 时代守住专业护城河最朴素的方式。</p>
+<blockquote>
+<p><strong>下篇预告（AI 科研方法论系列 · 02）</strong>：解决了读文献的边界，日常科研里还有另一个更让人头疼的新问题——<strong>当多个 AI 助手给出截然不同的技术方案时，到底该听谁的？为什么不能靠让智能体互相“辩论”做决策，而只能让真实数据当裁判？</strong> 下一篇我们结合实证论文接着拆解。</p>
+</blockquote>
+<hr>
+<h3 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h3><ul>
+<li>Messeri, L., &amp; Crockett, M. J. (2024). Artificial intelligence and illusions of understanding in scientific research. <em>Nature</em>, 627(8002), 49–58. <a href="https://doi.org/10.1038/s41586-024-07146-0">https://doi.org/10.1038/s41586-024-07146-0</a></li>
+</ul>
+]]></content>
+      <categories>
+        <category>科研方法</category>
+      </categories>
+      <tags>
+        <tag>AI4Science</tag>
+        <tag>科研方法</tag>
+        <tag>文献阅读</tag>
+        <tag>科学直觉</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Impact Factors of Academic Journals in Remote Sensing</title>
+    <url>/posts/455d75bb/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Impact Factors</li>
+<li>Journals in Remote Sensing</li>
 </ul>
 <span id="more"></span>
 
-<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
-<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
-<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
-<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
-<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
-<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
-<blockquote>
-<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
-</blockquote>
-<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
-<p><strong>Who is impacted?</strong></p>
-<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
-<ul>
-<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
-<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
-<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
-<li>Text alternatives for people with visual disabilities and using screen readers;</li>
-</ul>
-<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
-<p>Web accessibility features also benefit many more users, such as:</p>
-<ul>
-<li>People with temporary situational limitations, such as a broken arm;</li>
-<li>People using mobile devices, televisions, and other access channels;</li>
-<li>People using older computers, with low bandwidth, and other limitations;</li>
-<li>People who are new to computers, to the Web, or to your own website;</li>
-<li>People who are not fluent in the language of your particular website;</li>
-</ul>
-<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
-<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
-<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
-<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
-<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
-<p><strong>Unicode</strong></p>
-<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
-<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
-<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
-<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
-<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
-<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
-<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
-<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
-<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
-<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
-<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
-</ol>
-<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
-<p><strong>Internationalization checker</strong></p>
-<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
+<hr>
+<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
+<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
 ]]></content>
       <categories>
-        <category>W3C</category>
+        <category>Paper</category>
+        <category>Remote Sensing</category>
       </categories>
       <tags>
-        <tag>W3C</tag>
+        <tag>Remote Sensing</tag>
+        <tag>Impact Factors</tag>
       </tags>
   </entry>
   <entry>
@@ -1200,35 +1312,6 @@
         <tag>Python</tag>
         <tag>Selenium</tag>
         <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Impact Factors of Academic Journals in Remote Sensing</title>
-    <url>/posts/455d75bb/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Impact Factors</li>
-<li>Journals in Remote Sensing</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>IEEE GEOSCIENCE AND REMOTE SENSING MAGAZINE 9.659<br>remote sensing of environment 8.2<br>isprs journal of photogrammetry and remote sensing 6.9<br>ieee transactions on geoscience and remote sensing 5.63<br>Remote Sensing 4.118</p>
-<p>一个计算即时影响因子的<a href="https://zhuanlan.zhihu.com/p/64822653">参考网址</a></p>
-]]></content>
-      <categories>
-        <category>Paper</category>
-        <category>Remote Sensing</category>
-      </categories>
-      <tags>
-        <tag>Remote Sensing</tag>
-        <tag>Impact Factors</tag>
       </tags>
   </entry>
   <entry>
@@ -1414,6 +1497,41 @@
       </tags>
   </entry>
   <entry>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
+</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>pyc</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Machine Learning 核心原理与 XGBoost 深度解析</title>
     <url>/posts/c5317df1/</url>
     <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
@@ -1511,41 +1629,6 @@
         <tag>Machine Learning</tag>
         <tag>XGBoost</tag>
         <tag>GBDT</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
-</ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
-
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>pyc</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>pyc</tag>
       </tags>
   </entry>
   <entry>
@@ -1653,6 +1736,61 @@
         <tag>资料分享</tag>
         <tag>书籍代码</tag>
         <tag>书单</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
       </tags>
   </entry>
   <entry>
@@ -1781,61 +1919,6 @@
       <tags>
         <tag>Ubuntu</tag>
         <tag>Software</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
       </tags>
   </entry>
   <entry>

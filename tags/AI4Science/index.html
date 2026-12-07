@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png">
+  <link rel="mask-icon" href="/images/favicon-180.png" color="#222">
+  <meta name="google-site-verification" content="6H-CZQ_ju7WtK1YElo8Lri0x0l1U8W1qveKigEhSi-s">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"langiue.cn","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"atom-one-light","dark":"atom-one-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#e67e22","save":"manual"},"mediumzoom":false,"lazyload":false,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="Isaiah 的个人博客｜聚焦空间分析、遥感与地理信息（GIS）、机器学习、LaTeX 科研排版与深度读书笔记。I do not know where to go, but I have been on the road.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Isaiah">
+<meta property="og:url" content="https://langiue.cn/tags/AI4Science/index.html">
+<meta property="og:site_name" content="Isaiah">
+<meta property="og:description" content="Isaiah 的个人博客｜聚焦空间分析、遥感与地理信息（GIS）、机器学习、LaTeX 科研排版与深度读书笔记。I do not know where to go, but I have been on the road.">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="Isaiah">
+<meta property="article:tag" content="读书笔记，数据分析，空间分析">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://langiue.cn/tags/AI4Science/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"tags/AI4Science/index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>标签: AI4Science | Isaiah</title>
+  
+
+
+
+  <script data-pjax defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{&quot;token&quot;: &quot;9dcb91d8e2864498b1ad77a9ad552165&quot;}'></script>
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/next-theme-pjax/0.6.0/pjax.min.js" integrity="sha256-vxLn1tSKWD4dqbMRyv940UYw4sXgMtYcK6reefzZrao=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script><script src="/js/bookmark.js" defer></script><script src="/js/pjax.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+  <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
+  <script src="/js/third-party/tags/mermaid.js" defer></script>
+
+
+  <script src="/js/third-party/fancybox.js" defer></script>
+
+
+
+  
+  <script data-pjax async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+<link rel="shortcut icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css"><meta property="og:image" content="https://langiue.cn/images/avatar-isaiah.png">
+<meta name="twitter:image" content="https://langiue.cn/images/avatar-isaiah.png">
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="Isaiah" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">Isaiah</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">不要问我太阳有多高</p>
+  </div>
+
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-空间分析"><a href="/categories/Spatial-Analysis/" rel="section"><i class="fa fa-globe-asia fa-fw"></i>空间分析</a></li><li class="menu-item menu-item-读书笔记"><a href="/categories/Reading-Notes/" rel="section"><i class="fa fa-book-open fa-fw"></i>读书笔记</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">37</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">51</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">57</span></a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div></template>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Isaiah"
+      src="/images/avatar-isaiah.png">
+  <p class="site-author-name" itemprop="name">Isaiah</p>
+  <div class="site-description" itemprop="description">Isaiah 的个人博客｜聚焦空间分析、遥感与地理信息（GIS）、机器学习、LaTeX 科研排版与深度读书笔记。I do not know where to go, but I have been on the road.</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">37</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">51</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">57</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/FirstPotato" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;FirstPotato" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="/about/#%E8%81%94%E7%B3%BB%E4%B8%8E%E5%85%B3%E6%B3%A8" title="公众号 → &#x2F;about&#x2F;#联系与关注" rel="noopener me"><i class="fab fa-weixin fa-fw"></i>公众号</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+        <div class="back-to-top animated" role="button" aria-label="返回顶部">
+          <i class="fa fa-arrow-up"></i>
+          <span>0%</span>
+        </div>
+    </div>
+
+    
+        <div class="pjax">
+        </div>
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner tag posts-collapse">
+
+
+  
+  
+  
+  <div class="post-block">
+    <div class="post-content">
+      <div class="collection-title">
+        <h1 class="collection-header">AI4Science
+          <small>标签</small>
+        </h1>
+      </div>
+
+      
+    <div class="collection-year">
+      <span class="collection-header">2026</span>
+    </div>
+
+  <article itemscope itemtype="http://schema.org/Article">
+    <header class="post-header">
+      <div class="post-meta-container">
+        <time itemprop="dateCreated"
+              datetime="2026-12-07T19:30:00+08:00"
+              content="2026-12-07">
+          12-07
+        </time>
+      </div>
+
+      <div class="post-title">
+          <a class="post-title-link" href="/posts/a7e4b912/" itemprop="url">
+            <span itemprop="name">别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</span>
+          </a>
+      </div>
+
+      
+    </header>
+  </article>
+
+    </div>
+  </div>
+  
+  
+  
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">闽ICP备19021397号-1 </a>
+  </div>
+  <div class="copyright">
+    &copy; 2017 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Isaiah</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+      <span>站点总字数：</span>
+    <span title="站点总字数">106k</span>
+  </span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<!-- Sidebar-Aligned Persistent APlayer (Pjax-exempt, aligned under left sidebar, never hidden by TOC) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+<div id="global-aplayer-dock">
+  <button type="button" id="aplayer-mobile-fab" title="展开音乐播放器" aria-label="展开音乐播放器">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+  </button>
+  <div id="global-aplayer"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+<script>
+(function () {
+  var dock = document.getElementById('global-aplayer-dock');
+  var fab = document.getElementById('aplayer-mobile-fab');
+  var userExpandedMobile = false;
+
+  function syncDockPosition() {
+    if (!dock) return;
+    if (window.innerWidth < 992) {
+      dock.style.left = '';
+      dock.style.width = '';
+      if (!userExpandedMobile) dock.classList.add('is-collapsed');
+      return;
+    }
+    dock.classList.remove('is-collapsed');
+    var col = document.querySelector('.column') || document.querySelector('header.header');
+    if (col) {
+      var rect = col.getBoundingClientRect();
+      if (rect.width > 120) {
+        dock.style.left = Math.round(rect.left) + 'px';
+        dock.style.width = Math.round(rect.width) + 'px';
+      }
+    }
+  }
+  if (fab && dock) {
+    fab.addEventListener('click', function () {
+      userExpandedMobile = true;
+      dock.classList.remove('is-collapsed');
+    });
+  }
+  syncDockPosition();
+  window.addEventListener('resize', syncDockPosition);
+  document.addEventListener('pjax:complete', syncDockPosition);
+
+  if (window.__isaiahAPlayer) return;
+  var container = document.getElementById('global-aplayer');
+  if (!container || typeof APlayer === 'undefined') return;
+  window.__isaiahAPlayer = new APlayer({
+    container: container,
+    fixed: false,
+    mini: false,
+    autoplay: false,
+    theme: '#e67e22',
+    loop: 'all',
+    order: 'list',
+    preload: 'none',
+    volume: 0.3,
+    mutex: true,
+    listFolded: true,
+    listMaxHeight: '240px',
+    audio: [
+      {
+        name: 'Clair de Lune（月光）',
+        artist: 'Debussy',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/debussy-clair-de-lune.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/debussy-clair-de-lune.jpg'
+      },
+      {
+        name: 'Gymnopédie No. 1',
+        artist: 'Erik Satie',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/satie-gymnopedie-1.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/satie-gymnopedie-1.jpg'
+      },
+      {
+        name: 'Nocturne Op. 9 No. 2（夜曲）',
+        artist: 'Chopin',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/chopin-nocturne-op9-no2.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/chopin-nocturne-op9-no2.jpg'
+      },
+      {
+        name: 'Cello Suite No. 1, Prelude',
+        artist: 'Bach · John Michel',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/bach-cello-suite-1-prelude.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/bach-cello-suite-1-prelude.jpg'
+      },
+      {
+        name: 'Moonlight Sonata, I. Adagio',
+        artist: 'Beethoven',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/beethoven-moonlight-adagio.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/beethoven-moonlight-adagio.jpg'
+      },
+      {
+        name: 'Canon in D（卡农）',
+        artist: 'Pachelbel · K. MacLeod',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pachelbel-canon-in-d.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/pachelbel-canon-in-d.jpg'
+      },
+      {
+        name: 'それがあなたの幸せとしても',
+        artist: 'rairu',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/rairu%20-%20%E3%81%9D%E3%82%8C%E3%81%8C%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E5%B9%B8%E3%81%9B%E3%81%A8%E3%81%97%E3%81%A6%E3%82%82.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2029.JPG'
+      },
+      {
+        name: '最美的期待',
+        artist: '周笔畅',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/%E5%91%A8%E7%AC%94%E7%95%85-%E6%9C%80%E7%BE%8E%E7%9A%84%E6%9C%9F%E5%BE%85.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2034.JPG'
+      },
+      {
+        name: "I Don't Know",
+        artist: '王诗安',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/%E7%8E%8B%E8%AF%97%E5%AE%89%20-%20I%20Don%27t%20Know%20.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2033.JPG'
+      },
+      {
+        name: 'Vi To',
+        artist: 'Medina',
+        url: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/Medina%20-%20Vi%20To.mp3',
+        cover: 'https://isaiah.oss-cn-hongkong.aliyuncs.com/audio/pic/picIMG_2027.JPG'
+      }
+    ]
+  });
+
+  if (dock && window.__isaiahAPlayer) {
+    window.__isaiahAPlayer.on('play', function () { dock.classList.add('is-playing'); });
+    window.__isaiahAPlayer.on('pause', function () { dock.classList.remove('is-playing'); });
+    window.__isaiahAPlayer.on('ended', function () { dock.classList.remove('is-playing'); });
+  }
+
+  // Inject quick Prev / Next / Collapse buttons into .aplayer-info (immune to .aplayer-music overflow)
+  var infoBox = container.querySelector('.aplayer-info');
+  if (infoBox && !infoBox.querySelector('.aplayer-skip-btns')) {
+    var skipWrap = document.createElement('span');
+    skipWrap.className = 'aplayer-skip-btns';
+    skipWrap.innerHTML =
+      '<button type="button" class="aplayer-skip-btn" data-act="prev" title="上一首" aria-label="上一首">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>' +
+      '<button type="button" class="aplayer-skip-btn" data-act="next" title="下一首" aria-label="下一首">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>' +
+      '<button type="button" class="aplayer-skip-btn aplayer-collapse-btn" data-act="collapse" title="收起播放器" aria-label="收起播放器">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></button>';
+    infoBox.appendChild(skipWrap);
+    skipWrap.addEventListener('click', function (e) {
+      var btn = e.target.closest('.aplayer-skip-btn');
+      if (!btn || !window.__isaiahAPlayer) return;
+      e.stopPropagation();
+      var act = btn.getAttribute('data-act');
+      if (act === 'prev') {
+        window.__isaiahAPlayer.skipBack();
+      } else if (act === 'next') {
+        window.__isaiahAPlayer.skipForward();
+      } else if (act === 'collapse' && dock) {
+        userExpandedMobile = false;
+        dock.classList.add('is-collapsed');
+      }
+    });
+  }
+})();
+</script>
+
+<!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
+<script defer src="/js/umaru-pet.js?v=20261207"></script>
+<!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
+<script defer src="/js/diy-effects.js"></script>
+<!-- Waline Anonymous & China-Friendly Comments (Pjax-aware) -->
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  let walineInstance = null;
+
+  function mountWaline() {
+    if (walineInstance && typeof walineInstance.destroy === 'function') {
+      try { walineInstance.destroy(); } catch (_) {}
+      walineInstance = null;
+    }
+    const postMain = document.querySelector('.main-inner.post.posts-expand');
+    if (!postMain) return;
+
+    let wrap = document.getElementById('waline-comments-wrap');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.id = 'waline-comments-wrap';
+      wrap.className = 'comments waline-card';
+      wrap.innerHTML = '<div id="waline"></div>';
+      postMain.appendChild(wrap);
+    }
+
+    walineInstance = init({
+      el: '#waline',
+      serverURL: 'https://comment.langiue.cn',
+      path: window.location.pathname.replace(/index\.html$/, ''),
+      lang: 'zh-CN',
+      dark: 'auto',
+      login: 'enable',
+      meta: ['nick', 'mail', 'link'],
+      requiredMeta: ['nick'],
+      pageview: false,
+      comment: false,
+      imageUploader: false,
+      search: false,
+      copyright: false,
+      emoji: ['https://unpkg.com/@waline/emojis@1.2.0/weibo'],
+      locale: {
+        nick: '昵称 *',
+        placeholder: '欢迎交流指正（无需登录，填个昵称即可留言；支持 Markdown）'
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountWaline);
+  } else {
+    mountWaline();
+  }
+  document.addEventListener('pjax:complete', mountWaline);
+</script>
+
+</body>
+</html>
