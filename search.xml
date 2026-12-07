@@ -1,87 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Introduction to install theme of NexT</title>
-    <url>/posts/aaad910/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Get Start</li>
-<li>Next</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
-<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
-<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
-<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
-<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
-<ul>
-<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
-<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
-<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
-</ul>
-<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
-<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
-
-<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
-<ul>
-<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
-</ul>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-        <category>Next</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>Next</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 latex 制作个人简历</title>
-    <url>/posts/35c4a57b/</url>
-    <content><![CDATA[<ul>
-<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
-<li>个人简历</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
-<p>注册账号并登录</p>
-<p>在 Templates 输入 resume 并搜索</p>
-<p>下载喜欢的模板</p>
-<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
-<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
-<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
-<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
-<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
-<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
-
-
-
-]]></content>
-      <categories>
-        <category>CV</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>CV</tag>
-        <tag>Latex</tag>
-        <tag>Overleaf</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Markdown editing grammar</title>
     <url>/posts/fedb1f39/</url>
     <content><![CDATA[<ul>
@@ -171,8 +90,8 @@
         <category>Latex</category>
       </categories>
       <tags>
-        <tag>Latex</tag>
         <tag>IUE</tag>
+        <tag>Latex</tag>
       </tags>
   </entry>
   <entry>
@@ -228,6 +147,87 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>Arcgis</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 latex 制作个人简历</title>
+    <url>/posts/35c4a57b/</url>
+    <content><![CDATA[<ul>
+<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
+<li>个人简历</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
+<p>注册账号并登录</p>
+<p>在 Templates 输入 resume 并搜索</p>
+<p>下载喜欢的模板</p>
+<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
+<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
+<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
+<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
+<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
+<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
+
+
+
+]]></content>
+      <categories>
+        <category>CV</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>CV</tag>
+        <tag>Overleaf</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to install theme of NexT</title>
+    <url>/posts/aaad910/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Get Start</li>
+<li>Next</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
+<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
+<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
+<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
+<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
+<ul>
+<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
+<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
+<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
+</ul>
+<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
+<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
+
+<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
+<ul>
+<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
+</ul>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+        <category>Next</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+        <tag>Next</tag>
       </tags>
   </entry>
   <entry>
@@ -798,88 +798,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
-
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Java Web Learning Notes</title>
-    <url>/posts/1689a8fa/</url>
-    <content><![CDATA[<ul>
-<li>超链接与图片标记</li>
-<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
-<li>JavaScript</li>
-<li><abbr title="Java Server Pages">JSP</abbr></li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
-<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
-<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
-<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
-<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
-</ul>
-<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
-<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
-<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
-</ul>
-<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
-<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>Java代码注释:</strong></li>
-</ul>
-<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
-</li>
-<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
-<ul>
-<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Front-end</category>
-        <category>Java Web</category>
-      </categories>
-      <tags>
-        <tag>Front-end</tag>
-        <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -995,6 +913,30 @@
       </tags>
   </entry>
   <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>使用 Python 快速遍历Excel的多个sheet</title>
     <url>/posts/5fbc4a11/</url>
     <content><![CDATA[<ul>
@@ -1084,6 +1026,64 @@
       </categories>
       <tags>
         <tag>W3C</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Java Web Learning Notes</title>
+    <url>/posts/1689a8fa/</url>
+    <content><![CDATA[<ul>
+<li>超链接与图片标记</li>
+<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
+<li>JavaScript</li>
+<li><abbr title="Java Server Pages">JSP</abbr></li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
+<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
+<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
+<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
+<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
+</ul>
+<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
+<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
+<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
+</ul>
+<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
+<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>Java代码注释:</strong></li>
+</ul>
+<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
+</li>
+<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
+<ul>
+<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Front-end</category>
+        <category>Java Web</category>
+      </categories>
+      <tags>
+        <tag>Front-end</tag>
+        <tag>Java Web</tag>
       </tags>
   </entry>
   <entry>
@@ -1472,37 +1472,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>pyc 反编译为 py 文件</title>
     <url>/posts/7846f4cc/</url>
     <content><![CDATA[<ul>
@@ -1535,6 +1504,37 @@
       <tags>
         <tag>Python</tag>
         <tag>pyc</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Crawler</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -1797,6 +1797,134 @@
       <tags>
         <tag>Ubuntu</tag>
         <tag>Shell命令</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Ubuntu 18.04 装机软件</title>
+    <url>/posts/58cb065a/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li><p>QQ</p>
+</li>
+<li><p>网易云</p>
+</li>
+<li><p>MySQL</p>
+</li>
+<li><p>GMIP</p>
+</li>
+<li><p>QGIS</p>
+<p>…</p>
+</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p><a href="https://blog.csdn.net/weixin_32087115/article/details/85261860?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control">企业微信</a></p>
+<p><a href="https://www.cnblogs.com/dunitian/p/9124806.html">微信</a></p>
+<h2 id="QQ"><a href="#QQ" class="headerlink" title="QQ"></a><a href="https://im.qq.com/linuxqq/download.html">QQ</a></h2><h3 id="安装依赖"><a href="#安装依赖" class="headerlink" title="安装依赖"></a>安装依赖</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install libgtk2.0-0 <span class="comment"># Ubuntu</span></span><br><span class="line"><span class="built_in">sudo</span> yum install gtk2.x86_64 <span class="comment"># centos</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="安装deb文件"><a href="#安装deb文件" class="headerlink" title="安装deb文件"></a>安装deb文件</h3><p>双击安装或以下命令安装</p>
+<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">sudo</span> dpkg -i linuxqq_1.<span class="number">0</span>.<span class="number">1</span>-b1-<span class="number">100</span>_armhf.deb</span><br></pre></td></tr></table></figure>
+
+<h3 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> rpm -e linuxqq</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r linuxqq</span><br></pre></td></tr></table></figure>
+
+<p><a href="https://y.qq.com/download/download.html">QQ音乐</a></p>
+<p><a href="https://music.163.com/#/download">网易云</a></p>
+<h2 id="破解软件网站"><a href="#破解软件网站" class="headerlink" title="破解软件网站"></a><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html#download-explan">破解软件网站</a></h2><h2 id="Pychrome"><a href="#Pychrome" class="headerlink" title="Pychrome"></a>Pychrome</h2><p>sudo snap install [pycharm-professional|pycharm-community] –classic</p>
+<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">sudo snap install pycharm-professional <span class="attr">--classic</span></span><br><span class="line">sudo snap install <span class="selector-attr">[pycharm-community]</span> <span class="attr">--classic</span></span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.wuaisite.com/post-116.html">激活码分享网址</a></p>
+<h2 id="软件安装到一半重装"><a href="#软件安装到一半重装" class="headerlink" title="软件安装到一半重装"></a>软件安装到一半重装</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get install --reinstall name</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装Google-Pinyin"><a href="#安装Google-Pinyin" class="headerlink" title="安装Google Pinyin"></a><a href="https://www.jianshu.com/p/180cd9634b4a">安装Google Pinyin</a></h2><p>调整输入法框大小</p>
+<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">cd <span class="regexp">/usr/</span>share<span class="regexp">/fcitx/</span>skin<span class="regexp">/default/</span></span><br><span class="line">sudo vim fcitx_skin.conf</span><br></pre></td></tr></table></figure>
+
+<p>fontsize 15<br>mennu size 15</p>
+<h2 id="Synaptic"><a href="#Synaptic" class="headerlink" title="Synaptic"></a>Synaptic</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install synaptic</span><br></pre></td></tr></table></figure>
+
+<h2 id="Lantern"><a href="#Lantern" class="headerlink" title="Lantern"></a><a href="https://github.com/getlantern/lantern">Lantern</a></h2><h2 id="Typora"><a href="#Typora" class="headerlink" title="Typora"></a><a href="https://www.typora.io/#linux">Typora</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">or run:</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">sudo</span> apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BA300B7755AFCFAE</span></span><br><span class="line">wget -qO - https://typora.io/linux/public-key.asc | sudo apt-key add -</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">add Typora<span class="string">&#x27;s repository</span></span></span><br><span class="line"></span><br><span class="line">sudo add-apt-repository &#x27;deb https://typora.io/linux ./&#x27;</span><br><span class="line"></span><br><span class="line">sudo apt-get update</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="string">install typora</span></span></span><br><span class="line"></span><br><span class="line">sudo apt-get install typora</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h2 id="Pandoc"><a href="#Pandoc" class="headerlink" title="Pandoc"></a><a href="https://github.com/jgm/pandoc/releases/tag/2.9.2">Pandoc</a></h2><p>Pandoc is a Haskell library for converting from one markup format to another, and a command-line tool that uses this library.</p>
+<h2 id="mathpix-snipping-Tool"><a href="#mathpix-snipping-Tool" class="headerlink" title="mathpix snipping Tool"></a><a href="https://mathpix.com/">mathpix snipping Tool</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo snap install mathpix-snipping-tool</span><br></pre></td></tr></table></figure>
+
+<h2 id="R"><a href="#R" class="headerlink" title="R"></a><a href="https://cloud.r-project.org/">R</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install r-base</span><br><span class="line">sudo apt-get install r-base-dev</span><br></pre></td></tr></table></figure>
+
+<h2 id="update-R-packages"><a href="#update-R-packages" class="headerlink" title="update R packages:"></a>update R packages:</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get upgrade</span><br></pre></td></tr></table></figure>
+
+<h2 id="RStudio"><a href="#RStudio" class="headerlink" title="RStudio"></a><a href="https://rstudio.com/products/rstudio/download/#download">RStudio</a></h2><h2 id="Anaconda-3"><a href="#Anaconda-3" class="headerlink" title="Anaconda 3"></a><a href="https://www.anaconda.com/products/individual">Anaconda 3</a></h2><p>download <a href="https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh">64-Bit (x86) Installer (522 MB)</a></p>
+<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">cd <span class="title class_">Downloads</span></span><br><span class="line">bash <span class="title class_">Anaconda3</span>-`<span class="title class_">Press</span> <span class="title class_">Tab</span>`</span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.jianshu.com/p/9a0172ae005f">Python,Anaconda简介安装使用教程</a></p>
+<figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">创建新环境</span><br><span class="line">如果要安装指定的版本号，则只需要在包名后面以=和版本号的形式执行。如：conda <span class="keyword">create</span> <span class="comment">--name python2 python=2.7，即创建一个名为“python2”的环境，环境中安装版本为2.7的python。</span></span><br><span class="line"></span><br><span class="line">如果要在新创建的环境中创建多个包，则直接在后以空格隔开，添加多个包名即可。如：conda <span class="keyword">create</span> -n python3 python=<span class="number">3.5</span> numpy pandas，即创建一个名为“python3”的环境，环境中安装版本为<span class="number">3.5</span>的python，同时也安装了numpy和pandas。</span><br><span class="line"><span class="comment">--name同样可以替换为-n。</span></span><br><span class="line"></span><br><span class="line">显示已创建环境</span><br><span class="line"></span><br><span class="line">conda <span class="keyword">info</span> <span class="comment">--envs</span></span><br><span class="line">或</span><br><span class="line">conda <span class="keyword">info</span> -e</span><br><span class="line">或</span><br><span class="line">conda envlist</span><br><span class="line"></span><br><span class="line">复制环境</span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name--clone</span></span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name py2 --clone python2，即为克隆名为“python2”的环境，克隆后的新环境名为“py2”。此时，环境中将同时存在“python2”和“py2”环境，且两个环境的配置相同。</span></span><br><span class="line"></span><br><span class="line">删除环境</span><br><span class="line">conda remove <span class="comment">--name--all</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h2 id="Shutter"><a href="#Shutter" class="headerlink" title="Shutter"></a><a href="https://shutter-project.org/">Shutter</a></h2><p>截图与快捷编辑软件</p>
+<p>Shutter is a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, <a href="http://www.opensource.org/docs/definition.php">open-source</a>, and licensed under <a href="http://www.gnu.org/licenses/gpl-3.0.html">GPL v3</a>.</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt-get update</span><br><span class="line"><span class="built_in">sudo</span> apt install shutter</span><br></pre></td></tr></table></figure>
+
+<h2 id="GMIP"><a href="#GMIP" class="headerlink" title="GMIP"></a><a href="https://www.gimp.org/">GMIP</a></h2><p>This is the official website of the GNU Image Manipulation Program (GIMP).</p>
+<p>GIMP is a cross-platform image editor available for GNU&#x2F;Linux, OS X, Windows and more operating systems. It is <a href="https://www.gnu.org/philosophy/free-sw.html">free software</a>, you can change its <a href="https://git.gnome.org/browse/gimp">source code</a> and <a href="https://www.gnu.org/licenses/quick-guide-gplv3.en.html">distribute</a> your changes.</p>
+<p>Whether you are a graphic designer, photographer, illustrator, or scientist, GIMP provides you with sophisticated tools to get your job done. You can further enhance your productivity with GIMP thanks to many customization options and 3rd party plugins.</p>
+<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install gimp</span><br></pre></td></tr></table></figure>
+
+<p>安装插件</p>
+<figure class="highlight armasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">sudo</span> apt-<span class="meta">get</span> install gimp-plugin-registry gimp-<span class="meta">data</span>-extras</span><br></pre></td></tr></table></figure>
+
+<h2 id="indicator-stickynotes"><a href="#indicator-stickynotes" class="headerlink" title="indicator-stickynotes"></a><a href="https://launchpad.net/indicator-stickynotes/">indicator-stickynotes</a></h2><p>桌面便签工具，入门级，功能简单</p>
+<figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">sudo<span class="built_in"> add-apt-repository </span>ppa:umang/indicator-stickynotes</span><br><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install indicator-stickynotes</span><br></pre></td></tr></table></figure>
+
+<h2 id="QGIS"><a href="#QGIS" class="headerlink" title="QGIS"></a><a href="https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu">QGIS</a></h2><h2 id="VS-Code"><a href="#VS-Code" class="headerlink" title="VS Code"></a><a href="https://code.visualstudio.com/Download#">VS Code</a></h2><h2 id="向日葵"><a href="#向日葵" class="headerlink" title="向日葵"></a><a href="https://sunlogin.oray.com/download/">向日葵</a></h2><ul>
+<li>卸载向日葵</li>
+</ul>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> dpkg -l | grep sunlogin</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r sunloginclient</span><br></pre></td></tr></table></figure>
+
+<h2 id="MySQL"><a href="#MySQL" class="headerlink" title="MySQL"></a><a href="https://www.cnblogs.com/opsprobe/p/9126864.html">MySQL</a></h2><h2 id="calibre"><a href="#calibre" class="headerlink" title="calibre"></a>calibre</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install calibre</span><br></pre></td></tr></table></figure>
+
+<p>将<code>.desktop</code>启动程序添加到<code>calibre</code>的内置电子书阅读器中：</p>
+<ol>
+<li><p>在<code>~/.local/share/applications</code>中创建一个新的<code>.desktop</code>文件：</p>
+<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">gedit ~<span class="regexp">/.local/</span>share<span class="regexp">/applications/</span>calibre-ebook-viewer.desktop</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>将以下段落复制并粘贴到文件中：</p>
+<figure class="highlight freedesktop"><table><tr><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env xdg-open</span></span><br><span class="line"></span><br><span class="line"><span class="section">[Desktop Entry]</span></span><br><span class="line"><span class="attr">Version</span><span class="operator">=</span>1.0</span><br><span class="line"><span class="attr">Type</span><span class="operator">=</span><span class="literal">Application</span></span><br><span class="line"><span class="attr">Terminal</span><span class="operator">=</span><span class="literal">false</span></span><br><span class="line"><span class="attr">Icon</span><span class="operator">=</span>calibre</span><br><span class="line"><span class="attr">Exec</span><span class="operator">=</span>ebook-viewer</span><br><span class="line"><span class="attr">Name</span><span class="operator">=</span>Calibre Ebook Viewer</span><br><span class="line"><span class="attr">Comment</span><span class="operator">=</span>Display .epub files and other ebook formats</span><br><span class="line"><span class="attr">MimeType</span><span class="operator">=</span>application/x-mobipocket-ebook;application/epub+zip;</span><br><span class="line"><span class="attr">StartupWMClass</span><span class="operator">=</span>calibre-ebook-viewer</span><br></pre></td></tr></table></figure>
+</li>
+<li><p>保存文件。您现在应该可以从短划线和右键单击”Open with”菜单启动Calibre的内置电子书阅读器。</p>
+</li>
+</ol>
+<h2 id="SQL-Server"><a href="#SQL-Server" class="headerlink" title="SQL Server"></a><a href="https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15">SQL Server</a></h2><figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">wget -qO- https://packages.microsoft.com/keys/microsoft.<span class="keyword">asc</span> | sudo apt-key <span class="keyword">add</span> -</span><br><span class="line"></span><br><span class="line">sudo <span class="keyword">add</span>-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/18.04/mssql-server-2019.list)&quot;</span><br><span class="line"></span><br><span class="line">sudo apt-<span class="keyword">get</span> <span class="keyword">update</span></span><br><span class="line">sudo apt-<span class="keyword">get</span> install -y mssql-<span class="keyword">server</span></span><br><span class="line"></span><br><span class="line">sudo /opt/mssql/bin/mssql-conf setup</span><br><span class="line"></span><br><span class="line">systemctl status mssql-<span class="keyword">server</span> <span class="comment">--no-pager</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">If</span> you plan <span class="keyword">to</span> <span class="keyword">connect</span> remotely, you might <span class="keyword">also</span> need <span class="keyword">to</span> <span class="keyword">open</span> the <span class="keyword">SQL</span> <span class="keyword">Server</span> TCP port (<span class="keyword">default</span> <span class="number">1433</span>) <span class="keyword">on</span> your firewall.</span><br><span class="line"></span><br><span class="line">主机 | 端口</span><br><span class="line">localhost</span><br><span class="line"><span class="number">1433</span></span><br><span class="line">用户名 | 密码</span><br><span class="line">sa</span><br><span class="line">Aasdf1234</span><br></pre></td></tr></table></figure>
+
+<h2 id="配置和安装-SQL-Server"><a href="#配置和安装-SQL-Server" class="headerlink" title="配置和安装 SQL Server"></a><a href="https://blog.csdn.net/li528405176/article/details/83414061">配置和安装 SQL Server</a></h2><h2 id="Tweak"><a href="#Tweak" class="headerlink" title="Tweak"></a>Tweak</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install gnome-tweak-tool</span><br></pre></td></tr></table></figure>
+
+<h2 id="Navicat-备用地址"><a href="#Navicat-备用地址" class="headerlink" title="Navicat 备用地址"></a><a href="https://gitee.com/kaleozhou/navicat">Navicat</a> <a href="https://www.kaleozhou.top/topics/125/activation-of-navicat15-premium-under-ubuntu-1804">备用地址</a></h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">sudo mount -o loop navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line">sudo mount -o remount,rw navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line"></span><br><span class="line">./appimagetool-x86_64.<span class="title class_">AppImage</span> navicat15 navicat15-premium-cs-pathed.<span class="title class_">AppImage</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html">破解版下载地址</a></p>
+<h2 id="Workbench"><a href="#Workbench" class="headerlink" title="Workbench"></a><a href="https://dev.mysql.com/downloads/workbench/">Workbench</a></h2><h2 id="百度网盘"><a href="#百度网盘" class="headerlink" title="百度网盘"></a><a href="http://pan.baidu.com/download">百度网盘</a></h2><h2 id="搜狗输入法"><a href="#搜狗输入法" class="headerlink" title="搜狗输入法"></a><a href="https://pinyin.sogou.com/linux/?r=pinyin">搜狗输入法</a></h2><h2 id="Citrix-Receiver"><a href="#Citrix-Receiver" class="headerlink" title="Citrix Receiver"></a>Citrix Receiver</h2><ul>
+<li><p>访问<a href="https://www.citrix.com/downloads/citrix-receiver/linux/receiver-for-linux-latest.html">下载地址</a></p>
+</li>
+<li><p>选择 Debian Packages</p>
+</li>
+<li><p>下载deb安装包</p>
+</li>
+<li><p>下载完毕后双击安装</p>
+</li>
+</ul>
+<h1 id="安装-Python-库"><a href="#安装-Python-库" class="headerlink" title="安装 Python 库"></a>安装 Python 库</h1><h2 id="安装Open-CV"><a href="#安装Open-CV" class="headerlink" title="安装Open CV"></a>安装<a href="https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html">Open CV</a></h2><h2 id="GeoPandas"><a href="#GeoPandas" class="headerlink" title="GeoPandas"></a><a href="https://geopandas.org/">GeoPandas</a></h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">conda create -n geo_env</span><br><span class="line">conda activate geo_env</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">add</span> channels conda-forge</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">set</span> channel_priority strict</span><br><span class="line">conda install <span class="attribute">python</span>=3 geopandas</span><br></pre></td></tr></table></figure>
+
+<h2 id="jupyter-切换-conda-虚拟环境"><a href="#jupyter-切换-conda-虚拟环境" class="headerlink" title="jupyter 切换 conda 虚拟环境"></a>jupyter 切换 conda 虚拟环境</h2><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">conda env list <span class="comment"># 列出虚拟环境</span></span><br><span class="line">conda activate 环境name</span><br><span class="line">conda deactivate</span><br><span class="line">conda <span class="keyword">install </span>ipykernel</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--name <span class="keyword">adda</span></span><br><span class="line"><span class="keyword"></span>或者</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--user --name geo_env --<span class="keyword">display-name </span><span class="string">&quot;Python geo_env&quot;</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="Conda环境"><a href="#Conda环境" class="headerlink" title="Conda环境"></a>Conda环境</h2><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line">conda create <span class="operator">-</span>n <span class="symbol">&lt;env_name&gt;</span> python<span class="operator">=</span><span class="number">3.6</span> <span class="comment"># 新建环境</span></span><br><span class="line">conda activate <span class="symbol">&lt;env_name&gt;</span>             <span class="comment"># 激活环境</span></span><br><span class="line">conda deactivate <span class="symbol">&lt;env_name&gt;</span>           <span class="comment"># 推出</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Software</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Software</tag>
       </tags>
   </entry>
   <entry>
@@ -2071,134 +2199,6 @@
       <tags>
         <tag>Ubuntu</tag>
         <tag>Bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ubuntu 18.04 装机软件</title>
-    <url>/posts/58cb065a/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li><p>QQ</p>
-</li>
-<li><p>网易云</p>
-</li>
-<li><p>MySQL</p>
-</li>
-<li><p>GMIP</p>
-</li>
-<li><p>QGIS</p>
-<p>…</p>
-</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p><a href="https://blog.csdn.net/weixin_32087115/article/details/85261860?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromBaidu-1.control">企业微信</a></p>
-<p><a href="https://www.cnblogs.com/dunitian/p/9124806.html">微信</a></p>
-<h2 id="QQ"><a href="#QQ" class="headerlink" title="QQ"></a><a href="https://im.qq.com/linuxqq/download.html">QQ</a></h2><h3 id="安装依赖"><a href="#安装依赖" class="headerlink" title="安装依赖"></a>安装依赖</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install libgtk2.0-0 <span class="comment"># Ubuntu</span></span><br><span class="line"><span class="built_in">sudo</span> yum install gtk2.x86_64 <span class="comment"># centos</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="安装deb文件"><a href="#安装deb文件" class="headerlink" title="安装deb文件"></a>安装deb文件</h3><p>双击安装或以下命令安装</p>
-<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">sudo</span> dpkg -i linuxqq_1.<span class="number">0</span>.<span class="number">1</span>-b1-<span class="number">100</span>_armhf.deb</span><br></pre></td></tr></table></figure>
-
-<h3 id="卸载"><a href="#卸载" class="headerlink" title="卸载"></a>卸载</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> rpm -e linuxqq</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r linuxqq</span><br></pre></td></tr></table></figure>
-
-<p><a href="https://y.qq.com/download/download.html">QQ音乐</a></p>
-<p><a href="https://music.163.com/#/download">网易云</a></p>
-<h2 id="破解软件网站"><a href="#破解软件网站" class="headerlink" title="破解软件网站"></a><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html#download-explan">破解软件网站</a></h2><h2 id="Pychrome"><a href="#Pychrome" class="headerlink" title="Pychrome"></a>Pychrome</h2><p>sudo snap install [pycharm-professional|pycharm-community] –classic</p>
-<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">sudo snap install pycharm-professional <span class="attr">--classic</span></span><br><span class="line">sudo snap install <span class="selector-attr">[pycharm-community]</span> <span class="attr">--classic</span></span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.wuaisite.com/post-116.html">激活码分享网址</a></p>
-<h2 id="软件安装到一半重装"><a href="#软件安装到一半重装" class="headerlink" title="软件安装到一半重装"></a>软件安装到一半重装</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get install --reinstall name</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装Google-Pinyin"><a href="#安装Google-Pinyin" class="headerlink" title="安装Google Pinyin"></a><a href="https://www.jianshu.com/p/180cd9634b4a">安装Google Pinyin</a></h2><p>调整输入法框大小</p>
-<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">cd <span class="regexp">/usr/</span>share<span class="regexp">/fcitx/</span>skin<span class="regexp">/default/</span></span><br><span class="line">sudo vim fcitx_skin.conf</span><br></pre></td></tr></table></figure>
-
-<p>fontsize 15<br>mennu size 15</p>
-<h2 id="Synaptic"><a href="#Synaptic" class="headerlink" title="Synaptic"></a>Synaptic</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install synaptic</span><br></pre></td></tr></table></figure>
-
-<h2 id="Lantern"><a href="#Lantern" class="headerlink" title="Lantern"></a><a href="https://github.com/getlantern/lantern">Lantern</a></h2><h2 id="Typora"><a href="#Typora" class="headerlink" title="Typora"></a><a href="https://www.typora.io/#linux">Typora</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">or run:</span></span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="built_in">sudo</span> apt-key adv --keyserver keyserver.ubuntu.com --recv-keys BA300B7755AFCFAE</span></span><br><span class="line">wget -qO - https://typora.io/linux/public-key.asc | sudo apt-key add -</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">add Typora<span class="string">&#x27;s repository</span></span></span><br><span class="line"></span><br><span class="line">sudo add-apt-repository &#x27;deb https://typora.io/linux ./&#x27;</span><br><span class="line"></span><br><span class="line">sudo apt-get update</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"><span class="string">install typora</span></span></span><br><span class="line"></span><br><span class="line">sudo apt-get install typora</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h2 id="Pandoc"><a href="#Pandoc" class="headerlink" title="Pandoc"></a><a href="https://github.com/jgm/pandoc/releases/tag/2.9.2">Pandoc</a></h2><p>Pandoc is a Haskell library for converting from one markup format to another, and a command-line tool that uses this library.</p>
-<h2 id="mathpix-snipping-Tool"><a href="#mathpix-snipping-Tool" class="headerlink" title="mathpix snipping Tool"></a><a href="https://mathpix.com/">mathpix snipping Tool</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo snap install mathpix-snipping-tool</span><br></pre></td></tr></table></figure>
-
-<h2 id="R"><a href="#R" class="headerlink" title="R"></a><a href="https://cloud.r-project.org/">R</a></h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install r-base</span><br><span class="line">sudo apt-get install r-base-dev</span><br></pre></td></tr></table></figure>
-
-<h2 id="update-R-packages"><a href="#update-R-packages" class="headerlink" title="update R packages:"></a>update R packages:</h2><figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get upgrade</span><br></pre></td></tr></table></figure>
-
-<h2 id="RStudio"><a href="#RStudio" class="headerlink" title="RStudio"></a><a href="https://rstudio.com/products/rstudio/download/#download">RStudio</a></h2><h2 id="Anaconda-3"><a href="#Anaconda-3" class="headerlink" title="Anaconda 3"></a><a href="https://www.anaconda.com/products/individual">Anaconda 3</a></h2><p>download <a href="https://repo.anaconda.com/archive/Anaconda3-2020.02-Linux-x86_64.sh">64-Bit (x86) Installer (522 MB)</a></p>
-<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">cd <span class="title class_">Downloads</span></span><br><span class="line">bash <span class="title class_">Anaconda3</span>-`<span class="title class_">Press</span> <span class="title class_">Tab</span>`</span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.jianshu.com/p/9a0172ae005f">Python,Anaconda简介安装使用教程</a></p>
-<figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">创建新环境</span><br><span class="line">如果要安装指定的版本号，则只需要在包名后面以=和版本号的形式执行。如：conda <span class="keyword">create</span> <span class="comment">--name python2 python=2.7，即创建一个名为“python2”的环境，环境中安装版本为2.7的python。</span></span><br><span class="line"></span><br><span class="line">如果要在新创建的环境中创建多个包，则直接在后以空格隔开，添加多个包名即可。如：conda <span class="keyword">create</span> -n python3 python=<span class="number">3.5</span> numpy pandas，即创建一个名为“python3”的环境，环境中安装版本为<span class="number">3.5</span>的python，同时也安装了numpy和pandas。</span><br><span class="line"><span class="comment">--name同样可以替换为-n。</span></span><br><span class="line"></span><br><span class="line">显示已创建环境</span><br><span class="line"></span><br><span class="line">conda <span class="keyword">info</span> <span class="comment">--envs</span></span><br><span class="line">或</span><br><span class="line">conda <span class="keyword">info</span> -e</span><br><span class="line">或</span><br><span class="line">conda envlist</span><br><span class="line"></span><br><span class="line">复制环境</span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name--clone</span></span><br><span class="line">conda <span class="keyword">create</span> <span class="comment">--name py2 --clone python2，即为克隆名为“python2”的环境，克隆后的新环境名为“py2”。此时，环境中将同时存在“python2”和“py2”环境，且两个环境的配置相同。</span></span><br><span class="line"></span><br><span class="line">删除环境</span><br><span class="line">conda remove <span class="comment">--name--all</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h2 id="Shutter"><a href="#Shutter" class="headerlink" title="Shutter"></a><a href="https://shutter-project.org/">Shutter</a></h2><p>截图与快捷编辑软件</p>
-<p>Shutter is a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, <a href="http://www.opensource.org/docs/definition.php">open-source</a>, and licensed under <a href="http://www.gnu.org/licenses/gpl-3.0.html">GPL v3</a>.</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt-get update</span><br><span class="line"><span class="built_in">sudo</span> apt install shutter</span><br></pre></td></tr></table></figure>
-
-<h2 id="GMIP"><a href="#GMIP" class="headerlink" title="GMIP"></a><a href="https://www.gimp.org/">GMIP</a></h2><p>This is the official website of the GNU Image Manipulation Program (GIMP).</p>
-<p>GIMP is a cross-platform image editor available for GNU&#x2F;Linux, OS X, Windows and more operating systems. It is <a href="https://www.gnu.org/philosophy/free-sw.html">free software</a>, you can change its <a href="https://git.gnome.org/browse/gimp">source code</a> and <a href="https://www.gnu.org/licenses/quick-guide-gplv3.en.html">distribute</a> your changes.</p>
-<p>Whether you are a graphic designer, photographer, illustrator, or scientist, GIMP provides you with sophisticated tools to get your job done. You can further enhance your productivity with GIMP thanks to many customization options and 3rd party plugins.</p>
-<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install gimp</span><br></pre></td></tr></table></figure>
-
-<p>安装插件</p>
-<figure class="highlight armasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">sudo</span> apt-<span class="meta">get</span> install gimp-plugin-registry gimp-<span class="meta">data</span>-extras</span><br></pre></td></tr></table></figure>
-
-<h2 id="indicator-stickynotes"><a href="#indicator-stickynotes" class="headerlink" title="indicator-stickynotes"></a><a href="https://launchpad.net/indicator-stickynotes/">indicator-stickynotes</a></h2><p>桌面便签工具，入门级，功能简单</p>
-<figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">sudo<span class="built_in"> add-apt-repository </span>ppa:umang/indicator-stickynotes</span><br><span class="line">sudo apt-get update</span><br><span class="line">sudo apt-get install indicator-stickynotes</span><br></pre></td></tr></table></figure>
-
-<h2 id="QGIS"><a href="#QGIS" class="headerlink" title="QGIS"></a><a href="https://qgis.org/en/site/forusers/alldownloads.html#debian-ubuntu">QGIS</a></h2><h2 id="VS-Code"><a href="#VS-Code" class="headerlink" title="VS Code"></a><a href="https://code.visualstudio.com/Download#">VS Code</a></h2><h2 id="向日葵"><a href="#向日葵" class="headerlink" title="向日葵"></a><a href="https://sunlogin.oray.com/download/">向日葵</a></h2><ul>
-<li>卸载向日葵</li>
-</ul>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> dpkg -l | grep sunlogin</span><br><span class="line"><span class="built_in">sudo</span> dpkg -r sunloginclient</span><br></pre></td></tr></table></figure>
-
-<h2 id="MySQL"><a href="#MySQL" class="headerlink" title="MySQL"></a><a href="https://www.cnblogs.com/opsprobe/p/9126864.html">MySQL</a></h2><h2 id="calibre"><a href="#calibre" class="headerlink" title="calibre"></a>calibre</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sudo apt-<span class="built_in">get</span> install calibre</span><br></pre></td></tr></table></figure>
-
-<p>将<code>.desktop</code>启动程序添加到<code>calibre</code>的内置电子书阅读器中：</p>
-<ol>
-<li><p>在<code>~/.local/share/applications</code>中创建一个新的<code>.desktop</code>文件：</p>
-<figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">gedit ~<span class="regexp">/.local/</span>share<span class="regexp">/applications/</span>calibre-ebook-viewer.desktop</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>将以下段落复制并粘贴到文件中：</p>
-<figure class="highlight freedesktop"><table><tr><td class="code"><pre><span class="line"><span class="comment">#!/usr/bin/env xdg-open</span></span><br><span class="line"></span><br><span class="line"><span class="section">[Desktop Entry]</span></span><br><span class="line"><span class="attr">Version</span><span class="operator">=</span>1.0</span><br><span class="line"><span class="attr">Type</span><span class="operator">=</span><span class="literal">Application</span></span><br><span class="line"><span class="attr">Terminal</span><span class="operator">=</span><span class="literal">false</span></span><br><span class="line"><span class="attr">Icon</span><span class="operator">=</span>calibre</span><br><span class="line"><span class="attr">Exec</span><span class="operator">=</span>ebook-viewer</span><br><span class="line"><span class="attr">Name</span><span class="operator">=</span>Calibre Ebook Viewer</span><br><span class="line"><span class="attr">Comment</span><span class="operator">=</span>Display .epub files and other ebook formats</span><br><span class="line"><span class="attr">MimeType</span><span class="operator">=</span>application/x-mobipocket-ebook;application/epub+zip;</span><br><span class="line"><span class="attr">StartupWMClass</span><span class="operator">=</span>calibre-ebook-viewer</span><br></pre></td></tr></table></figure>
-</li>
-<li><p>保存文件。您现在应该可以从短划线和右键单击”Open with”菜单启动Calibre的内置电子书阅读器。</p>
-</li>
-</ol>
-<h2 id="SQL-Server"><a href="#SQL-Server" class="headerlink" title="SQL Server"></a><a href="https://docs.microsoft.com/en-us/sql/linux/quickstart-install-connect-ubuntu?view=sql-server-ver15">SQL Server</a></h2><figure class="highlight pgsql"><table><tr><td class="code"><pre><span class="line">wget -qO- https://packages.microsoft.com/keys/microsoft.<span class="keyword">asc</span> | sudo apt-key <span class="keyword">add</span> -</span><br><span class="line"></span><br><span class="line">sudo <span class="keyword">add</span>-apt-repository &quot;$(wget -qO- https://packages.microsoft.com/config/ubuntu/18.04/mssql-server-2019.list)&quot;</span><br><span class="line"></span><br><span class="line">sudo apt-<span class="keyword">get</span> <span class="keyword">update</span></span><br><span class="line">sudo apt-<span class="keyword">get</span> install -y mssql-<span class="keyword">server</span></span><br><span class="line"></span><br><span class="line">sudo /opt/mssql/bin/mssql-conf setup</span><br><span class="line"></span><br><span class="line">systemctl status mssql-<span class="keyword">server</span> <span class="comment">--no-pager</span></span><br><span class="line"></span><br><span class="line"><span class="keyword">If</span> you plan <span class="keyword">to</span> <span class="keyword">connect</span> remotely, you might <span class="keyword">also</span> need <span class="keyword">to</span> <span class="keyword">open</span> the <span class="keyword">SQL</span> <span class="keyword">Server</span> TCP port (<span class="keyword">default</span> <span class="number">1433</span>) <span class="keyword">on</span> your firewall.</span><br><span class="line"></span><br><span class="line">主机 | 端口</span><br><span class="line">localhost</span><br><span class="line"><span class="number">1433</span></span><br><span class="line">用户名 | 密码</span><br><span class="line">sa</span><br><span class="line">Aasdf1234</span><br></pre></td></tr></table></figure>
-
-<h2 id="配置和安装-SQL-Server"><a href="#配置和安装-SQL-Server" class="headerlink" title="配置和安装 SQL Server"></a><a href="https://blog.csdn.net/li528405176/article/details/83414061">配置和安装 SQL Server</a></h2><h2 id="Tweak"><a href="#Tweak" class="headerlink" title="Tweak"></a>Tweak</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt install gnome-tweak-tool</span><br></pre></td></tr></table></figure>
-
-<h2 id="Navicat-备用地址"><a href="#Navicat-备用地址" class="headerlink" title="Navicat 备用地址"></a><a href="https://gitee.com/kaleozhou/navicat">Navicat</a> <a href="https://www.kaleozhou.top/topics/125/activation-of-navicat15-premium-under-ubuntu-1804">备用地址</a></h2><figure class="highlight dart"><table><tr><td class="code"><pre><span class="line">sudo mount -o loop navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line">sudo mount -o remount,rw navicat15-premium-cs.<span class="title class_">AppImage</span> navicat15</span><br><span class="line"></span><br><span class="line">./appimagetool-x86_64.<span class="title class_">AppImage</span> navicat15 navicat15-premium-cs-pathed.<span class="title class_">AppImage</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p><a href="https://www.digit77.com/macapps/database-utilities/navicat-premium.html">破解版下载地址</a></p>
-<h2 id="Workbench"><a href="#Workbench" class="headerlink" title="Workbench"></a><a href="https://dev.mysql.com/downloads/workbench/">Workbench</a></h2><h2 id="百度网盘"><a href="#百度网盘" class="headerlink" title="百度网盘"></a><a href="http://pan.baidu.com/download">百度网盘</a></h2><h2 id="搜狗输入法"><a href="#搜狗输入法" class="headerlink" title="搜狗输入法"></a><a href="https://pinyin.sogou.com/linux/?r=pinyin">搜狗输入法</a></h2><h2 id="Citrix-Receiver"><a href="#Citrix-Receiver" class="headerlink" title="Citrix Receiver"></a>Citrix Receiver</h2><ul>
-<li><p>访问<a href="https://www.citrix.com/downloads/citrix-receiver/linux/receiver-for-linux-latest.html">下载地址</a></p>
-</li>
-<li><p>选择 Debian Packages</p>
-</li>
-<li><p>下载deb安装包</p>
-</li>
-<li><p>下载完毕后双击安装</p>
-</li>
-</ul>
-<h1 id="安装-Python-库"><a href="#安装-Python-库" class="headerlink" title="安装 Python 库"></a>安装 Python 库</h1><h2 id="安装Open-CV"><a href="#安装Open-CV" class="headerlink" title="安装Open CV"></a>安装<a href="https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html">Open CV</a></h2><h2 id="GeoPandas"><a href="#GeoPandas" class="headerlink" title="GeoPandas"></a><a href="https://geopandas.org/">GeoPandas</a></h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">conda create -n geo_env</span><br><span class="line">conda activate geo_env</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">add</span> channels conda-forge</span><br><span class="line">conda<span class="built_in"> config </span>--env --<span class="built_in">set</span> channel_priority strict</span><br><span class="line">conda install <span class="attribute">python</span>=3 geopandas</span><br></pre></td></tr></table></figure>
-
-<h2 id="jupyter-切换-conda-虚拟环境"><a href="#jupyter-切换-conda-虚拟环境" class="headerlink" title="jupyter 切换 conda 虚拟环境"></a>jupyter 切换 conda 虚拟环境</h2><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">conda env list <span class="comment"># 列出虚拟环境</span></span><br><span class="line">conda activate 环境name</span><br><span class="line">conda deactivate</span><br><span class="line">conda <span class="keyword">install </span>ipykernel</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--name <span class="keyword">adda</span></span><br><span class="line"><span class="keyword"></span>或者</span><br><span class="line">python -m ipykernel <span class="keyword">install </span>--user --name geo_env --<span class="keyword">display-name </span><span class="string">&quot;Python geo_env&quot;</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="Conda环境"><a href="#Conda环境" class="headerlink" title="Conda环境"></a>Conda环境</h2><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line">conda create <span class="operator">-</span>n <span class="symbol">&lt;env_name&gt;</span> python<span class="operator">=</span><span class="number">3.6</span> <span class="comment"># 新建环境</span></span><br><span class="line">conda activate <span class="symbol">&lt;env_name&gt;</span>             <span class="comment"># 激活环境</span></span><br><span class="line">conda deactivate <span class="symbol">&lt;env_name&gt;</span>           <span class="comment"># 推出</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Software</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Software</tag>
       </tags>
   </entry>
   <entry>
@@ -2613,45 +2613,6 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2798,6 +2759,45 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
