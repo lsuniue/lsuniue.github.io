@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ff2953;
+    background: #ffff93;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3764,6 +3764,23 @@ mjx-container svg,
   user-select: none;
   transform: translate(-50%, -50%);
   animation: diy-heart-float 0.92s cubic-bezier(0.22, 0.8, 0.36, 1) forwards;
+}
+:root {
+  --waline-theme-color: #e67e22;
+  --waline-active-color: #d35400;
+  --waline-font-size: 0.94rem;
+}
+.waline-card {
+  margin-top: 14px;
+  padding: 22px 26px;
+  background: var(--content-bg-color, #fff);
+  border-radius: var(--card-radius) !important;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.05) !important;
+}
+@media (max-width: 767px) {
+  .waline-card {
+    padding: 16px 14px;
+  }
 }
 .footer .footer-inner {
   display: flex;

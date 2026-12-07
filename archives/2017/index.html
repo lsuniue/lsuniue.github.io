@@ -76,7 +76,8 @@
 
 
 <link rel="shortcut icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png"><meta property="og:image" content="https://langiue.cn/images/avatar-isaiah.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png">
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css"><meta property="og:image" content="https://langiue.cn/images/avatar-isaiah.png">
 <meta name="twitter:image" content="https://langiue.cn/images/avatar-isaiah.png">
 
   <noscript>
@@ -611,6 +612,55 @@
 <script defer src="/js/umaru-pet.js"></script>
 <!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
 <script defer src="/js/diy-effects.js"></script>
+<!-- Waline Anonymous & China-Friendly Comments (Pjax-aware) -->
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  let walineInstance = null;
+
+  function mountWaline() {
+    if (walineInstance && typeof walineInstance.destroy === 'function') {
+      try { walineInstance.destroy(); } catch (_) {}
+      walineInstance = null;
+    }
+    const postMain = document.querySelector('.main-inner.post.posts-expand');
+    if (!postMain) return;
+
+    let wrap = document.getElementById('waline-comments-wrap');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.id = 'waline-comments-wrap';
+      wrap.className = 'comments waline-card';
+      wrap.innerHTML = '<div id="waline"></div>';
+      postMain.appendChild(wrap);
+    }
+
+    walineInstance = init({
+      el: '#waline',
+      serverURL: 'https://comment.langiue.cn',
+      path: window.location.pathname.replace(/index\.html$/, ''),
+      lang: 'zh-CN',
+      dark: 'auto',
+      login: 'enable',
+      meta: ['nick', 'mail', 'link'],
+      requiredMeta: ['nick'],
+      pageview: false,
+      comment: false,
+      imageUploader: false,
+      emoji: ['https://unpkg.com/@waline/emojis@1.2.0/weibo'],
+      locale: {
+        placeholder: '欢迎交流指正（无需登录，填个昵称即可留言；支持 Markdown）'
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountWaline);
+  } else {
+    mountWaline();
+  }
+  document.addEventListener('pjax:complete', mountWaline);
+</script>
 
 </body>
 </html>

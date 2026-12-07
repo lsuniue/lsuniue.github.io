@@ -100,6 +100,40 @@
       </tags>
   </entry>
   <entry>
+    <title>使用 latex 制作个人简历</title>
+    <url>/posts/35c4a57b/</url>
+    <content><![CDATA[<ul>
+<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
+<li>个人简历</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
+<p>注册账号并登录</p>
+<p>在 Templates 输入 resume 并搜索</p>
+<p>下载喜欢的模板</p>
+<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
+<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
+<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
+<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
+<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
+<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
+
+
+
+]]></content>
+      <categories>
+        <category>CV</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>CV</tag>
+        <tag>Latex</tag>
+        <tag>Overleaf</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>中科院城环所毕业论文Latex模板</title>
     <url>/posts/58f43728/</url>
     <content><![CDATA[<ul>
@@ -137,122 +171,8 @@
         <category>Latex</category>
       </categories>
       <tags>
+        <tag>Latex</tag>
         <tag>IUE</tag>
-        <tag>Latex</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 latex 制作个人简历</title>
-    <url>/posts/35c4a57b/</url>
-    <content><![CDATA[<ul>
-<li><a href="http://www.overleaf.com/">www.overleaf.com</a></li>
-<li>个人简历</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>访问网址 <a href="https://www.overleaf.com/">https://www.overleaf.com/</a></p>
-<p>注册账号并登录</p>
-<p>在 Templates 输入 resume 并搜索</p>
-<p>下载喜欢的模板</p>
-<h4 id="网站模板"><a href="#网站模板" class="headerlink" title="网站模板"></a>网站模板</h4><p><a href="https://www.sharelatex.com/templates">sharelatex</a></p>
-<p><a href="https://www.overleaf.com/latex/templates/tagged/cv">overleaf模板</a></p>
-<h4 id="简书"><a href="#简书" class="headerlink" title="简书"></a>简书</h4><p><a href="https://www.jianshu.com/p/d3a8c6d020e3"> 简单latex 模板</a></p>
-<h4 id="Github"><a href="#Github" class="headerlink" title="Github"></a>Github</h4><p><a href="https://github.com/spagnuolocarmine/TwentySecondsCurriculumVitae-LaTex">英文酷炫简历</a></p>
-<p><a href="https://github.com/HowinLoo/ResumePhoto">中文单栏</a></p>
-<h4 id="Latex英文模板变中文"><a href="#Latex英文模板变中文" class="headerlink" title="Latex英文模板变中文"></a>Latex英文模板变中文</h4><figure class="highlight latex"><table><tr><td class="code"><pre><span class="line"><span class="keyword">\usepackage</span>[UTF8]&#123;ctex&#125;</span><br></pre></td></tr></table></figure>
-
-
-
-]]></content>
-      <categories>
-        <category>CV</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>Latex</tag>
-        <tag>CV</tag>
-        <tag>Overleaf</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to Spatial Analysis in R</title>
-    <url>/posts/c7753c6c/</url>
-    <content><![CDATA[<ul>
-<li>前言</li>
-<li>R语言简介</li>
-<li>入门介绍<ul>
-<li>软件安装</li>
-<li>安装包介绍</li>
-<li>帮助</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>本教程是分析R中空间数据的一个简介，特别是通过使用R进行地图制作<strong>base</strong>图形和R的各种专用地图制作包，如<strong>tmap</strong>和<strong>leftlet</strong>。它介绍使用R作为快速，用户友好和非常强大的命令行<abbr title="Geographic Information System">GIS</abbr> 的基础知识。</p>
-<p>如果没有之前没有用过R，可以参考R的入门教程，例如<a href="https://cran.r-project.org/doc/contrib/Horton+Pruim+Kaplan_MOSAIC-StudentGuide.pdf">A Student’s Guide to R</a> (Horton,Pruim and Kaplan,2015)或R的官方教程：<a href="https://bookdown.org/csgillespie/efficientR/">Efficient R Programming</a>(Gillespie and Lovelace,2016)。</p>
-<p>教程分为五个部分：<br>1.	简介：提供R的语法指南和准备教程<br>2. R中的空间数据：描述了R中的基本空间函数<br>3. 创建和操纵空间数据：包括改变投影，裁剪和空间连接<br>4. 使用<strong>tmap</strong>，<strong>ggplot2</strong>和<strong>leaflet</strong>制作地图：本节演示了更多地图制作的高级可视化工具<br>5. 进一步用R进行空间分析：汇总相关学习资源。</p>
-<h1 id="R语言简介"><a href="#R语言简介" class="headerlink" title="R语言简介"></a>R语言简介</h1><h2 id="什么是-R"><a href="#什么是-R" class="headerlink" title="什么是 R?"></a>什么是 R?</h2><ul>
-<li>是进行数据分析、统计计算和作图的软件环境</li>
-<li>是一门能用简短的几行代码完成数据分析的编程语言</li>
-</ul>
-<h2 id="为什么选择-R"><a href="#为什么选择-R" class="headerlink" title="为什么选择 R?"></a>为什么选择 R?</h2><ul>
-<li>免费(开源项目)</li>
-<li>广泛使用<ul>
-<li>全世界超过2百万的用户</li>
-<li>功能不断丰富与发展</li>
-<li>很多开放的社区资源</li>
-</ul>
-</li>
-<li>很容易的重新运行和调整以前的工作</li>
-<li>很好的图形和可视化</li>
-</ul>
-<h2 id="其他数据分析软件"><a href="#其他数据分析软件" class="headerlink" title="其他数据分析软件"></a>其他数据分析软件</h2><p>SAS, Stata, SPSS, Excel, MATLAB, Minitab, Pandas.</p>
-<h2 id="R语言应用前景"><a href="#R语言应用前景" class="headerlink" title="R语言应用前景"></a>R语言应用前景</h2><p>R语言的贡献包已经达到了10328个，基本能代替其他大部分的统计软件进行统计分析，当前已实现很多空间分析功能，相关空间分析包仍在github不断开发中。</p>
-<h1 id="入门介绍"><a href="#入门介绍" class="headerlink" title="入门介绍"></a>入门介绍</h1><h2 id="软件要求"><a href="#软件要求" class="headerlink" title="软件要求"></a>软件要求</h2><p>这个教程需要用到R和RStudio软件，最新版下载地址：<a href="http://cran.r-project.org/">R</a>和<a href="http://www.rstudio.com/">RStudio</a>(点击下划线下载)。</p>
-<h2 id="安装包介绍"><a href="#安装包介绍" class="headerlink" title="安装包介绍"></a>安装包介绍</h2><p>本教程涉及的安装包如下：</p>
-<ul>
-<li><strong>ggmap</strong>: ggplot2的扩展</li>
-<li><a href="https://cran.r-project.org/web/packages/rgdal/rgdal.pdf"><strong>rgdal</strong></a>: R与流行的C &#x2F; C ++空间数据处理库gdal的接口</li>
-<li><a href="https://cran.r-project.org/web/packages/rgeos/rgeos.pdf"><strong>rgeos</strong></a>: R与强大的矢量数据处理库geos的接口</li>
-<li><strong>maptools</strong>: 提供多种绘图函数</li>
-<li><strong>dplyr</strong> and <strong>tidyr</strong>: 简化数据处理步骤包</li>
-<li><strong>tmap</strong>: 新开发的快速制图包</li>
-</ul>
-<h2 id="代码注释"><a href="#代码注释" class="headerlink" title="代码注释"></a>代码注释</h2><p>养成用英文注释代码的习惯，注释方法： <kbd>#</kbd> + <kbd>space</kbd> + <code>注释说明</code>,注释位于<strong>命令行上方一行</strong>或<strong>命令行</strong>之后，如下:</p>
-<figure class="highlight gml"><table><tr><td class="code"><pre><span class="line"># Genarate data</span><br><span class="line"><span class="variable language_">x</span> &lt;- <span class="number">1</span>:<span class="number">400</span> </span><br><span class="line"><span class="variable language_">y</span> &lt;- <span class="built_in">sin</span>(<span class="variable language_">x</span>/<span class="number">10</span>) * <span class="built_in">exp</span>(<span class="variable language_">x</span> * <span class="number">-0.01</span>) </span><br><span class="line">plot(<span class="variable language_">x</span>,<span class="variable language_">y</span>) # plot the result</span><br></pre></td></tr></table></figure>
-
-<p>结果如图1所示：</p>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/1-basic-plot-001.jpg?x-oss-process=style/moon" alt="Figure1-Basic plot of x and y">
-
-<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以<strong>ggplot2</strong>为例）可以通过**library(ggplot2)**直接加载。</p>
-<ul>
-<li><h4 id="单个注册与加载"><a href="#单个注册与加载" class="headerlink" title="单个注册与加载"></a>单个注册与加载</h4></li>
-</ul>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">install.packages<span class="punctuation">(</span><span class="string">&quot;ggplot2&quot;</span><span class="punctuation">)</span> # install</span><br><span class="line">library<span class="punctuation">(</span>ggplot2<span class="punctuation">)</span>           # library</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><h4 id="批量注册与加载"><a href="#批量注册与加载" class="headerlink" title="批量注册与加载"></a>批量注册与加载</h4></li>
-</ul>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">x &lt;- c<span class="punctuation">(</span><span class="string">&quot;ggmap&quot;</span>, <span class="string">&quot;rgdal&quot;</span>, <span class="string">&quot;rgeos&quot;</span>, <span class="string">&quot;maptools&quot;</span>, <span class="string">&quot;dplyr&quot;</span>, <span class="string">&quot;tidyr&quot;</span>, <span class="string">&quot;tmap&quot;</span><span class="punctuation">)</span></span><br><span class="line">install.packages<span class="punctuation">(</span>x<span class="punctuation">)</span> # warning: this may take <span class="keyword">a</span> number of minutes</span><br><span class="line">lapply<span class="punctuation">(</span>x, library, character.only = TRUE<span class="punctuation">)</span> # load the required packages</span><br></pre></td></tr></table></figure>
-
-<h2 id="帮助"><a href="#帮助" class="headerlink" title="帮助"></a>帮助</h2><p>在命令行窗口依次输入并分别运行以下三个命令：</p>
-<figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">help</span>(<span class="keyword">plot</span>)</span><br><span class="line">?<span class="keyword">plot</span></span><br><span class="line">??regression</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p><strong>help(plot)<strong>或</strong>?plot</strong>查看函数plot的具体说明<br><strong>??regression</strong>查找与regression有关的库或安装包</p>
-</blockquote>
-<h1 id="References"><a href="#References" class="headerlink" title="References"></a>References</h1><p>Lovelace, R., &amp; Cheshire, J. (2014). Introduction to visualising spatial data in R. National Centre for Research<br>Methods Working Papers, 14(03). Retrieved from <a href="https://github.com/Robinlovelace/Creating-maps-in-R">https://github.com/Robinlovelace/Creating-maps-in-R</a><br>Bivand, R. S., Pebesma, E. J., &amp; Rubio, V. G. (2013). Applied spatial data analysis with R. Springer. 2nd ed.<br>Cheshire, J., &amp; Lovelace, R. (2015). Spatial data visualisation with R. In C. Brunsdon &amp; A. Singleton (Eds.),<br>Geocomputation (pp. 1–14). SAGE Publications. Retrieved from <a href="https://github.com/geocomPP/sdv">https://github.com/geocomPP/sdv</a> . Full<br>chapter available from <a href="https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R">https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R</a><br>Dorman, M. (2014). Learning R for Geospatial Analysis. Packt Publishing Ltd.<br>Gillespie, Colin, and Robin Lovelace. 2016. Efficient R Programming: A Practical Guide to Smarter<br>Programming. O’Reilly Media. <a href="https://csgillespie.github.io/efficientR/">https://csgillespie.github.io/efficientR/</a>.<br>Kabacoff, R. (2011). R in Action. Manning Publications Co.<br>Lamigueiro, O. P. (2012). solaR: Solar Radiation and Photovoltaic Systems with R. Journal of Statistical<br>Software, 50(9), 1–32. Retrieved from <a href="http://www.jstatsoft.org/v50/i09">http://www.jstatsoft.org/v50/i09</a><br>Wickham, H. (2014). Tidy data. The Journal of Statistical Software, 14(5), Retrieved from <a href="http://www.jstatsoft.org/v59/i10">http://www.jstatsoft.org/v59/i10</a><br>Wilkinson, L. (2005). The grammar of graphics. Springer.</p>
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>Introduction</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
       </tags>
   </entry>
   <entry>
@@ -530,75 +450,83 @@
       </tags>
   </entry>
   <entry>
-    <title>Spatial Visualization with tmap</title>
-    <url>/posts/1fdf3f4a/</url>
-    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
-<ul>
-<li>tmap简介</li>
-<li>并排地图</li>
-<li>构建底图</li>
-<li>其他功能</li>
+    <title>Introduction to Spatial Analysis in R</title>
+    <url>/posts/c7753c6c/</url>
+    <content><![CDATA[<ul>
+<li>前言</li>
+<li>R语言简介</li>
+<li>入门介绍<ul>
+<li>软件安装</li>
+<li>安装包介绍</li>
+<li>帮助</li>
+</ul>
+</li>
 </ul>
 <span id="more"></span>
 
 <hr>
-<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>本教程是分析R中空间数据的一个简介，特别是通过使用R进行地图制作<strong>base</strong>图形和R的各种专用地图制作包，如<strong>tmap</strong>和<strong>leftlet</strong>。它介绍使用R作为快速，用户友好和非常强大的命令行<abbr title="Geographic Information System">GIS</abbr> 的基础知识。</p>
+<p>如果没有之前没有用过R，可以参考R的入门教程，例如<a href="https://cran.r-project.org/doc/contrib/Horton+Pruim+Kaplan_MOSAIC-StudentGuide.pdf">A Student’s Guide to R</a> (Horton,Pruim and Kaplan,2015)或R的官方教程：<a href="https://bookdown.org/csgillespie/efficientR/">Efficient R Programming</a>(Gillespie and Lovelace,2016)。</p>
+<p>教程分为五个部分：<br>1.	简介：提供R的语法指南和准备教程<br>2. R中的空间数据：描述了R中的基本空间函数<br>3. 创建和操纵空间数据：包括改变投影，裁剪和空间连接<br>4. 使用<strong>tmap</strong>，<strong>ggplot2</strong>和<strong>leaflet</strong>制作地图：本节演示了更多地图制作的高级可视化工具<br>5. 进一步用R进行空间分析：汇总相关学习资源。</p>
+<h1 id="R语言简介"><a href="#R语言简介" class="headerlink" title="R语言简介"></a>R语言简介</h1><h2 id="什么是-R"><a href="#什么是-R" class="headerlink" title="什么是 R?"></a>什么是 R?</h2><ul>
+<li>是进行数据分析、统计计算和作图的软件环境</li>
+<li>是一门能用简短的几行代码完成数据分析的编程语言</li>
+</ul>
+<h2 id="为什么选择-R"><a href="#为什么选择-R" class="headerlink" title="为什么选择 R?"></a>为什么选择 R?</h2><ul>
+<li>免费(开源项目)</li>
+<li>广泛使用<ul>
+<li>全世界超过2百万的用户</li>
+<li>功能不断丰富与发展</li>
+<li>很多开放的社区资源</li>
+</ul>
+</li>
+<li>很容易的重新运行和调整以前的工作</li>
+<li>很好的图形和可视化</li>
+</ul>
+<h2 id="其他数据分析软件"><a href="#其他数据分析软件" class="headerlink" title="其他数据分析软件"></a>其他数据分析软件</h2><p>SAS, Stata, SPSS, Excel, MATLAB, Minitab, Pandas.</p>
+<h2 id="R语言应用前景"><a href="#R语言应用前景" class="headerlink" title="R语言应用前景"></a>R语言应用前景</h2><p>R语言的贡献包已经达到了10328个，基本能代替其他大部分的统计软件进行统计分析，当前已实现很多空间分析功能，相关空间分析包仍在github不断开发中。</p>
+<h1 id="入门介绍"><a href="#入门介绍" class="headerlink" title="入门介绍"></a>入门介绍</h1><h2 id="软件要求"><a href="#软件要求" class="headerlink" title="软件要求"></a>软件要求</h2><p>这个教程需要用到R和RStudio软件，最新版下载地址：<a href="http://cran.r-project.org/">R</a>和<a href="http://www.rstudio.com/">RStudio</a>(点击下划线下载)。</p>
+<h2 id="安装包介绍"><a href="#安装包介绍" class="headerlink" title="安装包介绍"></a>安装包介绍</h2><p>本教程涉及的安装包如下：</p>
+<ul>
+<li><strong>ggmap</strong>: ggplot2的扩展</li>
+<li><a href="https://cran.r-project.org/web/packages/rgdal/rgdal.pdf"><strong>rgdal</strong></a>: R与流行的C &#x2F; C ++空间数据处理库gdal的接口</li>
+<li><a href="https://cran.r-project.org/web/packages/rgeos/rgeos.pdf"><strong>rgeos</strong></a>: R与强大的矢量数据处理库geos的接口</li>
+<li><strong>maptools</strong>: 提供多种绘图函数</li>
+<li><strong>dplyr</strong> and <strong>tidyr</strong>: 简化数据处理步骤包</li>
+<li><strong>tmap</strong>: 新开发的快速制图包</li>
+</ul>
+<h2 id="代码注释"><a href="#代码注释" class="headerlink" title="代码注释"></a>代码注释</h2><p>养成用英文注释代码的习惯，注释方法： <kbd>#</kbd> + <kbd>space</kbd> + <code>注释说明</code>,注释位于<strong>命令行上方一行</strong>或<strong>命令行</strong>之后，如下:</p>
+<figure class="highlight gml"><table><tr><td class="code"><pre><span class="line"># Genarate data</span><br><span class="line"><span class="variable language_">x</span> &lt;- <span class="number">1</span>:<span class="number">400</span> </span><br><span class="line"><span class="variable language_">y</span> &lt;- <span class="built_in">sin</span>(<span class="variable language_">x</span>/<span class="number">10</span>) * <span class="built_in">exp</span>(<span class="variable language_">x</span> * <span class="number">-0.01</span>) </span><br><span class="line">plot(<span class="variable language_">x</span>,<span class="variable language_">y</span>) # plot the result</span><br></pre></td></tr></table></figure>
 
+<p>结果如图1所示：</p>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/1-basic-plot-001.jpg?x-oss-process=style/moon" alt="Figure1-Basic plot of x and y">
+
+<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以<strong>ggplot2</strong>为例）可以通过**library(ggplot2)**直接加载。</p>
+<ul>
+<li><h4 id="单个注册与加载"><a href="#单个注册与加载" class="headerlink" title="单个注册与加载"></a>单个注册与加载</h4></li>
+</ul>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">install.packages<span class="punctuation">(</span><span class="string">&quot;ggplot2&quot;</span><span class="punctuation">)</span> # install</span><br><span class="line">library<span class="punctuation">(</span>ggplot2<span class="punctuation">)</span>           # library</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><h4 id="批量注册与加载"><a href="#批量注册与加载" class="headerlink" title="批量注册与加载"></a>批量注册与加载</h4></li>
+</ul>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">x &lt;- c<span class="punctuation">(</span><span class="string">&quot;ggmap&quot;</span>, <span class="string">&quot;rgdal&quot;</span>, <span class="string">&quot;rgeos&quot;</span>, <span class="string">&quot;maptools&quot;</span>, <span class="string">&quot;dplyr&quot;</span>, <span class="string">&quot;tidyr&quot;</span>, <span class="string">&quot;tmap&quot;</span><span class="punctuation">)</span></span><br><span class="line">install.packages<span class="punctuation">(</span>x<span class="punctuation">)</span> # warning: this may take <span class="keyword">a</span> number of minutes</span><br><span class="line">lapply<span class="punctuation">(</span>x, library, character.only = TRUE<span class="punctuation">)</span> # load the required packages</span><br></pre></td></tr></table></figure>
+
+<h2 id="帮助"><a href="#帮助" class="headerlink" title="帮助"></a>帮助</h2><p>在命令行窗口依次输入并分别运行以下三个命令：</p>
+<figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">help</span>(<span class="keyword">plot</span>)</span><br><span class="line">?<span class="keyword">plot</span></span><br><span class="line">??regression</span><br></pre></td></tr></table></figure>
 <blockquote>
-<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
+<p><strong>help(plot)<strong>或</strong>?plot</strong>查看函数plot的具体说明<br><strong>??regression</strong>查找与regression有关的库或安装包</p>
 </blockquote>
-<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
-<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
-
-<blockquote>
-<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
-</blockquote>
-<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>先转换为字符型变量，再转化为数值型变量。</p>
-</blockquote>
-<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
-
-<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
-
-<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
-<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
-</blockquote>
-<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
-
-<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
-<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
+<h1 id="References"><a href="#References" class="headerlink" title="References"></a>References</h1><p>Lovelace, R., &amp; Cheshire, J. (2014). Introduction to visualising spatial data in R. National Centre for Research<br>Methods Working Papers, 14(03). Retrieved from <a href="https://github.com/Robinlovelace/Creating-maps-in-R">https://github.com/Robinlovelace/Creating-maps-in-R</a><br>Bivand, R. S., Pebesma, E. J., &amp; Rubio, V. G. (2013). Applied spatial data analysis with R. Springer. 2nd ed.<br>Cheshire, J., &amp; Lovelace, R. (2015). Spatial data visualisation with R. In C. Brunsdon &amp; A. Singleton (Eds.),<br>Geocomputation (pp. 1–14). SAGE Publications. Retrieved from <a href="https://github.com/geocomPP/sdv">https://github.com/geocomPP/sdv</a> . Full<br>chapter available from <a href="https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R">https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R</a><br>Dorman, M. (2014). Learning R for Geospatial Analysis. Packt Publishing Ltd.<br>Gillespie, Colin, and Robin Lovelace. 2016. Efficient R Programming: A Practical Guide to Smarter<br>Programming. O’Reilly Media. <a href="https://csgillespie.github.io/efficientR/">https://csgillespie.github.io/efficientR/</a>.<br>Kabacoff, R. (2011). R in Action. Manning Publications Co.<br>Lamigueiro, O. P. (2012). solaR: Solar Radiation and Photovoltaic Systems with R. Journal of Statistical<br>Software, 50(9), 1–32. Retrieved from <a href="http://www.jstatsoft.org/v50/i09">http://www.jstatsoft.org/v50/i09</a><br>Wickham, H. (2014). Tidy data. The Journal of Statistical Software, 14(5), Retrieved from <a href="http://www.jstatsoft.org/v59/i10">http://www.jstatsoft.org/v59/i10</a><br>Wilkinson, L. (2005). The grammar of graphics. Springer.</p>
 ]]></content>
       <categories>
         <category>Spatial Analysis</category>
         <category>RStudio</category>
-        <category>tmap</category>
+        <category>Introduction</category>
       </categories>
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
-        <tag>tmap</tag>
       </tags>
   </entry>
   <entry>
@@ -798,6 +726,30 @@
       </tags>
   </entry>
   <entry>
+    <title>Summary of Chinese bug in python</title>
+    <url>/posts/906db47e/</url>
+    <content><![CDATA[<ul>
+<li>python</li>
+<li>bug</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+
+<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
+<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>bug</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -913,51 +865,75 @@
       </tags>
   </entry>
   <entry>
-    <title>Summary of Chinese bug in python</title>
-    <url>/posts/906db47e/</url>
-    <content><![CDATA[<ul>
-<li>python</li>
-<li>bug</li>
+    <title>Spatial Visualization with tmap</title>
+    <url>/posts/1fdf3f4a/</url>
+    <content><![CDATA[<p>tmap的创建克服了基本图形和ggmap的一些限制。vignette函数可以访问tmap的简明介绍。</p>
+<ul>
+<li>tmap简介</li>
+<li>并排地图</li>
+<li>构建底图</li>
+<li>其他功能</li>
 </ul>
 <span id="more"></span>
 
 <hr>
-<h2 id="1-matplotlib-pyplot-绘图显示中文："><a href="#1-matplotlib-pyplot-绘图显示中文：" class="headerlink" title="1. matplotlib pyplot 绘图显示中文："></a>1. matplotlib pyplot 绘图显示中文：</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import matplotlib<span class="selector-class">.pyplot</span> as plt</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;font.sans-serif&#x27;</span>]</span>=<span class="selector-attr">[<span class="string">&#x27;SimHei&#x27;</span>]</span> #用来正常显示中文标签</span><br><span class="line">plt<span class="selector-class">.rcParams</span><span class="selector-attr">[<span class="string">&#x27;axes.unicode_minus&#x27;</span>]</span>=False #用来正常显示负号</span><br></pre></td></tr></table></figure>
+<h1 id="tmap-简介"><a href="#tmap-简介" class="headerlink" title="tmap 简介"></a><strong>tmap</strong> 简介</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(tmap)</span></span></span><br><span class="line"><span class="function"><span class="title">vignette</span><span class="params">(<span class="string">&quot;tmap-nutshell&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
 
-<h2 id="2-juypter-读取中文编码的文件乱码"><a href="#2-juypter-读取中文编码的文件乱码" class="headerlink" title="2. juypter 读取中文编码的文件乱码"></a>2. juypter 读取中文编码的文件乱码</h2><p>在读取中文文件时，出现错误<code>UnicodeDecodeError: &#39;utf-8&#39; codec can&#39;t decode byte 0xc0 in position 0: invalid start byte</code></p>
-<p>在读取函数中添加<code>encoding = &quot;GBK&quot;</code>,例：</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pd.read_csv<span class="punctuation">(</span><span class="string">&quot;your_file_path&quot;</span>, encoding = <span class="string">&quot;GBK&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>bug</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>bug</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
+<blockquote>
+<p>vignette(“tmap-nutshell”)：返回tmap的简明介绍。</p>
+</blockquote>
+<h1 id="并排地图"><a href="#并排地图" class="headerlink" title="并排地图"></a>并排地图</h1><h2 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(rgdal)</span></span></span><br><span class="line"><span class="function"><span class="title">readOGR</span><span class="params">(<span class="string">&quot;data&quot;</span>,<span class="string">&quot;london_sport&quot;</span>)</span></span></span><br></pre></td></tr></table></figure>
+<h2 id="快速专题绘图"><a href="#快速专题绘图" class="headerlink" title="快速专题绘图"></a>快速专题绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Partic_Per&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= <span class="string">&quot;Pop_2001&quot;</span>, fill.palette = <span class="string">&quot;-Blues&quot;</span>)</span><br></pre></td></tr></table></figure>
 
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/11-sport.png?x-oss-process=style/moon" alt="Figure11-Sports Participation">
 
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/12-population.png?x-oss-process=style/moon" alt="Figure12-population">
 
+<blockquote>
+<p>1.第一个参数：矢量文件名称；fill：填充变量的名称；fill.palette：调色板颜色。<br>2.第二幅图不同的原因是，”Pop_2001”为因子型变量，只有数值型变量才有区间。</p>
+</blockquote>
+<h2 id="因子转数值"><a href="#因子转数值" class="headerlink" title="因子转数值"></a>因子转数值</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">sapply</span><span class="params">(lnd@data,class)</span></span></span><br><span class="line">lnd<span class="variable">$Pop_2001</span> &lt;- as<span class="selector-class">.numeric</span>(as<span class="selector-class">.character</span>(lnd<span class="variable">$Pop_2001</span>))</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>先转换为字符型变量，再转化为数值型变量。</p>
+</blockquote>
+<h2 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h2><figure class="highlight smali"><table><tr><td class="code"><pre><span class="line">qtm(shp = lnd,<span class="built_in"> fill </span>= c(<span class="string">&quot;Partic_Per&quot;</span>, <span class="string">&quot;Pop_2001&quot;</span>), fill.palette = <span class="string">&quot;Blues&quot;</span>, ncol = 2)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>fill：两个填充变量；对应ncol &#x3D; 2<br>结果如图13所示</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/13-dobule.png?x-oss-process=style/moon" alt="Figure13">
+
+<h1 id="tm-facets"><a href="#tm-facets" class="headerlink" title="tm_facets"></a>tm_facets</h1><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">tm_shape</span><span class="params">(lnd)</span></span> +</span><br><span class="line">  <span class="built_in">tm_fill</span>(<span class="string">&quot;Pop_2001&quot;</span>, thres<span class="selector-class">.poly</span> = <span class="number">0</span>) +</span><br><span class="line">  <span class="built_in">tm_facets</span>(<span class="string">&quot;name&quot;</span>, free<span class="selector-class">.coords</span> = TRUE, drop<span class="selector-class">.units</span> = TRUE)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>所有 <strong>qtm</strong> 函数创建的地图均可以通过 <strong>tm_shape</strong> + <strong>tm_fill</strong>或别的 <strong>tm_</strong> 类型的函数创建。</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/14-tm_facets.png?x-oss-process=style/moon" alt="Figure14-Make maps use tm_facets">
+
+<h1 id="构建底图"><a href="#构建底图" class="headerlink" title="构建底图"></a>构建底图</h1><p>采用<strong>tmaptools</strong>安装包的<strong>read_osm</strong>函数</p>
+<h2 id="转换坐标系"><a href="#转换坐标系" class="headerlink" title="转换坐标系"></a>转换坐标系</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">lnd_wgs = spTransform<span class="punctuation">(</span>lnd, CRS<span class="punctuation">(</span><span class="string">&quot;+init=epsg:4326&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="从-OSM下载图像"><a href="#从-OSM下载图像" class="headerlink" title="从 OSM下载图像"></a>从 <a href="http://www.openstreetmap.org/"><abbr title="Open Street Map">OSM</abbr></a>下载图像</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">osm_tiles = tmaptools<span class="number">::</span>read_osm<span class="punctuation">(</span>bbox<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><strong>tmaptools::read_osm</strong>省去了步骤 <strong>library(tmaptools)</strong><br>Warning: Current projection unknown. Long lat coordinates (wgs84) assumed.命令窗口的这一警告不碍事，忽略即可。</p>
+</blockquote>
+<h2 id="绘制底图"><a href="#绘制底图" class="headerlink" title="绘制底图"></a>绘制底图</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">tm_shape<span class="punctuation">(</span>osm_tiles<span class="punctuation">)</span> + tm_raster<span class="punctuation">(</span><span class="punctuation">)</span> + tm_shape<span class="punctuation">(</span>lnd_wgs<span class="punctuation">)</span> +</span><br><span class="line">  tm_fill<span class="punctuation">(</span><span class="string">&quot;Pop_2001&quot;</span>, fill.title = <span class="string">&quot;Population, 2001&quot;</span>, scale = <span class="number">0</span>.<span class="number">8</span>, alpha = <span class="number">0</span>.<span class="number">5</span><span class="punctuation">)</span> +</span><br><span class="line">  tm_layout<span class="punctuation">(</span>legend.position = c<span class="punctuation">(</span><span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">02</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/15-basemap.png?x-oss-process=style/moon" alt="Figure15-London's population in 2001">
+
+<h1 id="其他功能"><a href="#其他功能" class="headerlink" title="其他功能"></a>其他功能</h1><figure class="highlight ruby"><table><tr><td class="code"><pre><span class="line"><span class="string">?t</span>map</span><br></pre></td></tr></table></figure>
+<p>在tmap中还有许多其他直观和强大的功能，可以通过 <strong>?tmap</strong> 自己探索。</p>
 ]]></content>
       <categories>
-        <category>Python</category>
-        <category>Excel</category>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>tmap</category>
       </categories>
       <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>tmap</tag>
       </tags>
   </entry>
   <entry>
@@ -1016,74 +992,6 @@
       <tags>
         <tag>Front-end</tag>
         <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to W3C and the Web</title>
-    <url>/posts/91411631/</url>
-    <content><![CDATA[<ul>
-<li>What is W3C?</li>
-<li>Sir Tim Berners-Lee and Turing Award</li>
-<li>What is Web accessibility?</li>
-<li>What is internationalization?</li>
-<li>International Web design 7 quick tips</li>
-</ul>
-<span id="more"></span>
-
-<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
-<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
-<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
-<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
-<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
-<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
-<blockquote>
-<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
-</blockquote>
-<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
-<p><strong>Who is impacted?</strong></p>
-<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
-<ul>
-<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
-<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
-<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
-<li>Text alternatives for people with visual disabilities and using screen readers;</li>
-</ul>
-<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
-<p>Web accessibility features also benefit many more users, such as:</p>
-<ul>
-<li>People with temporary situational limitations, such as a broken arm;</li>
-<li>People using mobile devices, televisions, and other access channels;</li>
-<li>People using older computers, with low bandwidth, and other limitations;</li>
-<li>People who are new to computers, to the Web, or to your own website;</li>
-<li>People who are not fluent in the language of your particular website;</li>
-</ul>
-<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
-<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
-<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
-<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
-<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
-<p><strong>Unicode</strong></p>
-<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
-<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
-<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
-<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
-<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
-<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
-<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
-<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
-<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
-<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
-<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
-</ol>
-<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
-<p><strong>Internationalization checker</strong></p>
-<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
-]]></content>
-      <categories>
-        <category>W3C</category>
-      </categories>
-      <tags>
-        <tag>W3C</tag>
       </tags>
   </entry>
   <entry>
@@ -1169,6 +1077,129 @@
         <tag>Sublime</tag>
         <tag>MarkdownPreview</tag>
         <tag>Emment</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Crawler</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to W3C and the Web</title>
+    <url>/posts/91411631/</url>
+    <content><![CDATA[<ul>
+<li>What is W3C?</li>
+<li>Sir Tim Berners-Lee and Turing Award</li>
+<li>What is Web accessibility?</li>
+<li>What is internationalization?</li>
+<li>International Web design 7 quick tips</li>
+</ul>
+<span id="more"></span>
+
+<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
+<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
+<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
+<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
+<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
+<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
+<blockquote>
+<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
+</blockquote>
+<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
+<p><strong>Who is impacted?</strong></p>
+<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
+<ul>
+<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
+<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
+<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
+<li>Text alternatives for people with visual disabilities and using screen readers;</li>
+</ul>
+<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
+<p>Web accessibility features also benefit many more users, such as:</p>
+<ul>
+<li>People with temporary situational limitations, such as a broken arm;</li>
+<li>People using mobile devices, televisions, and other access channels;</li>
+<li>People using older computers, with low bandwidth, and other limitations;</li>
+<li>People who are new to computers, to the Web, or to your own website;</li>
+<li>People who are not fluent in the language of your particular website;</li>
+</ul>
+<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
+<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
+<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
+<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
+<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
+<p><strong>Unicode</strong></p>
+<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
+<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
+<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
+<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
+<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
+<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
+<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
+<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
+<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
+<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
+<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
+</ol>
+<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
+<p><strong>Internationalization checker</strong></p>
+<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
+]]></content>
+      <categories>
+        <category>W3C</category>
+      </categories>
+      <tags>
+        <tag>W3C</tag>
       </tags>
   </entry>
   <entry>
@@ -1383,72 +1414,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
-</ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
-<span id="more"></span>
-
-<hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
-
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>pyc</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>pyc</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Machine Learning 核心原理与 XGBoost 深度解析</title>
     <url>/posts/c5317df1/</url>
     <content><![CDATA[<details class="note info"><summary><p>修订说明</p>
@@ -1653,6 +1618,41 @@
         <tag>资料分享</tag>
         <tag>书籍代码</tag>
         <tag>书单</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
+</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
+<span id="more"></span>
+
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>pyc</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>pyc</tag>
       </tags>
   </entry>
   <entry>
@@ -2524,45 +2524,6 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2712,6 +2673,86 @@
       </tags>
   </entry>
   <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>hexo next pjax实现音乐全局播放</title>
+    <url>/posts/cba5eed1/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>hexo next</li>
+<li>pjax 实现页面跳转刷新后音乐不间断播放</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<ul>
+<li>打开<code>themes\next\layout</code>文件夹找到<code>_layout.swig</code></li>
+<li>在’<head>‘与<code>&lt;\head&gt;</code>之间添加下面代码，并保存。</li>
+</ul>
+<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&lt;!--pjax：防止跳转页面音乐暂停--&gt;</span><br><span class="line"><span class="language-xml"><span class="tag">&lt;<span class="name">script</span> <span class="attr">src</span>=<span class="string">&quot;https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span></span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>在主题的配置文件中找到<code>pajx</code>，将它设置为<code>true</code>，并保存。</li>
+</ul>
+<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"># <span class="title class_">Easily</span> enable fast <span class="title class_">Ajax</span> navigation <span class="keyword">on</span> your website.</span><br><span class="line"># <span class="title class_">Dependencies</span>: https:<span class="comment">//github.com/theme-next/theme-next-pjax</span></span><br><span class="line">pjax: <span class="keyword">true</span></span><br></pre></td></tr></table></figure>
+
+<p>在博客文件夹打开<code>GitBash</code>执行<code>hexo clean</code>、<code>hexo g</code>、<code>hexo s</code>，跳转页面时即可看到效果。</p>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+        <category>next</category>
+        <category>pjax</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+        <tag>next</tag>
+        <tag>pjax</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>那些年，爬过的坑 | Next 5.1.0 升级 7.4.2</title>
     <url>/posts/dd26104d/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -2829,47 +2870,6 @@ $ hexo init blog
       <tags>
         <tag>Hexo</tag>
         <tag>Next</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>hexo next pjax实现音乐全局播放</title>
-    <url>/posts/cba5eed1/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>hexo next</li>
-<li>pjax 实现页面跳转刷新后音乐不间断播放</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<ul>
-<li>打开<code>themes\next\layout</code>文件夹找到<code>_layout.swig</code></li>
-<li>在’<head>‘与<code>&lt;\head&gt;</code>之间添加下面代码，并保存。</li>
-</ul>
-<figure class="highlight javascript"><table><tr><td class="code"><pre><span class="line">&lt;!--pjax：防止跳转页面音乐暂停--&gt;</span><br><span class="line"><span class="language-xml"><span class="tag">&lt;<span class="name">script</span> <span class="attr">src</span>=<span class="string">&quot;https://cdn.jsdelivr.net/npm/pjax@0.2.8/pjax.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span></span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>在主题的配置文件中找到<code>pajx</code>，将它设置为<code>true</code>，并保存。</li>
-</ul>
-<figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"># <span class="title class_">Easily</span> enable fast <span class="title class_">Ajax</span> navigation <span class="keyword">on</span> your website.</span><br><span class="line"># <span class="title class_">Dependencies</span>: https:<span class="comment">//github.com/theme-next/theme-next-pjax</span></span><br><span class="line">pjax: <span class="keyword">true</span></span><br></pre></td></tr></table></figure>
-
-<p>在博客文件夹打开<code>GitBash</code>执行<code>hexo clean</code>、<code>hexo g</code>、<code>hexo s</code>，跳转页面时即可看到效果。</p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-        <category>next</category>
-        <category>pjax</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>next</tag>
-        <tag>pjax</tag>
       </tags>
   </entry>
   <entry>
