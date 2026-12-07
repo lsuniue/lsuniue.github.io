@@ -327,6 +327,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="utterances" type="application/json">{"enable":true,"repo":"lsuniue/lsuniue.github.io","issue_term":"pathname","theme":"preferred-color-scheme"}</script>
+<script src="/js/third-party/comments/utterances.js" defer></script>
 <!-- Sidebar-Aligned Persistent APlayer (Pjax-exempt, aligned under left sidebar, never hidden by TOC) -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
 <div id="global-aplayer-dock">
@@ -475,6 +477,26 @@
       e.stopPropagation();
       var act = btn.getAttribute('data-act');
       if (act === 'prev') {
+        window.__isaiahAPlayer.skipBack();
+      } else if (act === 'next') {
+        window.__isaiahAPlayer.skipForward();
+      } else if (act === 'collapse' && dock) {
+        userExpandedMobile = false;
+        dock.classList.add('is-collapsed');
+      }
+    });
+  }
+})();
+</script>
+
+<!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
+<script defer src="/js/umaru-pet.js"></script>
+<!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
+<script defer src="/js/diy-effects.js"></script>
+
+</body>
+</html>
+ if (act === 'prev') {
         window.__isaiahAPlayer.skipBack();
       } else if (act === 'next') {
         window.__isaiahAPlayer.skipForward();
