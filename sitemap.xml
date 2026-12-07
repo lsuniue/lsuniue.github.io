@@ -65,7 +65,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/e2aac7d3/</loc>
+    <loc>https://langiue.cn/posts/405d7bc9/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -74,7 +74,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/405d7bc9/</loc>
+    <loc>https://langiue.cn/posts/e2aac7d3/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -92,7 +92,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/1828c993/</loc>
+    <loc>https://langiue.cn/posts/f0183ead/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -101,7 +101,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/f0183ead/</loc>
+    <loc>https://langiue.cn/posts/1828c993/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -128,7 +128,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/7cfe8b95/</loc>
+    <loc>https://langiue.cn/posts/58cb065a/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -137,7 +137,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/58cb065a/</loc>
+    <loc>https://langiue.cn/posts/7cfe8b95/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -209,7 +209,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/906db47e/</loc>
+    <loc>https://langiue.cn/posts/5fbc4a11/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -218,7 +218,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/5fbc4a11/</loc>
+    <loc>https://langiue.cn/posts/906db47e/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -236,7 +236,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/58f43728/</loc>
+    <loc>https://langiue.cn/posts/ebfecfce/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -245,7 +245,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/posts/ebfecfce/</loc>
+    <loc>https://langiue.cn/posts/58f43728/</loc>
     
     <lastmod>2026-12-06</lastmod>
     
@@ -378,20 +378,6 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/Hexo/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/Next/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://langiue.cn/tags/CV/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -413,7 +399,14 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/IUE/</loc>
+    <loc>https://langiue.cn/tags/Hexo/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/Next/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -434,6 +427,13 @@
   </url>
   
   <url>
+    <loc>https://langiue.cn/tags/IUE/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://langiue.cn/tags/RStudio/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -442,13 +442,6 @@
   
   <url>
     <loc>https://langiue.cn/tags/sapply/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/readOGR/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -470,6 +463,13 @@
   
   <url>
     <loc>https://langiue.cn/tags/ggmap/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/readOGR/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -518,7 +518,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/bug/</loc>
+    <loc>https://langiue.cn/tags/Excel/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -532,7 +532,28 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/Excel/</loc>
+    <loc>https://langiue.cn/tags/AI4Science/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/%E7%A7%91%E7%A0%94%E6%96%B9%E6%B3%95/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/%E7%A7%91%E5%AD%A6%E7%9B%B4%E8%A7%89/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -574,6 +595,13 @@
   </url>
   
   <url>
+    <loc>https://langiue.cn/tags/bug/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://langiue.cn/tags/Selenium/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -582,62 +610,6 @@
   
   <url>
     <loc>https://langiue.cn/tags/Crawler/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/pyc/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/AI4Science/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/%E7%A7%91%E7%A0%94%E6%96%B9%E6%B3%95/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/%E6%96%87%E7%8C%AE%E9%98%85%E8%AF%BB/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/%E7%A7%91%E5%AD%A6%E7%9B%B4%E8%A7%89/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/Machine-Learning/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/XGBoost/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/tags/GBDT/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -679,7 +651,21 @@
   </url>
   
   <url>
+    <loc>https://langiue.cn/tags/Software/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://langiue.cn/tags/Bug/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/pyc/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -700,13 +686,6 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/Software/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://langiue.cn/tags/Reading-Notes/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -721,14 +700,14 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/Tips/</loc>
+    <loc>https://langiue.cn/tags/Buddhism/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://langiue.cn/tags/Buddhism/</loc>
+    <loc>https://langiue.cn/tags/Tips/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -743,6 +722,27 @@
   
   <url>
     <loc>https://langiue.cn/tags/pjax/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/Machine-Learning/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/XGBoost/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/tags/GBDT/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -779,13 +779,6 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Hexo/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://langiue.cn/categories/CV/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -793,7 +786,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/IUE/</loc>
+    <loc>https://langiue.cn/categories/Hexo/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -807,7 +800,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Hexo/Next/</loc>
+    <loc>https://langiue.cn/categories/IUE/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -821,7 +814,21 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/IUE/Latex/</loc>
+    <loc>https://langiue.cn/categories/Hexo/Next/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Spatial-Analysis/Arcgis/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -842,7 +849,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Spatial-Analysis/Arcgis/</loc>
+    <loc>https://langiue.cn/categories/IUE/Latex/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -863,63 +870,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Sublime/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Paper/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/%E7%A7%91%E7%A0%94%E6%96%B9%E6%B3%95/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Machine-Learning/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/%E8%B5%84%E6%96%99%E5%88%86%E4%BA%AB/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Ubuntu/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Resources/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Reading-Notes/</loc>
+    <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/Autocorrelation/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -940,7 +891,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Python/bug/</loc>
+    <loc>https://langiue.cn/categories/Python/Excel/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -954,70 +905,7 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Python/Excel/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Sublime/Plug-in/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Paper/Remote-Sensing/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Python/Basic/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/Data-Structure/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Python/Crawler/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Python/pyc/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Machine-Learning/%E5%8E%9F%E7%90%86/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/%E8%B5%84%E6%96%99%E5%88%86%E4%BA%AB/%E4%B9%A6%E7%B1%8D%E4%BB%A3%E7%A0%81/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Ubuntu/Shell/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1031,20 +919,6 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Ubuntu/Problems/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/categories/Resources/Link/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/ggplot2/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -1052,35 +926,91 @@
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Ubuntu/Software/</loc>
+    <loc>https://langiue.cn/categories/%E7%A7%91%E7%A0%94%E6%96%B9%E6%B3%95/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Reading-Notes/Philosophy/</loc>
+    <loc>https://langiue.cn/categories/Sublime/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Spatial-Analysis/RStudio/Autocorrelation/</loc>
+    <loc>https://langiue.cn/categories/Paper/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Reading-Notes/Tips/</loc>
+    <loc>https://langiue.cn/categories/Python/Basic/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://langiue.cn/categories/Reading-Notes/Buddhism/</loc>
+    <loc>https://langiue.cn/categories/Python/bug/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Python/Crawler/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Sublime/Plug-in/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/%E8%B5%84%E6%96%99%E5%88%86%E4%BA%AB/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Ubuntu/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Paper/Remote-Sensing/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Python/pyc/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Resources/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Reading-Notes/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1088,6 +1018,20 @@
   
   <url>
     <loc>https://langiue.cn/categories/Hexo/next/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Machine-Learning/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/%E8%B5%84%E6%96%99%E5%88%86%E4%BA%AB/%E4%B9%A6%E7%B1%8D%E4%BB%A3%E7%A0%81/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -1108,7 +1052,63 @@
   </url>
   
   <url>
+    <loc>https://langiue.cn/categories/Ubuntu/Shell/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Ubuntu/Software/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Ubuntu/Problems/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Resources/Link/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Reading-Notes/Philosophy/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Reading-Notes/Buddhism/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Reading-Notes/Tips/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://langiue.cn/categories/Hexo/next/pjax/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/categories/Machine-Learning/%E5%8E%9F%E7%90%86/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>

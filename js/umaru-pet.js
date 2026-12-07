@@ -54,8 +54,13 @@
   }
 
   function detectBaseMode() {
-    var saved = localStorage.getItem(STORAGE_BASE);
-    if (saved === 'elegant' || saved === 'chibi') return saved;
+    try {
+      localStorage.removeItem('isaiah_pet_base');
+      localStorage.removeItem('isaiah_pet_base_v2');
+      localStorage.removeItem(STORAGE_BASE);
+      var saved = sessionStorage.getItem(STORAGE_BASE);
+      if (saved === 'elegant' || saved === 'chibi') return saved;
+    } catch (_) {}
     return 'chibi';
   }
 
@@ -445,7 +450,7 @@
     e.stopPropagation();
     if (docked) applyDock(false);
     baseMode = baseMode === 'elegant' ? 'chibi' : 'elegant';
-    localStorage.setItem(STORAGE_BASE, baseMode);
+    try { sessionStorage.setItem(STORAGE_BASE, baseMode); } catch (_) {}
     var target = musicPlaying ? 'music' : resolveRestingState();
     applyState(
       target,
@@ -462,7 +467,7 @@
     void stage.offsetWidth;
     stage.classList.add('is-hopping');
     baseMode = 'chibi';
-    localStorage.setItem(STORAGE_BASE, 'chibi');
+    try { sessionStorage.setItem(STORAGE_BASE, 'chibi'); } catch (_) {}
     applyState('chibi', currentState !== 'chibi', pick(QUOTES.cola));
     resetIdleTimer();
   });
@@ -495,7 +500,7 @@
     var onScheme = function (ev) {
       if (ev.matches && baseMode !== 'chibi') {
         baseMode = 'chibi';
-        localStorage.setItem(STORAGE_BASE, baseMode);
+        try { sessionStorage.setItem(STORAGE_BASE, baseMode); } catch (_) {}
         if (engine === 'sprite' && !musicPlaying) {
           applyState(resolveRestingState(), true, '深色模式开启，砰！换上仓鼠斗篷～');
         }
