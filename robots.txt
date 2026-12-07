@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /search.xml
+
+Sitemap: https://langiue.cn/sitemap.xml
