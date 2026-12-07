@@ -88,7 +88,8 @@
   var backPill = document.createElement('button');
   backPill.id = 'umaru-back-sprite';
   backPill.type = 'button';
-  backPill.textContent = '✨ 切回原画五态小埋';
+  backPill.textContent = '✨ 原画五态';
+  backPill.title = '切回原画五态小埋';
   backPill.style.display = 'none';
   document.body.appendChild(backPill);
 
@@ -204,7 +205,9 @@
         menus: {
           style: {
             left: 'auto',
-            right: '6px'
+            right: '4px',
+            top: '50%',
+            transform: 'translateY(-52%)'
           },
           items: [
             {
@@ -328,13 +331,13 @@
           {
             name: 'umaru',
             path: 'https://cdn.jsdelivr.net/gh/evrstr/live2d-widget-models/live2d_evrstr/umaru/model.json',
-            position: [-14, 32],
-            scale: 0.145,
-            stageStyle: { height: 265, width: 232 }
+            position: [-4, 34],
+            scale: 0.132,
+            stageStyle: { height: 244, width: 186 }
           }
         ]
       });
-      backPill.textContent = '✨ 切回原画五态小埋';
+      backPill.textContent = '✨ 原画五态';
     };
     script.onerror = function () {
       l2dLoading = false;

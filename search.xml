@@ -1,53 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Introduction to install theme of NexT</title>
-    <url>/posts/aaad910/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>Get Start</li>
-<li>Next</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
-<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
-<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
-<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
-<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
-<ul>
-<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
-<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
-<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
-</ul>
-<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
-<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
-
-<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
-<ul>
-<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
-</ul>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-        <category>Next</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>Next</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Markdown editing grammar</title>
     <url>/posts/fedb1f39/</url>
     <content><![CDATA[<ul>
@@ -134,6 +87,53 @@
       </tags>
   </entry>
   <entry>
+    <title>Introduction to install theme of NexT</title>
+    <url>/posts/aaad910/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2019 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>Get Start</li>
+<li>Next</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="下载主题"><a href="#下载主题" class="headerlink" title="下载主题"></a>下载主题</h3><p>在Git Bash窗口输入</p>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash"><span class="built_in">cd</span> your-hexo-site</span></span><br><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">git <span class="built_in">clone</span> https://github.com/iissnan/hexo-theme-next themes/next</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="启用主题"><a href="#启用主题" class="headerlink" title="启用主题"></a>启用主题</h3><p>用python打开本地站点目录下的<code>_config.yml</code>文件，找到<code>theme</code>字段，并将其值更改为<code>next</code></p>
+<h3 id="验证主题"><a href="#验证主题" class="headerlink" title="验证主题"></a>验证主题</h3><p>首先启动 Hexo 本地站点，并开启调试模式（即加上 –debug），整个命令是<code>hexo s --debug</code>。当命令行输出中提示出：</p>
+<figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">INFO  Hexo is running <span class="keyword">at</span> <span class="keyword">http</span>://localhost:<span class="number">4000</span>/. Press Ctrl+C <span class="built_in">to</span> <span class="built_in">stop</span>.</span><br></pre></td></tr></table></figure>
+<p>此时即可使用浏览器访问 <a href="http://localhost:4000/">http://localhost:4000/</a> ，检查站点是否正确运行。</p>
+<h3 id="主题设定"><a href="#主题设定" class="headerlink" title="主题设定"></a>主题设定</h3><h4 id="选择-Scheme"><a href="#选择-Scheme" class="headerlink" title="选择 Scheme"></a>选择 Scheme</h4><p>Scheme 是 NexT 提供的一种特性，借助于 Scheme，NexT 为你提供多种不同的外观。同时，几乎所有的配置都可以 在 Scheme 之间共用。目前 NexT 支持三种 Scheme，他们是：</p>
+<ul>
+<li>Muse - 默认 Scheme，这是 NexT 最初的版本，黑白主调，大量留白</li>
+<li>Mist - Muse 的紧凑版本，整洁有序的单栏外观</li>
+<li>Pisces - 双栏 Scheme，小家碧玉似的清新<br>依次打开<code>站点文件夹/themes/next/ _config.yml</code>文件(可用python)，你会看到有三行 scheme 的配置，将你需用启用的 scheme 前面注释 # 去除即可。<br>Example 选择 Pisces Scheme<br><figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="meta">#scheme: Muse</span></span><br><span class="line"><span class="meta">#scheme: Mist</span></span><br><span class="line"><span class="symbol">scheme:</span> Pisces</span><br></pre></td></tr></table></figure></li>
+</ul>
+<h4 id="设置语言"><a href="#设置语言" class="headerlink" title="设置语言"></a>设置语言</h4><p>编辑<code>站点配置文件</code>， 将 language 设置成你所需要的语言。建议明确设置你所需要的语言，例如选用<code>简体中文</code>，配置如下：</p>
+<figure class="highlight avrasm"><table><tr><td class="code"><pre><span class="line"><span class="symbol">language:</span> <span class="built_in">zh</span>-Hans</span><br></pre></td></tr></table></figure>
+
+<h4 id="设置菜单"><a href="#设置菜单" class="headerlink" title="设置菜单"></a>设置菜单</h4><p>编辑<code>主题配置</code>文件，修改以下内容：</p>
+<ul>
+<li>设定菜单内容，对应的字段是 menu。 菜单内容的设置格式是：item name: link。其中 item name 是一个名称，这个名称并不直接显示在页面上，她将用于匹配图标以及翻译。<br><code>菜单示例配</code><figure class="highlight nix"><table><tr><td class="code"><pre><span class="line"><span class="params">menu:</span></span><br><span class="line">  <span class="params">home:</span> <span class="symbol">/</span></span><br><span class="line">  <span class="params">archives:</span> <span class="symbol">/archives</span></span><br><span class="line">  <span class="comment">#about: /about</span></span><br><span class="line">  <span class="comment">#categories: /categories</span></span><br><span class="line">  <span class="params">tags:</span> <span class="symbol">/tags</span></span><br><span class="line">  <span class="comment">#commonweal: /404.html</span></span><br></pre></td></tr></table></figure></li>
+</ul>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+        <category>Next</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+        <tag>Next</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>中科院城环所毕业论文Latex模板</title>
     <url>/posts/58f43728/</url>
     <content><![CDATA[<ul>
@@ -173,61 +173,6 @@
       <tags>
         <tag>Latex</tag>
         <tag>IUE</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to Use Python in Arcgis</title>
-    <url>/posts/ebfecfce/</url>
-    <content><![CDATA[<ul>
-<li>Python窗口</li>
-<li>执行工具</li>
-<li>设置环境变量</li>
-<li>创建工作流</li>
-<li>自定义工具箱</li>
-<li>自定义窗口</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
-<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
-<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
-
-<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
-<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
-<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
-<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
-<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
-<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
-<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
-<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
-<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
-</blockquote>
-<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
-<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>Arcgis</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -308,6 +253,61 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to Use Python in Arcgis</title>
+    <url>/posts/ebfecfce/</url>
+    <content><![CDATA[<ul>
+<li>Python窗口</li>
+<li>执行工具</li>
+<li>设置环境变量</li>
+<li>创建工作流</li>
+<li>自定义工具箱</li>
+<li>自定义窗口</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Python窗口"><a href="#Python窗口" class="headerlink" title="Python窗口"></a>Python窗口</h2><h3 id="Enter-multiple-commands"><a href="#Enter-multiple-commands" class="headerlink" title="Enter multiple commands"></a>Enter multiple commands</h3><p>第一行命令输入完成后按住 <kbd>ctrl</kbd> 键并按 <kbd>enter</kbd><br><strong>example:</strong></p>
+<figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">x = <span class="number">1</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">y = <span class="number">2</span></span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="built_in">print</span> x + y</span></span><br></pre></td></tr></table></figure>
+<h3 id="Path"><a href="#Path" class="headerlink" title="Path"></a>Path</h3><p>编程语言（如 Python）将反斜线<code>\</code>用作转义字符。例如, <code>\n</code>表示换行符，<code>\t</code> 表示制表符。指定路径时，可使用正斜线<code>(/)</code>代替反斜线。使用两条反斜线（而不是一条）以避免语法错误。也可通过在包含反斜线的字符串前放置字母<strong>r</strong>以便正确解释）来使用字符串文本。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:/temp/streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span><span class="string">&quot;c:<span class="char escape_">\\</span>temp<span class="char escape_">\\</span>streams.shp&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.GetCount_management<span class="punctuation">(</span>r<span class="string">&quot;c:<span class="char escape_">\t</span>emp<span class="char escape_">\s</span>treams.shp&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="执行工具"><a href="#执行工具" class="headerlink" title="执行工具"></a>执行工具</h2><h3 id="跳过可选参数"><a href="#跳过可选参数" class="headerlink" title="跳过可选参数"></a>跳过可选参数</h3><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="comment">#Use empty strings to skip optional parameters</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="string">&quot;&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the # sign to skip optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="string">&quot;#&quot;</span>, <span class="number">120</span>)</span><br><span class="line"></span><br><span class="line"><span class="comment">#Use the parameter name to bypass unused optional arguments</span></span><br><span class="line"><span class="attribute">arcpy</span>.AddField_management(<span class="string">&quot;c:/data/streets.shp&quot;</span>, <span class="string">&quot;Address&quot;</span>, <span class="string">&quot;TEXT&quot;</span>, field_length=<span class="number">120</span>)</span><br></pre></td></tr></table></figure>
+
+<h3 id="多值参数"><a href="#多值参数" class="headerlink" title="多值参数"></a>多值参数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.DeleteField_management<span class="punctuation">(</span><span class="string">&quot;c:/base/rivers.shp&quot;</span>, [<span class="string">&quot;Type&quot;</span>, <span class="string">&quot;Turbidity&quot;</span>, <span class="string">&quot;Depth&quot;</span>]<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h2 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h2><h3 id="Path-Default-environment"><a href="#Path-Default-environment" class="headerlink" title="Path Default environment"></a>Path Default environment</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.overwriteOutput</span><br><span class="line"><span class="literal">True</span></span><br><span class="line"><span class="meta">&gt;&gt;&gt; </span><span class="built_in">print</span> arcpy.env.workspace</span><br><span class="line"><span class="literal">None</span></span><br></pre></td></tr></table></figure>
+<h3 id="Set-new-environment"><a href="#Set-new-environment" class="headerlink" title="Set new environment"></a>Set new environment</h3><figure class="highlight ini"><table><tr><td class="code"><pre><span class="line"><span class="attr">arcpy.env.overwriteOutput</span> = <span class="literal">False</span></span><br><span class="line"><span class="attr">arcpy.env.workspace</span> = <span class="string">&quot;c:/temp&quot;</span></span><br></pre></td></tr></table></figure>
+<h3 id="Check-new-environment"><a href="#Check-new-environment" class="headerlink" title="Check new environment"></a>Check new environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.overwriteOutput</span></span><br><span class="line">False</span><br><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python"><span class="built_in">print</span> arcpy.env.workspace</span></span><br><span class="line">c:/temp</span><br></pre></td></tr></table></figure>
+<h3 id="Restore-the-default-environment"><a href="#Restore-the-default-environment" class="headerlink" title="Restore the default environment"></a>Restore the default environment</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ResetEnvironments<span class="punctuation">(</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h3 id="Output-all-the-environment"><a href="#Output-all-the-environment" class="headerlink" title="Output all the environment"></a>Output all the environment</h3><figure class="highlight python-repl"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">&gt;&gt;&gt;</span> <span class="language-python">environments = arcpy.ListEnvironments()</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python"><span class="keyword">for</span> environment <span class="keyword">in</span> environments:</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    envSetting = <span class="built_in">eval</span>(<span class="string">&quot;arcpy.env.&quot;</span> + environment)</span></span><br><span class="line"><span class="meta prompt_">...</span> <span class="language-python">    <span class="built_in">print</span> <span class="string">&quot;%-30s: %s&quot;</span> % (environment, envSetting)</span></span><br><span class="line"><span class="meta prompt_">...</span></span><br></pre></td></tr></table></figure>
+<h2 id="创建工作流"><a href="#创建工作流" class="headerlink" title="创建工作流"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/executing-tools/using-geoprocessing-functions-and-classes.htm">创建工作流</a></h2><h3 id="Create-functions"><a href="#Create-functions" class="headerlink" title="Create functions"></a>Create functions</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">def listFieldNames<span class="punctuation">(</span>table, wildcard=None, fieldtype=None<span class="punctuation">)</span>:</span><br><span class="line">    fields = arcpy.ListFields<span class="punctuation">(</span>table, wildcard, fieldtype<span class="punctuation">)</span></span><br><span class="line">    nameList = []</span><br><span class="line">    for field <span class="type">in</span> fields:</span><br><span class="line">        nameList.append<span class="punctuation">(</span>field.name<span class="punctuation">)</span></span><br><span class="line">    return nameList</span><br></pre></td></tr></table></figure>
+<h3 id="可返回字段名称"><a href="#可返回字段名称" class="headerlink" title="可返回字段名称"></a>可返回字段名称</h3><figure class="highlight abnf"><table><tr><td class="code"><pre><span class="line"><span class="attribute">fieldNames</span> <span class="operator">=</span> listFieldNames(<span class="string">&quot;c:/data/water.gdb/water_pipes&quot;</span>)</span><br></pre></td></tr></table></figure>
+<h3 id="创建自定义脚本工具"><a href="#创建自定义脚本工具" class="headerlink" title="创建自定义脚本工具"></a><a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/creating-tools/a-quick-tour-of-creating-script-tools.htm">创建自定义脚本工具</a></h3><h2 id="自定义工具箱"><a href="#自定义工具箱" class="headerlink" title="自定义工具箱"></a>自定义工具箱</h2><h3 id="调用ImportToolbox函数"><a href="#调用ImportToolbox函数" class="headerlink" title="调用ImportToolbox函数"></a>调用<a href="http://desktop.arcgis.com/zh-cn/arcmap/10.3/analyze/arcpy-functions/importtoolbox.htm">ImportToolbox</a>函数</h3><p>使用 Python 访问自定义工具箱中包含的工具。导入该工具箱后，即能够以 <code>arcpy.&lt;工具名称&gt;_&lt;别名&gt;</code> 形式访问自定义工具。</p>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_geometry<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="设置临时别名"><a href="#设置临时别名" class="headerlink" title="设置临时别名"></a>设置临时别名</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">arcpy.ImportToolbox<span class="punctuation">(</span><span class="string">&quot;c:/mytools/geometrytools.tbx&quot;</span>, <span class="string">&quot;mytools&quot;</span><span class="punctuation">)</span></span><br><span class="line">arcpy.CreateRegularPolygons_mytools<span class="punctuation">(</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="自定义窗口"><a href="#自定义窗口" class="headerlink" title="自定义窗口"></a>自定义窗口</h2><h3 id="预加载Python工具"><a href="#预加载Python工具" class="headerlink" title="预加载Python工具"></a>预加载Python工具</h3><p>Python窗口识别系统环境变量PYTHONSTARTUP,将PYTHONSTARTUP设置为某一Python文件，则打开Python窗口时，Python将自动执行此文件的代码。</p>
+<h3 id="PYTHONSTARTUP"><a href="#PYTHONSTARTUP" class="headerlink" title="PYTHONSTARTUP"></a>PYTHONSTARTUP</h3><blockquote>
+<p>1 右键单击我的电脑，然后单击属性。<br>2 单击高级选项卡，然后单击环境变量。<br>3 在系统变量下，单击新建。<br>4 将PYTHONSTARTUP添加到变量名中。<br>5 将Python文件的路径添加到变量值，然后单击确定。<br>6 单击确定。</p>
+</blockquote>
+<h3 id="示例文件"><a href="#示例文件" class="headerlink" title="示例文件"></a>示例文件</h3><p>打开Python窗口时，将导入arcpy、numpy和time，并将打开overwriteOutput设置。</p>
+<figure class="highlight elm"><table><tr><td class="code"><pre><span class="line"><span class="keyword">import</span> arcpy  from arcpy</span><br><span class="line"><span class="keyword">import</span> env <span class="keyword">import</span> numpy</span><br><span class="line"><span class="keyword">import</span> time</span><br><span class="line"><span class="title">env</span>.overwriteOutput = <span class="type">True</span></span><br></pre></td></tr></table></figure>
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>Arcgis</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>Arcgis</tag>
       </tags>
   </entry>
   <entry>
@@ -675,129 +675,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Spatial autocorrelation</title>
-    <url>/posts/5f35651b/</url>
-    <content><![CDATA[<p>空间自相关是空间统计学中的一个重要概念。它允许空间插值；但它使统计测试复杂化。其计算和属性经常被误解。 自相关（无论空间还是不空间）是附近观测之间的相似度（相关性）的度量。</p>
-<ul>
-<li>莫兰指数</li>
-<li>蒙特卡罗模拟</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="自相关"><a href="#自相关" class="headerlink" title="自相关"></a>自相关</h1><h2 id="时间自相关"><a href="#时间自相关" class="headerlink" title="时间自相关"></a>时间自相关</h2><p>如果你随着时间的推移衡量关于同一个对象的一些特征，例如一个人的重量或财富，那么在时间上彼此接近的两个观察值很可能是相似的。<br>例如，您的体重从50公斤增加到80公斤。不太可能某天是60公斤，下一天50公斤，之后变成80公斤。相反，它可能逐渐上升，偶尔逐渐减弱，甚至反向。<br>您的银行帐户也是如此，但也可能有明显的每月趋势。为了测量随时间变化的关联程度，我们可以计算每次观察与下一次观察的相关性。</p>
-<h3 id="创建样本观察值"><a href="#创建样本观察值" class="headerlink" title="创建样本观察值"></a>创建样本观察值</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">set.seed<span class="punctuation">(</span><span class="number">0</span><span class="punctuation">)</span></span><br><span class="line">d &lt;- sample<span class="punctuation">(</span><span class="number">100</span>, <span class="number">10</span><span class="punctuation">)</span></span><br><span class="line">d</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.set.seed设置随机种子<br>2.sample(100, 10):从1到100中不放回地随机抽取10个数。</p>
-</blockquote>
-<h3 id="初步自相关"><a href="#初步自相关" class="headerlink" title="初步自相关"></a>初步自相关</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="selector-tag">a</span> &lt;- d<span class="selector-attr">[-length(d)]</span></span><br><span class="line"><span class="selector-tag">b</span> &lt;- d<span class="selector-attr">[-1]</span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(a, b, xlab=<span class="string">&#x27;t&#x27;</span>, ylab=<span class="string">&#x27;t-1&#x27;</span>)</span></span></span><br><span class="line"><span class="function"><span class="title">cor</span><span class="params">(a, b)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>d[-length(d)]舍去最后一个元素<br>d[-1]舍去第一个元素</p>
-</blockquote>
-<h3 id="排序自相关"><a href="#排序自相关" class="headerlink" title="排序自相关"></a>排序自相关</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">d &lt;- <span class="built_in">sort</span>(d)</span><br><span class="line">d</span><br><span class="line"><span class="selector-tag">a</span> &lt;- d<span class="selector-attr">[-length(d)]</span></span><br><span class="line"><span class="selector-tag">b</span> &lt;- d<span class="selector-attr">[-1]</span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(a, b, xlab=<span class="string">&#x27;t&#x27;</span>, ylab=<span class="string">&#x27;t-1&#x27;</span>)</span></span></span><br><span class="line"><span class="function"><span class="title">cor</span><span class="params">(a, b)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>sort:排序函数</p>
-</blockquote>
-<h3 id="acf图"><a href="#acf图" class="headerlink" title="acf图"></a>acf图</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">acf</span><span class="params">(d)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>多阶滞后自相关图</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/20-ACF.png?x-oss-process=style/moon" alt="Figure20-ACF">
-
-<h2 id="空间自相关"><a href="#空间自相关" class="headerlink" title="空间自相关"></a>空间自相关</h2><p>空间自相关的概念是时间自相关的延伸。时间是一维的，只有朝着一个方向前进。空间对象具有（至少）二维和复杂形状，并且可能不明确如何确定什么是“近”。<br>空间自相关的度量描述了观察值彼此空间位置（无论是点，区域还是栅格单元）的相似程度。 所以我们需要两件事情：观察和位置。<br>变量中的空间自相关可以是外生的（其由另一空间自相关变量，例如降雨引起）或内生（由内部过程引起，例如疾病的传播）。<br>描述空间自相关的常用统计量是莫兰指数，我们将在后面详细讨论。 其他统计量包括包括Geary’s C，对于二进制数据，连接计数索引(join-count index)。半变差函数(semi-variogram)也表示数据集中的空间自相关量（参见插值一章）。</p>
-<h3 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(raster)</span></span></span><br><span class="line"><span class="selector-tag">p</span> &lt;- <span class="built_in">shapefile</span>(system<span class="selector-class">.file</span>(<span class="string">&quot;external/lux.shp&quot;</span>, package=<span class="string">&quot;raster&quot;</span>))</span><br><span class="line"><span class="selector-tag">p</span> &lt;- <span class="selector-tag">p</span><span class="selector-attr">[p$NAME_1==<span class="string">&quot;Diekirch&quot;</span>, ]</span></span><br><span class="line">p<span class="variable">$value</span> &lt;- <span class="built_in">c</span>(<span class="number">10</span>, <span class="number">6</span>, <span class="number">4</span>, <span class="number">11</span>, <span class="number">6</span>)</span><br><span class="line">data<span class="selector-class">.frame</span>(p)</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>2.system.file:获取已注册安装包中的数据文件路径,本地文件夹不用此步。<br>2.shapefile:raster包中读取矢量数据的函数,也可以用readOGR<br>5.查看数据属性表</p>
-</blockquote>
-<h3 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">par<span class="punctuation">(</span>mai=c<span class="punctuation">(</span><span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"># par<span class="punctuation">(</span>mai=c<span class="punctuation">(</span><span class="number">1</span>.<span class="number">02</span>,<span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">42</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>p, col=<span class="number">2</span>:<span class="number">6</span><span class="punctuation">)</span></span><br><span class="line">xy &lt;- coordinates<span class="punctuation">(</span>p<span class="punctuation">)</span></span><br><span class="line">points<span class="punctuation">(</span>xy, cex=<span class="number">6</span>, pch=<span class="number">20</span>, col=&#x27;white&#x27;<span class="punctuation">)</span></span><br><span class="line">text<span class="punctuation">(</span>p, &#x27;ID_2&#x27;, cex=<span class="number">1</span>.<span class="number">5</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.mai：图边距 c(bottom, left, top, right)<br>3.col&#x3D;2:6,颜色2-6<br>4-5.coordinates(p):求p的质心位置<br>5.points()画点<br>6.text():添加文本</p>
-</blockquote>
-<h1 id="相邻多边形"><a href="#相邻多边形" class="headerlink" title="相邻多边形"></a>相邻多边形</h1><h2 id="计算邻接"><a href="#计算邻接" class="headerlink" title="计算邻接"></a>计算邻接</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(spdep)</span></span></span><br><span class="line">w &lt;- <span class="built_in">poly2nb</span>(<span class="selector-tag">p</span>, row.names=p<span class="variable">$Id</span>)</span><br><span class="line"><span class="function"><span class="title">class</span><span class="params">(w)</span></span></span><br><span class="line"><span class="selector-tag">summary</span>(w)</span><br><span class="line"><span class="function"><span class="title">str</span><span class="params">(w)</span></span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>2.poly2nb:根据连续边界的区域构建邻居列表<br>3.邻居列表的类别: nb<br>4-5.查看邻接结构</p>
-</blockquote>
-<h2 id="绘制邻接"><a href="#绘制邻接" class="headerlink" title="绘制邻接"></a>绘制邻接</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">plot(p, <span class="attribute">col</span>=<span class="string">&#x27;gray&#x27;</span>, <span class="attribute">border</span>=<span class="string">&#x27;blue&#x27;</span>, <span class="attribute">lwd</span>=2)</span><br><span class="line">plot(w, xy, <span class="attribute">col</span>=<span class="string">&#x27;red&#x27;</span>, <span class="attribute">lwd</span>=2, <span class="attribute">add</span>=<span class="literal">TRUE</span>)</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>6.绘制底图<br>7.在图上画出邻接</p>
-</blockquote>
-<h2 id="空间权重矩阵"><a href="#空间权重矩阵" class="headerlink" title="空间权重矩阵"></a>空间权重矩阵</h2><p>空间权重矩阵反映观测值之间的地理关系的强度。</p>
-<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">wm &lt;- nb2mat(w, <span class="attribute">style</span>=<span class="string">&#x27;B&#x27;</span>)</span><br><span class="line">wm</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>nb2mat:将邻居列表w转换为<code>二进制矩阵</code></p>
-</blockquote>
-<h1 id="莫兰指数"><a href="#莫兰指数" class="headerlink" title="莫兰指数"></a>莫兰指数</h1><p>不仅是相关系数的扩展版本，重要的是增加了空间权重矩阵。</p>
-<h2 id="手动计算"><a href="#手动计算" class="headerlink" title="手动计算"></a>手动计算</h2><h3 id="计算n-yi-yabr"><a href="#计算n-yi-yabr" class="headerlink" title="计算n yi yabr"></a>计算n yi yabr</h3><figure class="highlight scss"><table><tr><td class="code"><pre><span class="line">n &lt;- <span class="built_in">length</span>(p)</span><br><span class="line"><span class="attribute">y</span> &lt;- <span class="selector-tag">p</span><span class="variable">$value</span></span><br><span class="line">ybar &lt;- <span class="built_in">mean</span>(y)</span><br></pre></td></tr></table></figure>
-
-<h3 id="计算-yi-ybar-yj-ybar"><a href="#计算-yi-ybar-yj-ybar" class="headerlink" title="计算(yi-ybar)*(yj-ybar)"></a>计算(yi-ybar)*(yj-ybar)</h3><ul>
-<li>方法一</li>
-</ul>
-<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">dy &lt;- <span class="attribute">y</span> - ybar</span><br><span class="line"><span class="selector-tag">g</span> &lt;- expand<span class="selector-class">.grid</span>(dy, dy)</span><br><span class="line">yiyj &lt;- <span class="selector-tag">g</span><span class="selector-attr">[,1]</span> * <span class="selector-tag">g</span><span class="selector-attr">[,2]</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>1.计算差值<br>2.生成nrow(dy)<em>nrow(dy)行，两列。第一列，dy个dy；第二列dy个dy[1],y个dy[2],…<br>3.计算yi</em>yj</p>
-</blockquote>
-<ul>
-<li>方法二</li>
-</ul>
-<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, <span class="number">2</span>)</span><br><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, each = <span class="number">2</span>)       # not the same.</span><br><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, c(<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>))     # same as second.</span><br><span class="line"><span class="attribute">yi</span> &lt;- rep(dy, each=n)</span><br><span class="line"><span class="attribute">yj</span> &lt;- rep(dy)</span><br><span class="line"><span class="attribute">yiyj</span> &lt;- yi * yj</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>1.rep(1:4, 2) <code>1 2 3 4 1 2 3 4</code><br>2.rep(1:4, each &#x3D; 2) <code>1 1 2 2 3 3 4 4</code><br>3.rep(1:4, c(2,2,2,2)) <code>1 1 2 2 3 3 4 4</code></p>
-</blockquote>
-<h3 id="建立矩阵’yiyj’"><a href="#建立矩阵’yiyj’" class="headerlink" title="建立矩阵’yiyj’"></a>建立矩阵’yiyj’</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pm &lt;- matrix<span class="punctuation">(</span>yiyj, ncol=n<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="计算wij-yi-ybar-yj-ybar"><a href="#计算wij-yi-ybar-yj-ybar" class="headerlink" title="计算wij * (yi-ybar)*(yj-ybar)"></a>计算wij * (yi-ybar)*(yj-ybar)</h3><figure class="highlight clean"><table><tr><td class="code"><pre><span class="line">pmw &lt;- pm * wm</span><br><span class="line">pmw</span><br></pre></td></tr></table></figure>
-
-<h3 id="求和"><a href="#求和" class="headerlink" title="求和"></a>求和</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">spmw &lt;- sum<span class="punctuation">(</span>pmw<span class="punctuation">)</span> </span><br><span class="line">spmw</span><br></pre></td></tr></table></figure>
-
-<h3 id="除以权重和"><a href="#除以权重和" class="headerlink" title="除以权重和"></a>除以权重和</h3><figure class="highlight r"><table><tr><td class="code"><pre><span class="line">smw <span class="operator">&lt;-</span> <span class="built_in">sum</span><span class="punctuation">(</span>wm<span class="punctuation">)</span></span><br><span class="line">sw  <span class="operator">&lt;-</span> spmw <span class="operator">/</span> smw</span><br></pre></td></tr></table></figure>
-
-<h3 id="计算y的逆方差"><a href="#计算y的逆方差" class="headerlink" title="计算y的逆方差"></a>计算y的逆方差</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">vr &lt;- n / sum<span class="punctuation">(</span>dy^<span class="number">2</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="莫兰指数结果"><a href="#莫兰指数结果" class="headerlink" title="莫兰指数结果"></a>莫兰指数结果</h3><figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">MI</span> &lt;- vr * sw</span><br><span class="line"><span class="built_in">MI</span></span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>这是估计莫兰指数期望的简单方法，即不存在空间自相关时(数据时空间随机的)的莫兰指数。</p>
-</blockquote>
-<h2 id="莫兰函数计算"><a href="#莫兰函数计算" class="headerlink" title="莫兰函数计算"></a>莫兰函数计算</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">ww &lt;-  nb2listw<span class="punctuation">(</span>w, style=&#x27;B&#x27;<span class="punctuation">)</span></span><br><span class="line">ww</span><br><span class="line">moran<span class="punctuation">(</span>p$value, ww, n=length<span class="punctuation">(</span>ww$neighbours<span class="punctuation">)</span>, S0=Szero<span class="punctuation">(</span>ww<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>1.nb2listw:向邻居列表中增加一个权重列表. style&#x3D;’B’代表二进制.<br>3.第一个参数:数据；第二个参数:权重；第三个参数:区域数量；第四个参数：Szero(ww)全局权重总和:权重不为1的个数。</p>
-</blockquote>
-<h2 id="莫兰检验"><a href="#莫兰检验" class="headerlink" title="莫兰检验"></a>莫兰检验</h2><h3 id="基于线性回归的逻辑和假定"><a href="#基于线性回归的逻辑和假定" class="headerlink" title="基于线性回归的逻辑和假定"></a>基于线性回归的逻辑和假定</h3><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">moran.test(p<span class="variable">$value</span>, ww, <span class="attribute">randomisation</span>=<span class="literal">FALSE</span>)</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>参数: 数据  权重   随机假设：FALSE</p>
-</blockquote>
-<h3 id="蒙特卡罗模拟"><a href="#蒙特卡罗模拟" class="headerlink" title="蒙特卡罗模拟"></a>蒙特卡罗模拟</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">moran.mc<span class="punctuation">(</span>p$value, ww, nsim=<span class="number">99</span><span class="punctuation">)</span></span><br><span class="line">rwm &lt;- mat2listw<span class="punctuation">(</span>wm, style=&#x27;W&#x27;<span class="punctuation">)</span></span><br><span class="line">moran.plot<span class="punctuation">(</span>y, rwm<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>模拟次数为99<br>style&#x3D;’W’: 行标准化<br>绘图,如图21所示：</p>
-</blockquote>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/21-moran-plot.png?x-oss-process=style/moon" alt="Figure21-Moran Plot">
-
-
-
-
-
-
-
-
-
-
-
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>Autocorrelation</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
-        <tag>Moran</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Git Demo</title>
     <url>/posts/5e12d2fa/</url>
     <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
@@ -934,6 +811,211 @@
       <tags>
         <tag>Python</tag>
         <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Java Web Learning Notes</title>
+    <url>/posts/1689a8fa/</url>
+    <content><![CDATA[<ul>
+<li>超链接与图片标记</li>
+<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
+<li>JavaScript</li>
+<li><abbr title="Java Server Pages">JSP</abbr></li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
+<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
+<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
+<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
+<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
+</ul>
+<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
+<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
+<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
+</ul>
+<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
+<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
+<li><strong>Java代码注释:</strong></li>
+</ul>
+<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
+</li>
+<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
+<ul>
+<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>Front-end</category>
+        <category>Java Web</category>
+      </categories>
+      <tags>
+        <tag>Front-end</tag>
+        <tag>Java Web</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Spatial autocorrelation</title>
+    <url>/posts/5f35651b/</url>
+    <content><![CDATA[<p>空间自相关是空间统计学中的一个重要概念。它允许空间插值；但它使统计测试复杂化。其计算和属性经常被误解。 自相关（无论空间还是不空间）是附近观测之间的相似度（相关性）的度量。</p>
+<ul>
+<li>莫兰指数</li>
+<li>蒙特卡罗模拟</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="自相关"><a href="#自相关" class="headerlink" title="自相关"></a>自相关</h1><h2 id="时间自相关"><a href="#时间自相关" class="headerlink" title="时间自相关"></a>时间自相关</h2><p>如果你随着时间的推移衡量关于同一个对象的一些特征，例如一个人的重量或财富，那么在时间上彼此接近的两个观察值很可能是相似的。<br>例如，您的体重从50公斤增加到80公斤。不太可能某天是60公斤，下一天50公斤，之后变成80公斤。相反，它可能逐渐上升，偶尔逐渐减弱，甚至反向。<br>您的银行帐户也是如此，但也可能有明显的每月趋势。为了测量随时间变化的关联程度，我们可以计算每次观察与下一次观察的相关性。</p>
+<h3 id="创建样本观察值"><a href="#创建样本观察值" class="headerlink" title="创建样本观察值"></a>创建样本观察值</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">set.seed<span class="punctuation">(</span><span class="number">0</span><span class="punctuation">)</span></span><br><span class="line">d &lt;- sample<span class="punctuation">(</span><span class="number">100</span>, <span class="number">10</span><span class="punctuation">)</span></span><br><span class="line">d</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.set.seed设置随机种子<br>2.sample(100, 10):从1到100中不放回地随机抽取10个数。</p>
+</blockquote>
+<h3 id="初步自相关"><a href="#初步自相关" class="headerlink" title="初步自相关"></a>初步自相关</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="selector-tag">a</span> &lt;- d<span class="selector-attr">[-length(d)]</span></span><br><span class="line"><span class="selector-tag">b</span> &lt;- d<span class="selector-attr">[-1]</span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(a, b, xlab=<span class="string">&#x27;t&#x27;</span>, ylab=<span class="string">&#x27;t-1&#x27;</span>)</span></span></span><br><span class="line"><span class="function"><span class="title">cor</span><span class="params">(a, b)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>d[-length(d)]舍去最后一个元素<br>d[-1]舍去第一个元素</p>
+</blockquote>
+<h3 id="排序自相关"><a href="#排序自相关" class="headerlink" title="排序自相关"></a>排序自相关</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">d &lt;- <span class="built_in">sort</span>(d)</span><br><span class="line">d</span><br><span class="line"><span class="selector-tag">a</span> &lt;- d<span class="selector-attr">[-length(d)]</span></span><br><span class="line"><span class="selector-tag">b</span> &lt;- d<span class="selector-attr">[-1]</span></span><br><span class="line"><span class="function"><span class="title">plot</span><span class="params">(a, b, xlab=<span class="string">&#x27;t&#x27;</span>, ylab=<span class="string">&#x27;t-1&#x27;</span>)</span></span></span><br><span class="line"><span class="function"><span class="title">cor</span><span class="params">(a, b)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>sort:排序函数</p>
+</blockquote>
+<h3 id="acf图"><a href="#acf图" class="headerlink" title="acf图"></a>acf图</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">acf</span><span class="params">(d)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>多阶滞后自相关图</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/20-ACF.png?x-oss-process=style/moon" alt="Figure20-ACF">
+
+<h2 id="空间自相关"><a href="#空间自相关" class="headerlink" title="空间自相关"></a>空间自相关</h2><p>空间自相关的概念是时间自相关的延伸。时间是一维的，只有朝着一个方向前进。空间对象具有（至少）二维和复杂形状，并且可能不明确如何确定什么是“近”。<br>空间自相关的度量描述了观察值彼此空间位置（无论是点，区域还是栅格单元）的相似程度。 所以我们需要两件事情：观察和位置。<br>变量中的空间自相关可以是外生的（其由另一空间自相关变量，例如降雨引起）或内生（由内部过程引起，例如疾病的传播）。<br>描述空间自相关的常用统计量是莫兰指数，我们将在后面详细讨论。 其他统计量包括包括Geary’s C，对于二进制数据，连接计数索引(join-count index)。半变差函数(semi-variogram)也表示数据集中的空间自相关量（参见插值一章）。</p>
+<h3 id="读取数据"><a href="#读取数据" class="headerlink" title="读取数据"></a>读取数据</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(raster)</span></span></span><br><span class="line"><span class="selector-tag">p</span> &lt;- <span class="built_in">shapefile</span>(system<span class="selector-class">.file</span>(<span class="string">&quot;external/lux.shp&quot;</span>, package=<span class="string">&quot;raster&quot;</span>))</span><br><span class="line"><span class="selector-tag">p</span> &lt;- <span class="selector-tag">p</span><span class="selector-attr">[p$NAME_1==<span class="string">&quot;Diekirch&quot;</span>, ]</span></span><br><span class="line">p<span class="variable">$value</span> &lt;- <span class="built_in">c</span>(<span class="number">10</span>, <span class="number">6</span>, <span class="number">4</span>, <span class="number">11</span>, <span class="number">6</span>)</span><br><span class="line">data<span class="selector-class">.frame</span>(p)</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>2.system.file:获取已注册安装包中的数据文件路径,本地文件夹不用此步。<br>2.shapefile:raster包中读取矢量数据的函数,也可以用readOGR<br>5.查看数据属性表</p>
+</blockquote>
+<h3 id="绘图"><a href="#绘图" class="headerlink" title="绘图"></a>绘图</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">par<span class="punctuation">(</span>mai=c<span class="punctuation">(</span><span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span>,<span class="number">0</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"># par<span class="punctuation">(</span>mai=c<span class="punctuation">(</span><span class="number">1</span>.<span class="number">02</span>,<span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">82</span>,<span class="number">0</span>.<span class="number">42</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">plot<span class="punctuation">(</span>p, col=<span class="number">2</span>:<span class="number">6</span><span class="punctuation">)</span></span><br><span class="line">xy &lt;- coordinates<span class="punctuation">(</span>p<span class="punctuation">)</span></span><br><span class="line">points<span class="punctuation">(</span>xy, cex=<span class="number">6</span>, pch=<span class="number">20</span>, col=&#x27;white&#x27;<span class="punctuation">)</span></span><br><span class="line">text<span class="punctuation">(</span>p, &#x27;ID_2&#x27;, cex=<span class="number">1</span>.<span class="number">5</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.mai：图边距 c(bottom, left, top, right)<br>3.col&#x3D;2:6,颜色2-6<br>4-5.coordinates(p):求p的质心位置<br>5.points()画点<br>6.text():添加文本</p>
+</blockquote>
+<h1 id="相邻多边形"><a href="#相邻多边形" class="headerlink" title="相邻多边形"></a>相邻多边形</h1><h2 id="计算邻接"><a href="#计算邻接" class="headerlink" title="计算邻接"></a>计算邻接</h2><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line"><span class="function"><span class="title">library</span><span class="params">(spdep)</span></span></span><br><span class="line">w &lt;- <span class="built_in">poly2nb</span>(<span class="selector-tag">p</span>, row.names=p<span class="variable">$Id</span>)</span><br><span class="line"><span class="function"><span class="title">class</span><span class="params">(w)</span></span></span><br><span class="line"><span class="selector-tag">summary</span>(w)</span><br><span class="line"><span class="function"><span class="title">str</span><span class="params">(w)</span></span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>2.poly2nb:根据连续边界的区域构建邻居列表<br>3.邻居列表的类别: nb<br>4-5.查看邻接结构</p>
+</blockquote>
+<h2 id="绘制邻接"><a href="#绘制邻接" class="headerlink" title="绘制邻接"></a>绘制邻接</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">plot(p, <span class="attribute">col</span>=<span class="string">&#x27;gray&#x27;</span>, <span class="attribute">border</span>=<span class="string">&#x27;blue&#x27;</span>, <span class="attribute">lwd</span>=2)</span><br><span class="line">plot(w, xy, <span class="attribute">col</span>=<span class="string">&#x27;red&#x27;</span>, <span class="attribute">lwd</span>=2, <span class="attribute">add</span>=<span class="literal">TRUE</span>)</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>6.绘制底图<br>7.在图上画出邻接</p>
+</blockquote>
+<h2 id="空间权重矩阵"><a href="#空间权重矩阵" class="headerlink" title="空间权重矩阵"></a>空间权重矩阵</h2><p>空间权重矩阵反映观测值之间的地理关系的强度。</p>
+<figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">wm &lt;- nb2mat(w, <span class="attribute">style</span>=<span class="string">&#x27;B&#x27;</span>)</span><br><span class="line">wm</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>nb2mat:将邻居列表w转换为<code>二进制矩阵</code></p>
+</blockquote>
+<h1 id="莫兰指数"><a href="#莫兰指数" class="headerlink" title="莫兰指数"></a>莫兰指数</h1><p>不仅是相关系数的扩展版本，重要的是增加了空间权重矩阵。</p>
+<h2 id="手动计算"><a href="#手动计算" class="headerlink" title="手动计算"></a>手动计算</h2><h3 id="计算n-yi-yabr"><a href="#计算n-yi-yabr" class="headerlink" title="计算n yi yabr"></a>计算n yi yabr</h3><figure class="highlight scss"><table><tr><td class="code"><pre><span class="line">n &lt;- <span class="built_in">length</span>(p)</span><br><span class="line"><span class="attribute">y</span> &lt;- <span class="selector-tag">p</span><span class="variable">$value</span></span><br><span class="line">ybar &lt;- <span class="built_in">mean</span>(y)</span><br></pre></td></tr></table></figure>
+
+<h3 id="计算-yi-ybar-yj-ybar"><a href="#计算-yi-ybar-yj-ybar" class="headerlink" title="计算(yi-ybar)*(yj-ybar)"></a>计算(yi-ybar)*(yj-ybar)</h3><ul>
+<li>方法一</li>
+</ul>
+<figure class="highlight css"><table><tr><td class="code"><pre><span class="line">dy &lt;- <span class="attribute">y</span> - ybar</span><br><span class="line"><span class="selector-tag">g</span> &lt;- expand<span class="selector-class">.grid</span>(dy, dy)</span><br><span class="line">yiyj &lt;- <span class="selector-tag">g</span><span class="selector-attr">[,1]</span> * <span class="selector-tag">g</span><span class="selector-attr">[,2]</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>1.计算差值<br>2.生成nrow(dy)<em>nrow(dy)行，两列。第一列，dy个dy；第二列dy个dy[1],y个dy[2],…<br>3.计算yi</em>yj</p>
+</blockquote>
+<ul>
+<li>方法二</li>
+</ul>
+<figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, <span class="number">2</span>)</span><br><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, each = <span class="number">2</span>)       # not the same.</span><br><span class="line"><span class="attribute">rep</span>(<span class="number">1</span>:<span class="number">4</span>, c(<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>,<span class="number">2</span>))     # same as second.</span><br><span class="line"><span class="attribute">yi</span> &lt;- rep(dy, each=n)</span><br><span class="line"><span class="attribute">yj</span> &lt;- rep(dy)</span><br><span class="line"><span class="attribute">yiyj</span> &lt;- yi * yj</span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>1.rep(1:4, 2) <code>1 2 3 4 1 2 3 4</code><br>2.rep(1:4, each &#x3D; 2) <code>1 1 2 2 3 3 4 4</code><br>3.rep(1:4, c(2,2,2,2)) <code>1 1 2 2 3 3 4 4</code></p>
+</blockquote>
+<h3 id="建立矩阵’yiyj’"><a href="#建立矩阵’yiyj’" class="headerlink" title="建立矩阵’yiyj’"></a>建立矩阵’yiyj’</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">pm &lt;- matrix<span class="punctuation">(</span>yiyj, ncol=n<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="计算wij-yi-ybar-yj-ybar"><a href="#计算wij-yi-ybar-yj-ybar" class="headerlink" title="计算wij * (yi-ybar)*(yj-ybar)"></a>计算wij * (yi-ybar)*(yj-ybar)</h3><figure class="highlight clean"><table><tr><td class="code"><pre><span class="line">pmw &lt;- pm * wm</span><br><span class="line">pmw</span><br></pre></td></tr></table></figure>
+
+<h3 id="求和"><a href="#求和" class="headerlink" title="求和"></a>求和</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">spmw &lt;- sum<span class="punctuation">(</span>pmw<span class="punctuation">)</span> </span><br><span class="line">spmw</span><br></pre></td></tr></table></figure>
+
+<h3 id="除以权重和"><a href="#除以权重和" class="headerlink" title="除以权重和"></a>除以权重和</h3><figure class="highlight r"><table><tr><td class="code"><pre><span class="line">smw <span class="operator">&lt;-</span> <span class="built_in">sum</span><span class="punctuation">(</span>wm<span class="punctuation">)</span></span><br><span class="line">sw  <span class="operator">&lt;-</span> spmw <span class="operator">/</span> smw</span><br></pre></td></tr></table></figure>
+
+<h3 id="计算y的逆方差"><a href="#计算y的逆方差" class="headerlink" title="计算y的逆方差"></a>计算y的逆方差</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">vr &lt;- n / sum<span class="punctuation">(</span>dy^<span class="number">2</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="莫兰指数结果"><a href="#莫兰指数结果" class="headerlink" title="莫兰指数结果"></a>莫兰指数结果</h3><figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">MI</span> &lt;- vr * sw</span><br><span class="line"><span class="built_in">MI</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p>这是估计莫兰指数期望的简单方法，即不存在空间自相关时(数据时空间随机的)的莫兰指数。</p>
+</blockquote>
+<h2 id="莫兰函数计算"><a href="#莫兰函数计算" class="headerlink" title="莫兰函数计算"></a>莫兰函数计算</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">ww &lt;-  nb2listw<span class="punctuation">(</span>w, style=&#x27;B&#x27;<span class="punctuation">)</span></span><br><span class="line">ww</span><br><span class="line">moran<span class="punctuation">(</span>p$value, ww, n=length<span class="punctuation">(</span>ww$neighbours<span class="punctuation">)</span>, S0=Szero<span class="punctuation">(</span>ww<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>1.nb2listw:向邻居列表中增加一个权重列表. style&#x3D;’B’代表二进制.<br>3.第一个参数:数据；第二个参数:权重；第三个参数:区域数量；第四个参数：Szero(ww)全局权重总和:权重不为1的个数。</p>
+</blockquote>
+<h2 id="莫兰检验"><a href="#莫兰检验" class="headerlink" title="莫兰检验"></a>莫兰检验</h2><h3 id="基于线性回归的逻辑和假定"><a href="#基于线性回归的逻辑和假定" class="headerlink" title="基于线性回归的逻辑和假定"></a>基于线性回归的逻辑和假定</h3><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">moran.test(p<span class="variable">$value</span>, ww, <span class="attribute">randomisation</span>=<span class="literal">FALSE</span>)</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>参数: 数据  权重   随机假设：FALSE</p>
+</blockquote>
+<h3 id="蒙特卡罗模拟"><a href="#蒙特卡罗模拟" class="headerlink" title="蒙特卡罗模拟"></a>蒙特卡罗模拟</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">moran.mc<span class="punctuation">(</span>p$value, ww, nsim=<span class="number">99</span><span class="punctuation">)</span></span><br><span class="line">rwm &lt;- mat2listw<span class="punctuation">(</span>wm, style=&#x27;W&#x27;<span class="punctuation">)</span></span><br><span class="line">moran.plot<span class="punctuation">(</span>y, rwm<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<blockquote>
+<p>模拟次数为99<br>style&#x3D;’W’: 行标准化<br>绘图,如图21所示：</p>
+</blockquote>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/21-moran-plot.png?x-oss-process=style/moon" alt="Figure21-Moran Plot">
+
+
+
+
+
+
+
+
+
+
+
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>Autocorrelation</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
+        <tag>Moran</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
       </tags>
   </entry>
   <entry>
@@ -1090,88 +1172,6 @@
       </tags>
   </entry>
   <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
-
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Excel</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Java Web Learning Notes</title>
-    <url>/posts/1689a8fa/</url>
-    <content><![CDATA[<ul>
-<li>超链接与图片标记</li>
-<li><abbr title="Cascading Style Sheets">CSS</abbr>样式表</li>
-<li>JavaScript</li>
-<li><abbr title="Java Server Pages">JSP</abbr></li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="Web-前端开发"><a href="#Web-前端开发" class="headerlink" title="Web 前端开发"></a>Web 前端开发</h2><h3 id="1-超链接与图片标记"><a href="#1-超链接与图片标记" class="headerlink" title="1. 超链接与图片标记"></a>1. 超链接与图片标记</h3><p>超链接标记：在网站中实现从一个页面跳转到另一个页面。<br>图片标记:为浏览器的Web页面添加图片。</p>
-<h4 id="超链接标记"><a href="#超链接标记" class="headerlink" title="超链接标记 &lt;a&gt;"></a>超链接标记 <code>&lt;a&gt;</code></h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="图像标记"><a href="#图像标记" class="headerlink" title="图像标记 &lt;img&gt;"></a>图像标记 <code>&lt;img&gt;</code></h4><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">&lt;img <span class="attribute">src</span>=<span class="string">&quot;url&quot;</span> <span class="attribute">width</span>=<span class="string">&quot;value&quot;</span> <span class="attribute">height</span>=<span class="string">&quot;&quot;</span> <span class="attribute">border</span>=<span class="string">&quot;&quot;</span> <span class="attribute">alt</span>=<span class="string">&quot;提示文字&quot;</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h3 id="2-CSS-Cascading-Style-Sheets-样式表"><a href="#2-CSS-Cascading-Style-Sheets-样式表" class="headerlink" title="2. CSS(Cascading Style Sheets)样式表"></a>2. CSS(Cascading Style Sheets)样式表</h3><p>重新定义HTML页面的文字显示样式。</p>
-<h4 id="链接外部"><a href="#链接外部" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">link</span> <span class="attr">rel</span>=<span class="string">&quot;stylesheet&quot;</span> <span class="attr">href</span>=<span class="string">&quot;my.css&quot;</span>&gt;</span>  <span class="comment">&lt;!-- 页面引入CSS样式表 --&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="3-JavaScript脚本语言"><a href="#3-JavaScript脚本语言" class="headerlink" title="3. JavaScript脚本语言"></a>3. JavaScript脚本语言</h3><p>JavaScript 是一种基于对象和事件驱动并具有安全性能的解释型脚本语言。<br>不需要编译，直接嵌入在HTML页面中，把静态页面转变成支持用户交互并响应应用事件的动态页面。</p>
-<h4 id="页面嵌入"><a href="#页面嵌入" class="headerlink" title="页面嵌入"></a>页面嵌入</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span>&gt;</span><span class="language-javascript"></span></span><br><span class="line"><span class="language-javascript">    <span class="keyword">var</span> now=<span class="keyword">new</span> <span class="title class_">Date</span>(); <span class="comment">//获取Date对象的一个实例</span></span></span><br><span class="line"><span class="language-javascript"></span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="链接外部-1"><a href="#链接外部-1" class="headerlink" title="链接外部"></a>链接外部</h4><figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">script</span> <span class="attr">language</span>=<span class="string">&quot;javascript&quot;</span> <span class="attr">src</span>=<span class="string">&quot;javascript.js&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">script</span>&gt;</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="注释"><a href="#注释" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>单行注释:</strong>  &#x2F;&#x2F; 注释文本</li>
-<li><strong>多行注释:</strong>  &#x2F;* 注释文本 *&#x2F;</li>
-</ul>
-<h3 id="4-JSP"><a href="#4-JSP" class="headerlink" title="4. JSP"></a>4. JSP</h3><h4 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h4><ul>
-<li><strong>JSP(Java Server Pages):</strong> 是由 Sun 公司倡导许多公司参与而剪辑的动态网页技术标准。</li>
-<li><strong>JSP网页:</strong> <code>HTMAL代码</code>嵌入<code>Java代码片段(Scriptlet)</code>和<code>JSP标签</code>构成。</li>
-</ul>
-<h4 id="JSP页面-5元素"><a href="#JSP页面-5元素" class="headerlink" title="JSP页面-5元素"></a>JSP页面-5元素</h4><p>主要由指令标签、HTML标记语言、注释、嵌入Java代码、JSP动作标签五个元素组成。</p>
-<h4 id="注释-1"><a href="#注释-1" class="headerlink" title="注释"></a>注释</h4><ul>
-<li><strong>Java代码注释:</strong></li>
-</ul>
-<figure class="highlight mel"><table><tr><td class="code"><pre><span class="line">&lt;%</span><br><span class="line"><span class="comment">//单行注释</span></span><br><span class="line"><span class="comment">/*</span></span><br><span class="line"><span class="comment">多行注释</span></span><br><span class="line"><span class="comment">*/</span></span><br><span class="line">%&gt;</span><br><span class="line"></span><br><span class="line">&lt;% <span class="comment">/**JavaDoc注释，用于成员注释*/</span> %&gt;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><p><strong>JSP注释:</strong> <code>&lt;%-- 注释文本 --%&gt;</code>,浏览器查看网页源码看不到注释内容。</p>
-</li>
-<li><p><strong>HTML注释:</strong><code>&lt;!-- 注释文本 --&gt;</code>，浏览器查看网页源码可以看到注释内容。</p>
-<ul>
-<li><strong>快捷键:</strong> <kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>Front-end</category>
-        <category>Java Web</category>
-      </categories>
-      <tags>
-        <tag>Front-end</tag>
-        <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？</title>
     <url>/posts/a7e4b912/</url>
     <content><![CDATA[<p>用大模型批量读文献一段时间后，很多科研人都会遇到一种很诡异的体感：</p>
@@ -1281,37 +1281,6 @@
       <tags>
         <tag>Remote Sensing</tag>
         <tag>Impact Factors</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -1494,6 +1463,37 @@
       </categories>
       <tags>
         <tag>Python</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
+
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Crawler</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -1736,61 +1736,6 @@
         <tag>资料分享</tag>
         <tag>书籍代码</tag>
         <tag>书单</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
-
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
-
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
-      </categories>
-      <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
       </tags>
   </entry>
   <entry>
@@ -2196,6 +2141,82 @@
       </tags>
   </entry>
   <entry>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>如果“苏格拉底”会说话</title>
+    <url>/posts/dbf3ad77/</url>
+    <content><![CDATA[<ul>
+<li>哲学思考</li>
+<li>人物关系</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>实用资料官方链接</title>
     <url>/posts/1ec1a7b2/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -2230,27 +2251,6 @@
       <tags>
         <tag>Resources</tag>
         <tag>Link</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>如果“苏格拉底”会说话</title>
-    <url>/posts/dbf3ad77/</url>
-    <content><![CDATA[<ul>
-<li>哲学思考</li>
-<li>人物关系</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
       </tags>
   </entry>
   <entry>
@@ -2607,45 +2607,6 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2792,6 +2753,45 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
