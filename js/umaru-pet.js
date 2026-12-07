@@ -207,7 +207,9 @@
             left: 'auto',
             right: '4px',
             top: '50%',
-            transform: 'translateY(-52%)'
+            bottom: 'auto',
+            height: 'auto',
+            transform: 'translateY(-50%)'
           },
           items: [
             {
@@ -331,9 +333,9 @@
           {
             name: 'umaru',
             path: 'https://cdn.jsdelivr.net/gh/evrstr/live2d-widget-models/live2d_evrstr/umaru/model.json',
-            position: [-4, 34],
+            position: [8, 34],
             scale: 0.132,
-            stageStyle: { height: 244, width: 186 }
+            stageStyle: { height: 244, width: 158 }
           }
         ]
       });
