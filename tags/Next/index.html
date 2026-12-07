@@ -65,6 +65,7 @@
 
 
   
+  <script data-pjax async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
 
 
@@ -287,6 +288,24 @@
     <span title="站点阅读时长">1:35</span>
   </span>
 </div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
   <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
   </div>
 
@@ -453,6 +472,26 @@
       e.stopPropagation();
       var act = btn.getAttribute('data-act');
       if (act === 'prev') {
+        window.__isaiahAPlayer.skipBack();
+      } else if (act === 'next') {
+        window.__isaiahAPlayer.skipForward();
+      } else if (act === 'collapse' && dock) {
+        userExpandedMobile = false;
+        dock.classList.add('is-collapsed');
+      }
+    });
+  }
+})();
+</script>
+
+<!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
+<script defer src="/js/umaru-pet.js"></script>
+<!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
+<script defer src="/js/diy-effects.js"></script>
+
+</body>
+</html>
+ if (act === 'prev') {
         window.__isaiahAPlayer.skipBack();
       } else if (act === 'next') {
         window.__isaiahAPlayer.skipForward();
