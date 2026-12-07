@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #391ba3;
+    background: #20a4ff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -1905,12 +1905,6 @@ pre code {
   display: inline-block;
   margin: 0 5px;
   animation: icon-animate 1.33s ease-in-out infinite;
-}
-.busuanzi-count #busuanzi_container_site_uv {
-  display: none;
-}
-.busuanzi-count #busuanzi_container_site_pv {
-  display: none;
 }
 @keyframes icon-animate {
   0%, 100% {
@@ -2389,9 +2383,6 @@ pre code {
 .post-meta-break {
   flex-basis: 100%;
   height: 0;
-}
-#busuanzi_container_page_pv {
-  display: none;
 }
 .post-nav {
   border-top: 1px solid #eee;
@@ -3055,7 +3046,6 @@ header.header {
     color: var(--text-color);
     margin-top: 12px;
     max-height: calc(100vh - 24px);
-    visibility: hidden;
   }
   .site-state-item {
     padding: 0 10px;
@@ -3223,17 +3213,21 @@ header.header {
     padding: 36px 48px !important;
   }
   .sidebar-inner {
-    padding: 14px 12px !important;
+    padding: 12px 12px 14px !important;
     margin-bottom: 92px;
+    max-height: calc(100vh - 106px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148,163,184,0.35) transparent;
   }
   .site-author-name {
     margin-top: 6px !important;
   }
   .site-state {
-    margin-top: 8px !important;
+    margin-top: 6px !important;
   }
   .links-of-author {
-    margin-top: 10px !important;
+    margin-top: 8px !important;
   }
 }
 .post-body {
@@ -3251,7 +3245,7 @@ header.header {
 .post-toc {
   font-size: 0.81rem;
   line-height: 1.38;
-  max-height: calc(100vh - 235px);
+  max-height: calc(100vh - 285px);
   overflow-y: auto;
   padding: 2px 4px 4px 2px;
   scrollbar-width: thin;
@@ -3342,6 +3336,52 @@ mjx-container svg,
 .math-block {
   line-height: 1.4;
 }
+.math-inline {
+  margin: 0 3px !important;
+  vertical-align: -0.06em !important;
+}
+.code-container .copy-btn,
+.highlight .copy-btn {
+  opacity: 0.68 !important;
+  transition: opacity 0.18s ease, background 0.18s ease !important;
+}
+.code-container:hover .copy-btn,
+.highlight:hover .copy-btn,
+.code-container .copy-btn:hover,
+.highlight .copy-btn:hover {
+  opacity: 1 !important;
+}
+.post-meta {
+  display: flex !important;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 14px;
+}
+.post-meta-item {
+  display: inline-flex;
+  align-items: center;
+}
+.post-meta-item + .post-meta-item::before {
+  display: none !important;
+  content: none !important;
+}
+@media (max-width: 767px) {
+  .post-body table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .post-body table th {
+    white-space: nowrap;
+  }
+  .post-body table td {
+    min-width: 96px;
+  }
+}
 #global-aplayer-dock {
   position: fixed;
   bottom: 12px;
@@ -3383,8 +3423,11 @@ mjx-container svg,
   position: relative !important;
 }
 #global-aplayer-dock .aplayer .aplayer-info .aplayer-music {
-  padding-right: 48px !important;
+  padding-right: 52px !important;
   margin-bottom: 6px;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
 }
 #global-aplayer-dock .aplayer-skip-btns {
   position: absolute;
@@ -3817,7 +3860,31 @@ mjx-container svg,
 .umaru-btn.secondary:hover {
   background: rgba(55,60,70,0.96);
 }
+@media (min-width: 992px) and (max-width: 1440px) {
+  #umaru-pet-root {
+    right: 6px;
+    bottom: 12px;
+    transform: scale(0.82);
+    transform-origin: bottom right;
+  }
+  #umaru-pet-root.is-docked {
+    transform: translateX(92px) scale(0.82);
+  }
+  #umaru-pet-root.is-docked:hover {
+    transform: translateX(70px) scale(0.82);
+  }
+  #umaru-pet-root .umaru-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: center;
+    max-width: 136px;
+  }
+}
 @media (max-width: 991px) {
+  footer.footer {
+    padding-bottom: 70px !important;
+  }
   #umaru-pet-root {
     right: 8px;
     bottom: 78px;
@@ -3872,7 +3939,8 @@ mjx-container svg,
 .out-img-topic img.img-topic {
   display: block;
   width: 100%;
-  max-height: 320px;
+  aspect-ratio: 16/9;
+  max-height: 300px;
   object-fit: cover;
   border-radius: 10px;
   margin: 0 !important;

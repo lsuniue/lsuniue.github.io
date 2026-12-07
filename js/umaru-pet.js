@@ -8,10 +8,10 @@
   var IDLE_SLEEP_MS = 45000;
 
   var SPRITES = {
-    elegant: '/images/pet/pet-elegant-hug.png',
-    read: '/images/pet/pet-read.png',
+    elegant: '/images/pet/pet-elegant-hug.png?v=20261207g',
+    read: '/images/pet/pet-read.png?v=20261207g',
     chibi: '/images/pet/pet-chibi.png',
-    himouto: '/images/pet/pet-himouto-tall.png',
+    himouto: '/images/pet/pet-himouto-tall.png?v=20261207g',
     music: '/images/pet/pet-music.png',
     sleep: '/images/pet/pet-sleep.png'
   };
@@ -20,7 +20,7 @@
   var ELEGANT_OUTFITS = [
     {
       state: 'elegant',
-      src: '/images/pet/pet-elegant-hug.png',
+      src: '/images/pet/pet-elegant-hug.png?v=20261207g',
       quotes: [
         '早安～完美优等生土间埋上线！怀里这个小家伙可不是我哦 😉🥤',
         '酒红校服 + 怀抱迷你干物妹，点我可以换 4 套不同穿搭哦 ✨',
@@ -29,7 +29,7 @@
     },
     {
       state: 'elegant',
-      src: '/images/pet/pet-elegant-casual.png',
+      src: '/images/pet/pet-elegant-casual.png?v=20261207g',
       quotes: [
         '周末换上天蓝连衣裙，带上小仓鼠包和奶茶逛博客啦 🧋✨',
         '今天也要优雅地写代码和读论文呀～点我继续换装！',
@@ -38,7 +38,7 @@
     },
     {
       state: 'elegant',
-      src: '/images/pet/pet-elegant-uniform.png',
+      src: '/images/pet/pet-elegant-uniform.png?v=20261207g',
       quotes: [
         'Wink ✌️ 元气满满！点「变干物妹」或播放左侧音乐解锁隐藏形态～',
         '今天的夏装校服红领结也很精神呢 ✨'
@@ -46,7 +46,7 @@
     },
     {
       state: 'read',
-      src: '/images/pet/pet-read.png',
+      src: '/images/pet/pet-read.png?v=20261207g',
       quotes: [
         '换上秋日粉开衫与金丝眼镜，认真精读长文模式开启 📖✨',
         '这篇笔记干货满满，慢慢消化哦～',
@@ -124,7 +124,7 @@
     '<div class="umaru-bubble" id="umaru-bubble"></div>',
     '<div class="umaru-stage" id="umaru-stage" title="点击互动 / 唤醒小埋">',
     '  <div class="umaru-puff" id="umaru-puff"></div>',
-    '  <img class="umaru-sprite" id="umaru-sprite" alt="干物妹多形态互动宠物" />',
+    '  <img class="umaru-sprite" id="umaru-sprite" src="/images/pet/pet-chibi.png" alt="干物妹多形态互动宠物" />',
     '</div>',
     '<div class="umaru-controls">',
     '  <button class="umaru-btn" id="umaru-toggle-mode" type="button">变干物妹</button>',
@@ -158,7 +158,8 @@
   var currentState = baseMode;
   var savedDock = localStorage.getItem(STORAGE_DOCK);
   var isNarrowViewport = function () { return window.innerWidth < 992; };
-  var docked = savedDock !== null ? savedDock === '1' : isNarrowViewport();
+  // Always start neatly docked on mobile/tablet (<992px) so pet never covers reading text or footer
+  var docked = isNarrowViewport() ? true : (savedDock === '1');
   var engine = localStorage.getItem(STORAGE_ENGINE) === 'live2d' ? 'live2d' : 'sprite';
   var musicPlaying = false;
   var bubbleTimer = null;
@@ -325,6 +326,7 @@
               title: '随缘逛一篇好文 🎲',
               onClick: function (oml2d) {
                 var featured = [
+                  { title: '别让 AI 偷走你的科学直觉：科研读文献的边界在哪里？', url: '/posts/a7e4b912/' },
                   { title: 'Machine Learning 核心原理与 XGBoost', url: '/posts/c5317df1/' },
                   { title: 'Spatial Visualization with ggplot2', url: '/posts/bc13a62d/' },
                   { title: 'Spatial autocorrelation', url: '/posts/5f35651b/' },
@@ -596,11 +598,13 @@
     window.addEventListener(ev, resetIdleTimer, { passive: true });
   });
 
-  // Boot initial state (do not overwrite desktop dock preference on automatic narrow-screen docking)
+  // Boot initial state (auto-dock cleanly whenever viewport shrinks below 992px)
   applyDock(docked, false);
   window.addEventListener('resize', function () {
-    if (localStorage.getItem(STORAGE_DOCK) === null) {
-      applyDock(isNarrowViewport(), false);
+    if (isNarrowViewport()) {
+      applyDock(true, false);
+    } else {
+      applyDock(localStorage.getItem(STORAGE_DOCK) === '1', false);
     }
   });
   if (engine === 'live2d') {
