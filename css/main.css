@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ff3;
+    background: #6cff62;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -4163,6 +4163,20 @@ mjx-container svg,
   display: inline-block;
   margin: 0 5px;
   animation: footer-heart-beat 1.35s ease-in-out infinite, footer-heart-rainbow 6s linear infinite !important;
+}
+.post-meta-container .post-description {
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: #666;
+  max-width: 600px;
+  margin: 14px auto 0;
+  padding: 0 8px;
+  text-wrap: balance;
+}
+@media (prefers-color-scheme: dark) {
+  .post-meta-container .post-description {
+    color: #b5bac6;
+  }
 }
 @keyframes oml2d-hop-bounce {
   0%, 100% {
