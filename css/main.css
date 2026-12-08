@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #2803ff;
+    background: #2d33d9;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -4186,12 +4186,13 @@ mjx-container svg,
 .posts-expand .post-header .post-meta-container .post-description::before {
   content: '摘要 · ABSTRACT';
   display: block;
-  margin-bottom: 5px;
-  font-size: 0.72rem;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  line-height: 1.4;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: #d35400;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 @media (prefers-color-scheme: dark) {
   .posts-expand .post-header .post-meta-container .post-description {

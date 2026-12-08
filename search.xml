@@ -134,48 +134,6 @@
       </tags>
   </entry>
   <entry>
-    <title>中科院城环所毕业论文Latex模板</title>
-    <url>/posts/58f43728/</url>
-    <content><![CDATA[<ul>
-<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
-<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
-<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
-<li><p>英文封面中的“By”改为小写“by”</p>
-</li>
-<li><p>图目录 &#x2F; 表目录名称修改</p>
-</li>
-<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
-</li>
-<li><p>增加了经费支持页面及使用说明</p>
-</li>
-<li><p>删去了参考文献中作者名字之间的空格</p>
-</li>
-</ul>
-<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
-<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
-<p>原标题使用：(标题从1, 2, 3开始)</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
-
-<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
-<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
-
-
-]]></content>
-      <categories>
-        <category>IUE</category>
-        <category>Latex</category>
-      </categories>
-      <tags>
-        <tag>Latex</tag>
-        <tag>IUE</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Introduction to Use Python in Arcgis</title>
     <url>/posts/ebfecfce/</url>
     <content><![CDATA[<ul>
@@ -228,6 +186,128 @@
       <tags>
         <tag>Spatial Analysis</tag>
         <tag>Arcgis</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>中科院城环所毕业论文Latex模板</title>
+    <url>/posts/58f43728/</url>
+    <content><![CDATA[<ul>
+<li>2020 IUE毕业学位论文Latex模板下载地址：<a href="https://github.com/FirstPotato/IUE-Thesis">IUE-thesis</a></li>
+<li>参考<a href="https://github.com/mohuangrui/ucasthesis">ucasthesis</a> 国科大学位论文 LaTeX 模板最新样式</li>
+<li>调整后适应了中科院城市环境研究所学位论文格式要求</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h2 id="已调整格式："><a href="#已调整格式：" class="headerlink" title="已调整格式："></a>已调整格式：</h2><ul>
+<li><p>英文封面中的“By”改为小写“by”</p>
+</li>
+<li><p>图目录 &#x2F; 表目录名称修改</p>
+</li>
+<li><p>添加目录部分图表标题前的“图”字与“表”字</p>
+</li>
+<li><p>增加了经费支持页面及使用说明</p>
+</li>
+<li><p>删去了参考文献中作者名字之间的空格</p>
+</li>
+</ul>
+<h2 id="可手动调整格式："><a href="#可手动调整格式：" class="headerlink" title="可手动调整格式："></a>可手动调整格式：</h2><p>标题默认分级从1开始，让小标题从(1)开始：</p>
+<p>在\begin{enumerate}下方加入一行 <code>\renewcommand&#123;\labelenumi&#125;&#123;(\theenumi)&#125;</code>：</p>
+<p>原标题使用：(标题从1, 2, 3开始)</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">\begin&#123;enumerate&#125;</span><br><span class="line">	\<span class="built_in">item</span> your <span class="built_in">text</span></span><br><span class="line">\<span class="keyword">end</span>&#123;enumerate&#125;</span><br></pre></td></tr></table></figure>
+
+<p>修改标题后：(标题从(1)，(2)，(3)开始)</p>
+<figure class="highlight dust"><table><tr><td class="code"><pre><span class="line"><span class="language-xml">\begin</span><span class="template-variable">&#123;enumerate&#125;</span><span class="language-xml"></span></span><br><span class="line"><span class="language-xml">	\renewcommand</span><span class="template-variable">&#123;\labelenumi&#125;</span><span class="template-variable">&#123;(\theenumi)&#125;</span><span class="language-xml">%- 给标题添加括号</span></span><br><span class="line"><span class="language-xml">	\item your text</span></span><br><span class="line"><span class="language-xml">\end</span><span class="template-variable">&#123;enumerate&#125;</span></span><br></pre></td></tr></table></figure>
+
+
+]]></content>
+      <categories>
+        <category>IUE</category>
+        <category>Latex</category>
+      </categories>
+      <tags>
+        <tag>Latex</tag>
+        <tag>IUE</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to Spatial Analysis in R</title>
+    <url>/posts/c7753c6c/</url>
+    <content><![CDATA[<ul>
+<li>前言</li>
+<li>R语言简介</li>
+<li>入门介绍<ul>
+<li>软件安装</li>
+<li>安装包介绍</li>
+<li>帮助</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>本教程是分析R中空间数据的一个简介，特别是通过使用R进行地图制作<strong>base</strong>图形和R的各种专用地图制作包，如<strong>tmap</strong>和<strong>leftlet</strong>。它介绍使用R作为快速，用户友好和非常强大的命令行<abbr title="Geographic Information System">GIS</abbr> 的基础知识。</p>
+<p>如果没有之前没有用过R，可以参考R的入门教程，例如<a href="https://cran.r-project.org/doc/contrib/Horton+Pruim+Kaplan_MOSAIC-StudentGuide.pdf">A Student’s Guide to R</a> (Horton,Pruim and Kaplan,2015)或R的官方教程：<a href="https://bookdown.org/csgillespie/efficientR/">Efficient R Programming</a>(Gillespie and Lovelace,2016)。</p>
+<p>教程分为五个部分：<br>1.	简介：提供R的语法指南和准备教程<br>2. R中的空间数据：描述了R中的基本空间函数<br>3. 创建和操纵空间数据：包括改变投影，裁剪和空间连接<br>4. 使用<strong>tmap</strong>，<strong>ggplot2</strong>和<strong>leaflet</strong>制作地图：本节演示了更多地图制作的高级可视化工具<br>5. 进一步用R进行空间分析：汇总相关学习资源。</p>
+<h1 id="R语言简介"><a href="#R语言简介" class="headerlink" title="R语言简介"></a>R语言简介</h1><h2 id="什么是-R"><a href="#什么是-R" class="headerlink" title="什么是 R?"></a>什么是 R?</h2><ul>
+<li>是进行数据分析、统计计算和作图的软件环境</li>
+<li>是一门能用简短的几行代码完成数据分析的编程语言</li>
+</ul>
+<h2 id="为什么选择-R"><a href="#为什么选择-R" class="headerlink" title="为什么选择 R?"></a>为什么选择 R?</h2><ul>
+<li>免费(开源项目)</li>
+<li>广泛使用<ul>
+<li>全世界超过2百万的用户</li>
+<li>功能不断丰富与发展</li>
+<li>很多开放的社区资源</li>
+</ul>
+</li>
+<li>很容易的重新运行和调整以前的工作</li>
+<li>很好的图形和可视化</li>
+</ul>
+<h2 id="其他数据分析软件"><a href="#其他数据分析软件" class="headerlink" title="其他数据分析软件"></a>其他数据分析软件</h2><p>SAS, Stata, SPSS, Excel, MATLAB, Minitab, Pandas.</p>
+<h2 id="R语言应用前景"><a href="#R语言应用前景" class="headerlink" title="R语言应用前景"></a>R语言应用前景</h2><p>R语言的贡献包已经达到了10328个，基本能代替其他大部分的统计软件进行统计分析，当前已实现很多空间分析功能，相关空间分析包仍在github不断开发中。</p>
+<h1 id="入门介绍"><a href="#入门介绍" class="headerlink" title="入门介绍"></a>入门介绍</h1><h2 id="软件要求"><a href="#软件要求" class="headerlink" title="软件要求"></a>软件要求</h2><p>这个教程需要用到R和RStudio软件，最新版下载地址：<a href="http://cran.r-project.org/">R</a>和<a href="http://www.rstudio.com/">RStudio</a>(点击下划线下载)。</p>
+<h2 id="安装包介绍"><a href="#安装包介绍" class="headerlink" title="安装包介绍"></a>安装包介绍</h2><p>本教程涉及的安装包如下：</p>
+<ul>
+<li><strong>ggmap</strong>: ggplot2的扩展</li>
+<li><a href="https://cran.r-project.org/web/packages/rgdal/rgdal.pdf"><strong>rgdal</strong></a>: R与流行的C &#x2F; C ++空间数据处理库gdal的接口</li>
+<li><a href="https://cran.r-project.org/web/packages/rgeos/rgeos.pdf"><strong>rgeos</strong></a>: R与强大的矢量数据处理库geos的接口</li>
+<li><strong>maptools</strong>: 提供多种绘图函数</li>
+<li><strong>dplyr</strong> and <strong>tidyr</strong>: 简化数据处理步骤包</li>
+<li><strong>tmap</strong>: 新开发的快速制图包</li>
+</ul>
+<h2 id="代码注释"><a href="#代码注释" class="headerlink" title="代码注释"></a>代码注释</h2><p>养成用英文注释代码的习惯，注释方法： <kbd>#</kbd> + <kbd>space</kbd> + <code>注释说明</code>,注释位于<strong>命令行上方一行</strong>或<strong>命令行</strong>之后，如下:</p>
+<figure class="highlight gml"><table><tr><td class="code"><pre><span class="line"># Genarate data</span><br><span class="line"><span class="variable language_">x</span> &lt;- <span class="number">1</span>:<span class="number">400</span> </span><br><span class="line"><span class="variable language_">y</span> &lt;- <span class="built_in">sin</span>(<span class="variable language_">x</span>/<span class="number">10</span>) * <span class="built_in">exp</span>(<span class="variable language_">x</span> * <span class="number">-0.01</span>) </span><br><span class="line">plot(<span class="variable language_">x</span>,<span class="variable language_">y</span>) # plot the result</span><br></pre></td></tr></table></figure>
+
+<p>结果如图1所示：</p>
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/1-basic-plot-001.jpg?x-oss-process=style/moon" alt="Figure1-Basic plot of x and y">
+
+<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以<strong>ggplot2</strong>为例）可以通过**library(ggplot2)**直接加载。</p>
+<ul>
+<li><h4 id="单个注册与加载"><a href="#单个注册与加载" class="headerlink" title="单个注册与加载"></a>单个注册与加载</h4></li>
+</ul>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">install.packages<span class="punctuation">(</span><span class="string">&quot;ggplot2&quot;</span><span class="punctuation">)</span> # install</span><br><span class="line">library<span class="punctuation">(</span>ggplot2<span class="punctuation">)</span>           # library</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li><h4 id="批量注册与加载"><a href="#批量注册与加载" class="headerlink" title="批量注册与加载"></a>批量注册与加载</h4></li>
+</ul>
+<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">x &lt;- c<span class="punctuation">(</span><span class="string">&quot;ggmap&quot;</span>, <span class="string">&quot;rgdal&quot;</span>, <span class="string">&quot;rgeos&quot;</span>, <span class="string">&quot;maptools&quot;</span>, <span class="string">&quot;dplyr&quot;</span>, <span class="string">&quot;tidyr&quot;</span>, <span class="string">&quot;tmap&quot;</span><span class="punctuation">)</span></span><br><span class="line">install.packages<span class="punctuation">(</span>x<span class="punctuation">)</span> # warning: this may take <span class="keyword">a</span> number of minutes</span><br><span class="line">lapply<span class="punctuation">(</span>x, library, character.only = TRUE<span class="punctuation">)</span> # load the required packages</span><br></pre></td></tr></table></figure>
+
+<h2 id="帮助"><a href="#帮助" class="headerlink" title="帮助"></a>帮助</h2><p>在命令行窗口依次输入并分别运行以下三个命令：</p>
+<figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">help</span>(<span class="keyword">plot</span>)</span><br><span class="line">?<span class="keyword">plot</span></span><br><span class="line">??regression</span><br></pre></td></tr></table></figure>
+<blockquote>
+<p><strong>help(plot)<strong>或</strong>?plot</strong>查看函数plot的具体说明<br><strong>??regression</strong>查找与regression有关的库或安装包</p>
+</blockquote>
+<h1 id="References"><a href="#References" class="headerlink" title="References"></a>References</h1><p>Lovelace, R., &amp; Cheshire, J. (2014). Introduction to visualising spatial data in R. National Centre for Research<br>Methods Working Papers, 14(03). Retrieved from <a href="https://github.com/Robinlovelace/Creating-maps-in-R">https://github.com/Robinlovelace/Creating-maps-in-R</a><br>Bivand, R. S., Pebesma, E. J., &amp; Rubio, V. G. (2013). Applied spatial data analysis with R. Springer. 2nd ed.<br>Cheshire, J., &amp; Lovelace, R. (2015). Spatial data visualisation with R. In C. Brunsdon &amp; A. Singleton (Eds.),<br>Geocomputation (pp. 1–14). SAGE Publications. Retrieved from <a href="https://github.com/geocomPP/sdv">https://github.com/geocomPP/sdv</a> . Full<br>chapter available from <a href="https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R">https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R</a><br>Dorman, M. (2014). Learning R for Geospatial Analysis. Packt Publishing Ltd.<br>Gillespie, Colin, and Robin Lovelace. 2016. Efficient R Programming: A Practical Guide to Smarter<br>Programming. O’Reilly Media. <a href="https://csgillespie.github.io/efficientR/">https://csgillespie.github.io/efficientR/</a>.<br>Kabacoff, R. (2011). R in Action. Manning Publications Co.<br>Lamigueiro, O. P. (2012). solaR: Solar Radiation and Photovoltaic Systems with R. Journal of Statistical<br>Software, 50(9), 1–32. Retrieved from <a href="http://www.jstatsoft.org/v50/i09">http://www.jstatsoft.org/v50/i09</a><br>Wickham, H. (2014). Tidy data. The Journal of Statistical Software, 14(5), Retrieved from <a href="http://www.jstatsoft.org/v59/i10">http://www.jstatsoft.org/v59/i10</a><br>Wilkinson, L. (2005). The grammar of graphics. Springer.</p>
+]]></content>
+      <categories>
+        <category>Spatial Analysis</category>
+        <category>RStudio</category>
+        <category>Introduction</category>
+      </categories>
+      <tags>
+        <tag>Spatial Analysis</tag>
+        <tag>RStudio</tag>
       </tags>
   </entry>
   <entry>
@@ -337,86 +417,6 @@
         <tag>Spatial Analysis</tag>
         <tag>RStudio</tag>
         <tag>sapply</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to Spatial Analysis in R</title>
-    <url>/posts/c7753c6c/</url>
-    <content><![CDATA[<ul>
-<li>前言</li>
-<li>R语言简介</li>
-<li>入门介绍<ul>
-<li>软件安装</li>
-<li>安装包介绍</li>
-<li>帮助</li>
-</ul>
-</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>本教程是分析R中空间数据的一个简介，特别是通过使用R进行地图制作<strong>base</strong>图形和R的各种专用地图制作包，如<strong>tmap</strong>和<strong>leftlet</strong>。它介绍使用R作为快速，用户友好和非常强大的命令行<abbr title="Geographic Information System">GIS</abbr> 的基础知识。</p>
-<p>如果没有之前没有用过R，可以参考R的入门教程，例如<a href="https://cran.r-project.org/doc/contrib/Horton+Pruim+Kaplan_MOSAIC-StudentGuide.pdf">A Student’s Guide to R</a> (Horton,Pruim and Kaplan,2015)或R的官方教程：<a href="https://bookdown.org/csgillespie/efficientR/">Efficient R Programming</a>(Gillespie and Lovelace,2016)。</p>
-<p>教程分为五个部分：<br>1.	简介：提供R的语法指南和准备教程<br>2. R中的空间数据：描述了R中的基本空间函数<br>3. 创建和操纵空间数据：包括改变投影，裁剪和空间连接<br>4. 使用<strong>tmap</strong>，<strong>ggplot2</strong>和<strong>leaflet</strong>制作地图：本节演示了更多地图制作的高级可视化工具<br>5. 进一步用R进行空间分析：汇总相关学习资源。</p>
-<h1 id="R语言简介"><a href="#R语言简介" class="headerlink" title="R语言简介"></a>R语言简介</h1><h2 id="什么是-R"><a href="#什么是-R" class="headerlink" title="什么是 R?"></a>什么是 R?</h2><ul>
-<li>是进行数据分析、统计计算和作图的软件环境</li>
-<li>是一门能用简短的几行代码完成数据分析的编程语言</li>
-</ul>
-<h2 id="为什么选择-R"><a href="#为什么选择-R" class="headerlink" title="为什么选择 R?"></a>为什么选择 R?</h2><ul>
-<li>免费(开源项目)</li>
-<li>广泛使用<ul>
-<li>全世界超过2百万的用户</li>
-<li>功能不断丰富与发展</li>
-<li>很多开放的社区资源</li>
-</ul>
-</li>
-<li>很容易的重新运行和调整以前的工作</li>
-<li>很好的图形和可视化</li>
-</ul>
-<h2 id="其他数据分析软件"><a href="#其他数据分析软件" class="headerlink" title="其他数据分析软件"></a>其他数据分析软件</h2><p>SAS, Stata, SPSS, Excel, MATLAB, Minitab, Pandas.</p>
-<h2 id="R语言应用前景"><a href="#R语言应用前景" class="headerlink" title="R语言应用前景"></a>R语言应用前景</h2><p>R语言的贡献包已经达到了10328个，基本能代替其他大部分的统计软件进行统计分析，当前已实现很多空间分析功能，相关空间分析包仍在github不断开发中。</p>
-<h1 id="入门介绍"><a href="#入门介绍" class="headerlink" title="入门介绍"></a>入门介绍</h1><h2 id="软件要求"><a href="#软件要求" class="headerlink" title="软件要求"></a>软件要求</h2><p>这个教程需要用到R和RStudio软件，最新版下载地址：<a href="http://cran.r-project.org/">R</a>和<a href="http://www.rstudio.com/">RStudio</a>(点击下划线下载)。</p>
-<h2 id="安装包介绍"><a href="#安装包介绍" class="headerlink" title="安装包介绍"></a>安装包介绍</h2><p>本教程涉及的安装包如下：</p>
-<ul>
-<li><strong>ggmap</strong>: ggplot2的扩展</li>
-<li><a href="https://cran.r-project.org/web/packages/rgdal/rgdal.pdf"><strong>rgdal</strong></a>: R与流行的C &#x2F; C ++空间数据处理库gdal的接口</li>
-<li><a href="https://cran.r-project.org/web/packages/rgeos/rgeos.pdf"><strong>rgeos</strong></a>: R与强大的矢量数据处理库geos的接口</li>
-<li><strong>maptools</strong>: 提供多种绘图函数</li>
-<li><strong>dplyr</strong> and <strong>tidyr</strong>: 简化数据处理步骤包</li>
-<li><strong>tmap</strong>: 新开发的快速制图包</li>
-</ul>
-<h2 id="代码注释"><a href="#代码注释" class="headerlink" title="代码注释"></a>代码注释</h2><p>养成用英文注释代码的习惯，注释方法： <kbd>#</kbd> + <kbd>space</kbd> + <code>注释说明</code>,注释位于<strong>命令行上方一行</strong>或<strong>命令行</strong>之后，如下:</p>
-<figure class="highlight gml"><table><tr><td class="code"><pre><span class="line"># Genarate data</span><br><span class="line"><span class="variable language_">x</span> &lt;- <span class="number">1</span>:<span class="number">400</span> </span><br><span class="line"><span class="variable language_">y</span> &lt;- <span class="built_in">sin</span>(<span class="variable language_">x</span>/<span class="number">10</span>) * <span class="built_in">exp</span>(<span class="variable language_">x</span> * <span class="number">-0.01</span>) </span><br><span class="line">plot(<span class="variable language_">x</span>,<span class="variable language_">y</span>) # plot the result</span><br></pre></td></tr></table></figure>
-
-<p>结果如图1所示：</p>
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/1-basic-plot-001.jpg?x-oss-process=style/moon" alt="Figure1-Basic plot of x and y">
-
-<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以<strong>ggplot2</strong>为例）可以通过**library(ggplot2)**直接加载。</p>
-<ul>
-<li><h4 id="单个注册与加载"><a href="#单个注册与加载" class="headerlink" title="单个注册与加载"></a>单个注册与加载</h4></li>
-</ul>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">install.packages<span class="punctuation">(</span><span class="string">&quot;ggplot2&quot;</span><span class="punctuation">)</span> # install</span><br><span class="line">library<span class="punctuation">(</span>ggplot2<span class="punctuation">)</span>           # library</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li><h4 id="批量注册与加载"><a href="#批量注册与加载" class="headerlink" title="批量注册与加载"></a>批量注册与加载</h4></li>
-</ul>
-<figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">x &lt;- c<span class="punctuation">(</span><span class="string">&quot;ggmap&quot;</span>, <span class="string">&quot;rgdal&quot;</span>, <span class="string">&quot;rgeos&quot;</span>, <span class="string">&quot;maptools&quot;</span>, <span class="string">&quot;dplyr&quot;</span>, <span class="string">&quot;tidyr&quot;</span>, <span class="string">&quot;tmap&quot;</span><span class="punctuation">)</span></span><br><span class="line">install.packages<span class="punctuation">(</span>x<span class="punctuation">)</span> # warning: this may take <span class="keyword">a</span> number of minutes</span><br><span class="line">lapply<span class="punctuation">(</span>x, library, character.only = TRUE<span class="punctuation">)</span> # load the required packages</span><br></pre></td></tr></table></figure>
-
-<h2 id="帮助"><a href="#帮助" class="headerlink" title="帮助"></a>帮助</h2><p>在命令行窗口依次输入并分别运行以下三个命令：</p>
-<figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">help</span>(<span class="keyword">plot</span>)</span><br><span class="line">?<span class="keyword">plot</span></span><br><span class="line">??regression</span><br></pre></td></tr></table></figure>
-<blockquote>
-<p><strong>help(plot)<strong>或</strong>?plot</strong>查看函数plot的具体说明<br><strong>??regression</strong>查找与regression有关的库或安装包</p>
-</blockquote>
-<h1 id="References"><a href="#References" class="headerlink" title="References"></a>References</h1><p>Lovelace, R., &amp; Cheshire, J. (2014). Introduction to visualising spatial data in R. National Centre for Research<br>Methods Working Papers, 14(03). Retrieved from <a href="https://github.com/Robinlovelace/Creating-maps-in-R">https://github.com/Robinlovelace/Creating-maps-in-R</a><br>Bivand, R. S., Pebesma, E. J., &amp; Rubio, V. G. (2013). Applied spatial data analysis with R. Springer. 2nd ed.<br>Cheshire, J., &amp; Lovelace, R. (2015). Spatial data visualisation with R. In C. Brunsdon &amp; A. Singleton (Eds.),<br>Geocomputation (pp. 1–14). SAGE Publications. Retrieved from <a href="https://github.com/geocomPP/sdv">https://github.com/geocomPP/sdv</a> . Full<br>chapter available from <a href="https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R">https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R</a><br>Dorman, M. (2014). Learning R for Geospatial Analysis. Packt Publishing Ltd.<br>Gillespie, Colin, and Robin Lovelace. 2016. Efficient R Programming: A Practical Guide to Smarter<br>Programming. O’Reilly Media. <a href="https://csgillespie.github.io/efficientR/">https://csgillespie.github.io/efficientR/</a>.<br>Kabacoff, R. (2011). R in Action. Manning Publications Co.<br>Lamigueiro, O. P. (2012). solaR: Solar Radiation and Photovoltaic Systems with R. Journal of Statistical<br>Software, 50(9), 1–32. Retrieved from <a href="http://www.jstatsoft.org/v50/i09">http://www.jstatsoft.org/v50/i09</a><br>Wickham, H. (2014). Tidy data. The Journal of Statistical Software, 14(5), Retrieved from <a href="http://www.jstatsoft.org/v59/i10">http://www.jstatsoft.org/v59/i10</a><br>Wilkinson, L. (2005). The grammar of graphics. Springer.</p>
-]]></content>
-      <categories>
-        <category>Spatial Analysis</category>
-        <category>RStudio</category>
-        <category>Introduction</category>
-      </categories>
-      <tags>
-        <tag>Spatial Analysis</tag>
-        <tag>RStudio</tag>
       </tags>
   </entry>
   <entry>
@@ -675,121 +675,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Git Demo</title>
-    <url>/posts/5e12d2fa/</url>
-    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
-<ul>
-<li>Installation Git For Windows</li>
-<li>Installation Text Editor</li>
-<li>The Git Commands</li>
-<li>Use Git with Github</li>
-<li>Create a New Repository Locally</li>
-<li>Add Git to an Existing Project</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
-<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
-<blockquote>
-<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
-</blockquote>
-<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
-<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
-<p>You have installed it right.</p>
-<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
-<ul>
-<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
-<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
-<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
-</ul>
-<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
-<blockquote>
-<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
-</blockquote>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
-<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
-
-<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
-<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
-
-<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
-<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
-<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
-
-<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
-<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
-<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
-
-
-<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
-
-<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
-<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
-<ul>
-<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
-<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
-</ul>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
-
-<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
-
-<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
-
-<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
-<ul>
-<li>Repository contains files, history, config managed by Git.</li>
-<li>Three States of Git:<ul>
-<li>Working directory</li>
-<li>Staging area - pre-commit holding area  </li>
-<li>Commit - Git Repository(history)</li>
-</ul>
-</li>
-<li>Remote repository(Github)</li>
-<li>Master branch</li>
-</ul>
-<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
-<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
-
-<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
-<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
-
-<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
-
-<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
-
-<p>remove the local repository:</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
-
-<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
-<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
-<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Git</category>
-        <category>Github</category>
-      </categories>
-      <tags>
-        <tag>Git</tag>
-        <tag>Github</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Spatial autocorrelation</title>
     <url>/posts/5f35651b/</url>
     <content><![CDATA[<p>空间自相关是空间统计学中的一个重要概念。它允许空间插值；但它使统计测试复杂化。其计算和属性经常被误解。 自相关（无论空间还是不空间）是附近观测之间的相似度（相关性）的度量。</p>
@@ -913,6 +798,121 @@
       </tags>
   </entry>
   <entry>
+    <title>Git Demo</title>
+    <url>/posts/5e12d2fa/</url>
+    <content><![CDATA[<p>Git 由 Linus Torvalds 为管理 Linux 内核源代码而设计。Git 作为分布式的版本控制系统，是国内外互联网开发团队现今所使用的主要版本控制方式。</p>
+<ul>
+<li>Installation Git For Windows</li>
+<li>Installation Text Editor</li>
+<li>The Git Commands</li>
+<li>Use Git with Github</li>
+<li>Create a New Repository Locally</li>
+<li>Add Git to an Existing Project</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="Installation-Git-For-Windows"><a href="#Installation-Git-For-Windows" class="headerlink" title="Installation Git For Windows"></a>Installation Git For Windows</h3><h4 id="1-Download"><a href="#1-Download" class="headerlink" title="1. Download"></a>1. Download</h4><p>Open <a href="https://gitforwindows.org/">Git for windows</a>, click <kbd>download</kbd> button show in your new page,choose the right version of package to download.<br>For example: I choose <code>Git-2.16.3-64-bit.exe</code> to download for my Win10 64bit System.</p>
+<h4 id="2-Install"><a href="#2-Install" class="headerlink" title="2. Install"></a>2. Install</h4><p>Blow are some recommend choices for installing Git for windows. (Feel free to make other choice for yourself.)</p>
+<blockquote>
+<p>Double click the package you have download last step<br>Next<br>Next<br>Use Visual Studio Code as Git’s defult editor<br>Use Git from the Windows Command Prompt<br>Use the OpenSSL library<br>Checkout as-is,commit Unix-style line endings<br>Use MinTTY(the defult MSYS2)<br>Next</p>
+</blockquote>
+<h4 id="3-Verify"><a href="#3-Verify" class="headerlink" title="3. Verify"></a>3. Verify</h4><p>open Git Bash from start menue<br>type <code>git version</code> after <code>$</code>, then press <kbd>enter</kbd> key.<br>If you Git Bash screen show like blow:</p>
+<figure class="highlight applescript"><table><tr><td class="code"><pre><span class="line">$ git <span class="built_in">version</span></span><br><span class="line">git <span class="built_in">version</span> <span class="number">2.16</span><span class="number">.3</span>.windows<span class="number">.1</span></span><br></pre></td></tr></table></figure>
+<p>You have installed it right.</p>
+<h3 id="Installation-Text-Editor"><a href="#Installation-Text-Editor" class="headerlink" title="Installation Text Editor"></a>Installation Text Editor</h3><p>Here are several widely used text editors,choose one you prefer to download.</p>
+<ul>
+<li><h4 id="Notepad"><a href="#Notepad" class="headerlink" title="Notepad++"></a><a href="https://notepad-plus-plus.org/">Notepad++</a></h4></li>
+<li><h4 id="Sublime-Text"><a href="#Sublime-Text" class="headerlink" title="Sublime Text"></a><a href="https://www.sublimetext.com/">Sublime Text</a></h4></li>
+<li><h4 id="Visual-Studio-Code"><a href="#Visual-Studio-Code" class="headerlink" title="Visual Studio Code"></a><a href="https://code.visualstudio.com//">Visual Studio Code</a></h4></li>
+</ul>
+<h3 id="The-Git-Commands"><a href="#The-Git-Commands" class="headerlink" title="The Git Commands"></a>The Git Commands</h3><h4 id="Basic-Concepts"><a href="#Basic-Concepts" class="headerlink" title="Basic Concepts"></a>Basic Concepts</h4><p>In Git Bash,here are some basic concepts:</p>
+<blockquote>
+<p>~   &#x3D; Home Directory<br>pwd &#x3D; Present Working Directory<br>&#x2F;c&#x2F; &#x3D; C:\</p>
+</blockquote>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="variable">$</span> <span class="built_in">pwd</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span></span><br><span class="line"><span class="variable">$</span> <span class="built_in">ls</span> <span class="literal">-l</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above:<br><code>ls</code> :used to list the files and folders in current directory.<br><code>ls -l</code> :used to list the files and folders in current directory with even more details.</p>
+<h4 id="Change-Directory"><a href="#Change-Directory" class="headerlink" title="Change Directory"></a>Change Directory</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> videos/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">..</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> My\ Documents/</span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">../../..</span></span><br><span class="line"><span class="keyword">ls</span> -l</span><br><span class="line"><span class="keyword">cd</span> ~</span><br><span class="line"><span class="keyword">cd</span> <span class="string">../..</span></span><br><span class="line"><span class="keyword">cd</span></span><br><span class="line"><span class="keyword">cd</span> <span class="string">/c/Windows/System32/</span></span><br><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span></span><br></pre></td></tr></table></figure>
+
+<p>The command-line above all need to run after <code>~</code> in Git Bash.<br><code>cd Videos/</code>: change directory to ~Videos.<br><code>cd ..</code>: back up one directory level.<br><code>cd My\ Documents/</code>: In Git Bash, you have to specify a backslash to escape the space charactor.<br><code>cd ../../..</code>: back up three directory level.<br><code>cd ~</code>: quickly back to user’s home directory.<br><code>cd</code>: the same as <code>cd ~</code><br><code>cd /c/Windows/System32/</code>: change directory to System32 folder.</p>
+<h4 id="Where-is-that-command"><a href="#Where-is-that-command" class="headerlink" title="Where is that command?"></a>Where is that command?</h4><figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">which</span> <span class="keyword">ls</span></span><br><span class="line"><span class="keyword">which</span> <span class="keyword">man</span></span><br></pre></td></tr></table></figure>
+
+<p><code>which ls</code>: tells us the location of the <strong>ls</strong> command.</p>
+<h4 id="Echo…Echo"><a href="#Echo…Echo" class="headerlink" title="Echo…Echo"></a>Echo…Echo</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;Hello World&quot;</span></span><br><span class="line"><span class="built_in">echo</span> <span class="variable">$PATH</span></span><br><span class="line"><span class="built_in">echo</span> <span class="string">&quot;The current path is <span class="variable">$PATH</span>&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p><code>echo &quot;Hello World&quot;</code>: echo out string “Hello World”.<br><code>echo $PATH</code>: output the value of <code>PATH</code> variable.<br><code>echo &quot;The current path is $PATH&quot;</code>: variable interpolation, combine above two step.</p>
+<h4 id="Reviewing-Files-Contents"><a href="#Reviewing-Files-Contents" class="headerlink" title="Reviewing Files Contents"></a>Reviewing Files Contents</h4><p>Click the link <a href="https://raw.githubusercontent.com/Isaiahsoul/Learn-Git/master/test.txt">test.txt</a> and you will open it in the new page -&gt; right-click on the page or use the shortcut key <kbd>ctrl</kbd> + <kbd>s</kbd> -&gt; save it as “test.txt”.</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">cat <span class="keyword">test</span>.txt</span><br><span class="line"><span class="keyword">less</span> <span class="keyword">test</span>.txt</span><br></pre></td></tr></table></figure>
+
+<p><code>cat test.txt</code>: review the file contents in a raw way.</p>
+<p><code>less test.txt</code>: review the file contents in a samrt way, input <code>q</code> then <kbd>enter</kbd> key to quit the review.</p>
+<h4 id="Create-Rename-and-Delete-Files"><a href="#Create-Rename-and-Delete-Files" class="headerlink" title="Create, Rename, and Delete Files"></a>Create, Rename, and Delete Files</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">touch</span> demo.txt          <span class="comment"># create a file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">mv</span> demo.txt demo-1.txt  <span class="comment"># quote to quote, change the name of File from nameA to nameB.</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> demo-1.txt           <span class="comment"># remove the file</span></span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">ls</span> -l</span><br><span class="line"><span class="built_in">touch</span> test1.txt</span><br><span class="line"><span class="built_in">ls</span> -l</span><br></pre></td></tr></table></figure>
+
+
+<h4 id="Create-and-Delete-Folders"><a href="#Create-and-Delete-Folders" class="headerlink" title="Create and Delete Folders"></a>Create and Delete Folders</h4><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">mkdir</span> projects     <span class="comment"># make directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">cd</span> ..</span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># remove directory</span></span><br><span class="line"><span class="built_in">cd</span> projects/</span><br><span class="line"><span class="built_in">ls</span> </span><br><span class="line"><span class="built_in">mkdir</span> -p projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span> projects/client-a/awesome-web-project</span><br><span class="line"><span class="built_in">cd</span></span><br><span class="line"><span class="built_in">rmdir</span> projects     <span class="comment"># failed to remove &#x27;projects&#x27;: Directory not empty</span></span><br><span class="line"><span class="built_in">rm</span> -rf projects/   <span class="comment"># same as -&gt; rm -r -f projects/</span></span><br><span class="line"><span class="built_in">ls</span></span><br></pre></td></tr></table></figure>
+
+<p><code>mkdir -p projects/client-a/awesome-web-project</code>: <strong>-p:</strong> if necessary, create parents directory.<br><code>rm -rf projects/</code>: <strong>-r:</strong> recursive, <strong>-f:</strong> force.</p>
+<h4 id="Clear-and-Exit"><a href="#Clear-and-Exit" class="headerlink" title="Clear and Exit"></a>Clear and Exit</h4><figure class="highlight awk"><table><tr><td class="code"><pre><span class="line">ls -l</span><br><span class="line">clear    <span class="comment"># clear the output from the screen</span></span><br><span class="line"><span class="keyword">exit</span>     <span class="comment"># exit the terminal</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Output-to-a-File"><a href="#Output-to-a-File" class="headerlink" title="Output to a File"></a>Output to a File</h4><p>Send the output of a command into a file:</p>
+<ul>
+<li><code>&gt;&gt;</code>: either create a new file or append to an existing file.</li>
+<li><code>&gt;</code>: override the file, replace the contents entirely.</li>
+</ul>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello there&quot;</span> &gt;&gt; demo.txt      # create demo.txt <span class="built_in">or</span> <span class="keyword">append</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;hello again&quot;</span> &gt;&gt; demo.txt      # <span class="keyword">append</span> <span class="string">&quot;hello again&quot;</span> <span class="keyword">to</span> it</span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line"><span class="keyword">echo</span> <span class="string">&quot;HI&quot;</span> &gt; demo.txt                # override the <span class="keyword">file</span></span><br><span class="line"><span class="keyword">cat</span> demo.txt</span><br><span class="line">clear</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span> &gt; listing.txt                # -<span class="keyword">a</span>, contain hidden <span class="keyword">files</span> <span class="built_in">and</span> folders</span><br><span class="line"><span class="keyword">cat</span> listing.txt</span><br></pre></td></tr></table></figure>
+
+<h4 id="Creating-and-Executing-a-Simple-Bash-Script"><a href="#Creating-and-Executing-a-Simple-Bash-Script" class="headerlink" title="Creating and Executing a Simple Bash Script"></a>Creating and Executing a Simple Bash Script</h4><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line">which bash                 # see where bash <span class="keyword">is</span> installed</span><br><span class="line">notepad++ example.<span class="keyword">sh</span>       # create example.<span class="keyword">sh</span></span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span>                     </span><br><span class="line">chmod +<span class="keyword">x</span> example.<span class="keyword">sh</span>        # <span class="built_in">add</span> the <span class="built_in">executable</span> flag <span class="keyword">to</span> <span class="keyword">a</span> <span class="keyword">file</span></span><br><span class="line">                           #example <span class="keyword">only</span>, not needed this time</span><br><span class="line">./example.<span class="keyword">sh</span>               # <span class="keyword">execute</span> example.<span class="keyword">sh</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Customizing-the-Bash-Environment"><a href="#Customizing-the-Bash-Environment" class="headerlink" title="Customizing the Bash Environment"></a>Customizing the Bash Environment</h4><figure class="highlight mipsasm"><table><tr><td class="code"><pre><span class="line">notepad++ .<span class="keyword">bashrc </span>  <span class="comment"># rc: Resource configuration; </span></span><br><span class="line">source .<span class="keyword">bashrc </span>     <span class="comment"># load the file in gitbash</span></span><br><span class="line"><span class="keyword">ll </span>                 <span class="comment"># = ls -al</span></span><br><span class="line">npp                 <span class="comment"># = notepad++</span></span><br><span class="line"><span class="comment"># Close Git Bash</span></span><br><span class="line"><span class="keyword">ll</span></span><br><span class="line"><span class="keyword"></span>npp</span><br></pre></td></tr></table></figure>
+
+<p>set up aliases, wirte the flowing code in <code>.bashrc</code> above</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">alias</span> ll=<span class="string">&#x27;ls -al&#x27;</span></span><br><span class="line"><span class="built_in">alias</span> npp=<span class="string">&#x27;netopad++&#x27;</span></span><br></pre></td></tr></table></figure>
+
+<h3 id="Use-Git-with-Github"><a href="#Use-Git-with-Github" class="headerlink" title="Use Git with Github"></a>Use Git with Github</h3><p><strong>Key Concepts</strong></p>
+<ul>
+<li>Repository contains files, history, config managed by Git.</li>
+<li>Three States of Git:<ul>
+<li>Working directory</li>
+<li>Staging area - pre-commit holding area  </li>
+<li>Commit - Git Repository(history)</li>
+</ul>
+</li>
+<li>Remote repository(Github)</li>
+<li>Master branch</li>
+</ul>
+<p><code>git status</code>: monitor changes between four status.<br><code>Staging area</code>: Git index, a holding area for queuing up changes for the next commit, files haven’t been commited.</p>
+<h4 id="Setup-The-Project-Folder"><a href="#Setup-The-Project-Folder" class="headerlink" title="Setup The Project Folder"></a>Setup The Project Folder</h4><figure class="highlight arduino"><table><tr><td class="code"><pre><span class="line">mkdir projects</span><br></pre></td></tr></table></figure>
+
+<h4 id="Git-Configuration"><a href="#Git-Configuration" class="headerlink" title="Git Configuration"></a>Git Configuration</h4><p>Two bits of information:<code>the name</code>, <code>email address</code>.</p>
+<figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">git version</span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;Your Name&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;user@gmail.com&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> <span class="attr">--list</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="Copy-the-Repository-clone"><a href="#Copy-the-Repository-clone" class="headerlink" title="Copy the Repository (clone)"></a>Copy the Repository (clone)</h4><figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="comment"># paste in your GitHub HTTPS clone URL</span></span><br><span class="line">git clone https:<span class="string">//github.com/prezlincoln/github-demo.git</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"><span class="keyword">cd</span> github-demo</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">git status     <span class="comment"># show the state of the repository</span></span><br></pre></td></tr></table></figure>
+
+<h4 id="The-First-Commit"><a href="#The-First-Commit" class="headerlink" title="The First Commit"></a>The First Commit</h4><figure class="highlight livecodeserver"><table><tr><td class="code"><pre><span class="line">echo <span class="string">&quot;Test Git Quick Start demo&quot;</span> &gt;&gt; <span class="built_in">start</span>.txt</span><br><span class="line">ls</span><br><span class="line">cat <span class="built_in">start</span>.txt</span><br><span class="line">git status            <span class="comment"># untracked file: a file haven&#x27;t added to Git</span></span><br><span class="line">git <span class="built_in">add</span> <span class="built_in">start</span>.txt     <span class="comment"># in the staging area awating the commit</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding start text file&quot;</span>  <span class="comment"># move to local directory</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<h4 id="Publishing-Changes-to-GitHub-push"><a href="#Publishing-Changes-to-GitHub-push" class="headerlink" title="Publishing Changes to GitHub (push)"></a>Publishing Changes to GitHub (push)</h4><figure class="highlight maxima"><table><tr><td class="code"><pre><span class="line">git <span class="built_in">push</span> <span class="built_in">origin</span> master</span><br></pre></td></tr></table></figure>
+
+<h3 id="Create-a-New-Repository-Locally"><a href="#Create-a-New-Repository-Locally" class="headerlink" title="Create a New Repository Locally"></a>Create a New Repository Locally</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> projects</span><br><span class="line">git init fresh-project  <span class="comment">## init the project</span></span><br><span class="line"><span class="built_in">cd</span> fresh-project</span><br><span class="line"></span><br><span class="line">npp <span class="string">&quot;hipster.txt&quot;</span></span><br><span class="line">git status</span><br><span class="line">git add hipster.txt</span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;Adding new file with hipster&quot;</span></span><br><span class="line">git status</span><br></pre></td></tr></table></figure>
+
+<p>remove the local repository:</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ~/projects</span><br><span class="line"><span class="built_in">ls</span></span><br><span class="line"><span class="built_in">rm</span> -rf fresh-project</span><br></pre></td></tr></table></figure>
+
+<h3 id="Add-Git-to-an-Existing-Project"><a href="#Add-Git-to-an-Existing-Project" class="headerlink" title="Add Git to an Existing Project"></a>Add Git to an Existing Project</h3><p>Click the link: <a href="https://github.com/Isaiahsoul/Learn-Git/blob/master/initializr-verekia-4.0.zip">initializr-verekia-4.0.zip</a>, cilck the <kbd>download</kbd> button in the new page to download it.</p>
+<figure class="highlight jboss-cli"><table><tr><td class="code"><pre><span class="line"><span class="keyword">pwd</span></span><br><span class="line"><span class="keyword">cd</span> projects</span><br><span class="line">unzip ~<span class="string">/Downloads/initializr-verekia-4.0.zip</span></span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line">mv initializr web-pro1</span><br><span class="line"><span class="keyword">cd</span> web-pro1</span><br><span class="line"><span class="keyword">ls</span></span><br><span class="line"></span><br><span class="line">git init</span><br><span class="line"><span class="keyword">ls</span> -al</span><br><span class="line">git status</span><br><span class="line">git all .   <span class="comment"># add all these file at once to Git&#x27;s staging area</span></span><br><span class="line">            <span class="comment"># and to the git index</span></span><br><span class="line">git status</span><br><span class="line">git commit -m <span class="string">&quot;My first commit, inline&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>if <code>.git</code> is no longer there,this project would no longer be managed by Git.</p>
+<figure class="highlight vim"><table><tr><td class="code"><pre><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br><span class="line">rm -rf .git  # this project would <span class="keyword">no</span> longer <span class="keyword">be</span> managed by Git</span><br><span class="line"><span class="keyword">ls</span> -<span class="keyword">al</span></span><br></pre></td></tr></table></figure>]]></content>
+      <categories>
+        <category>Git</category>
+        <category>Github</category>
+      </categories>
+      <tags>
+        <tag>Git</tag>
+        <tag>Github</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>Summary of Chinese bug in python</title>
     <url>/posts/906db47e/</url>
     <content><![CDATA[<ul>
@@ -934,6 +934,30 @@
       <tags>
         <tag>Python</tag>
         <tag>bug</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>使用 Python 快速遍历Excel的多个sheet</title>
+    <url>/posts/5fbc4a11/</url>
+    <content><![CDATA[<ul>
+<li>史上最快遍历方法</li>
+<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
+
+<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Python</category>
+        <category>Excel</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>Excel</tag>
       </tags>
   </entry>
   <entry>
@@ -992,98 +1016,6 @@
       <tags>
         <tag>Front-end</tag>
         <tag>Java Web</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>使用 Python 快速遍历Excel的多个sheet</title>
-    <url>/posts/5fbc4a11/</url>
-    <content><![CDATA[<ul>
-<li>史上最快遍历方法</li>
-<li><code>pd.io.excel.ExcelFile()</code> 放在 <strong>for</strong> 循环外部</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="创建-Excel-文件"><a href="#创建-Excel-文件" class="headerlink" title="创建 Excel 文件"></a>创建 Excel 文件</h3><figure class="highlight stylus"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">data0 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 2, 3]</span>, <span class="string">&#x27;b&#x27;</span>: <span class="selector-attr">[4, 5, 6]</span>&#125;)</span><br><span class="line">data1 = pd<span class="selector-class">.DataFrame</span>(&#123;<span class="string">&#x27;a&#x27;</span>: <span class="selector-attr">[1, 5, 9]</span>, <span class="string">&#x27;c&#x27;</span>: <span class="selector-attr">[2, 5, 8]</span>&#125;)</span><br><span class="line">writer = pd<span class="selector-class">.ExcelWriter</span>(<span class="string">&#x27;name.xlsx&#x27;</span>)</span><br><span class="line">data0<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet0&#x27;</span>)</span><br><span class="line">data1<span class="selector-class">.to_excel</span>(writer, sheet_name=<span class="string">&#x27;sheet1&#x27;</span>)</span><br><span class="line">writer<span class="selector-class">.save</span>()</span><br><span class="line">writer<span class="selector-class">.close</span>()</span><br></pre></td></tr></table></figure>
-
-<h3 id="合并Excel文件不同sheet下的字段"><a href="#合并Excel文件不同sheet下的字段" class="headerlink" title="合并Excel文件不同sheet下的字段"></a>合并Excel文件不同sheet下的字段</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">import pandas as pd</span><br><span class="line">f = pd.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span></span><br><span class="line">sheet_names = f.sheet_names</span><br><span class="line">merge = []</span><br><span class="line">io = pd.io.excel.ExcelFile<span class="punctuation">(</span>&#x27;name.xlsx&#x27;<span class="punctuation">)</span> # 注意，此行不要放在for循环内部，否则将会重复读取excel操作<span class="punctuation">(</span>耗时<span class="punctuation">)</span></span><br><span class="line">for i <span class="type">in</span> sheet_names:</span><br><span class="line">    d =pd.read_excel<span class="punctuation">(</span>io, sheet_name=i<span class="punctuation">)</span></span><br><span class="line">    merge.append<span class="punctuation">(</span>d[[&#x27;<span class="keyword">a</span>&#x27;]]<span class="punctuation">)</span></span><br><span class="line">io.close<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">data = pd.concat<span class="punctuation">(</span>merge,axis=<span class="number">1</span><span class="punctuation">)</span> # 沿X轴方向合并</span><br><span class="line">data.to_csv<span class="punctuation">(</span>&#x27;merge_sheet.csv&#x27;<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-
-]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Excel</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Excel</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Introduction to W3C and the Web</title>
-    <url>/posts/91411631/</url>
-    <content><![CDATA[<ul>
-<li>What is W3C?</li>
-<li>Sir Tim Berners-Lee and Turing Award</li>
-<li>What is Web accessibility?</li>
-<li>What is internationalization?</li>
-<li>International Web design 7 quick tips</li>
-</ul>
-<span id="more"></span>
-
-<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
-<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
-<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
-<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
-<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
-<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
-<blockquote>
-<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
-</blockquote>
-<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
-<p><strong>Who is impacted?</strong></p>
-<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
-<ul>
-<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
-<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
-<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
-<li>Text alternatives for people with visual disabilities and using screen readers;</li>
-</ul>
-<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
-<p>Web accessibility features also benefit many more users, such as:</p>
-<ul>
-<li>People with temporary situational limitations, such as a broken arm;</li>
-<li>People using mobile devices, televisions, and other access channels;</li>
-<li>People using older computers, with low bandwidth, and other limitations;</li>
-<li>People who are new to computers, to the Web, or to your own website;</li>
-<li>People who are not fluent in the language of your particular website;</li>
-</ul>
-<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
-<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
-<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
-<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
-<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
-<p><strong>Unicode</strong></p>
-<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
-<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
-<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
-<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
-<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
-<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
-<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
-<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
-<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
-<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
-<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
-</ol>
-<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
-<p><strong>Internationalization checker</strong></p>
-<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
-]]></content>
-      <categories>
-        <category>W3C</category>
-      </categories>
-      <tags>
-        <tag>W3C</tag>
       </tags>
   </entry>
   <entry>
@@ -1290,37 +1222,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Selenium, Chromedriver Installation</title>
-    <url>/posts/ac540072/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>selenium</li>
-<li>chromedriver</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
-
-<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
-<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
-      <categories>
-        <category>Python</category>
-        <category>Crawler</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>Selenium</tag>
-        <tag>Crawler</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Python基础(一)</title>
     <url>/posts/8d804583/</url>
     <content><![CDATA[<ul>
@@ -1503,38 +1404,34 @@
       </tags>
   </entry>
   <entry>
-    <title>pyc 反编译为 py 文件</title>
-    <url>/posts/7846f4cc/</url>
-    <content><![CDATA[<ul>
-<li>uncompyle6</li>
-<li>pyc</li>
-<li>py</li>
+    <title>Selenium, Chromedriver Installation</title>
+    <url>/posts/ac540072/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2018 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>selenium</li>
+<li>chromedriver</li>
 </ul>
-<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
 <span id="more"></span>
 
 <hr>
-<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
-<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+<h3 id="安装-selenium"><a href="#安装-selenium" class="headerlink" title="安装 selenium"></a>安装 selenium</h3><figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> selenium</span><br></pre></td></tr></table></figure>
 
-<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
-
-
-
-
-
-]]></content>
+<h3 id="安装-chromedriver"><a href="#安装-chromedriver" class="headerlink" title="安装 chromedriver"></a>安装 chromedriver</h3><p><a href="https://sites.google.com/a/chromium.org/chromedriver/downloads">https://sites.google.com/a/chromium.org/chromedriver/downloads</a><br>解压后得到一个chromedriver.exe文件，在<code>C:\Program Files (x86)\Google\Chrome\Application</code>中新建chromedriver文件夹，将chromedriver.exe放入新建的文件夹</p>
+<h3 id="chromedriver-环境变量设置"><a href="#chromedriver-环境变量设置" class="headerlink" title="chromedriver - 环境变量设置"></a>chromedriver - 环境变量设置</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">path = <span class="string">&quot;C:<span class="char escape_">\P</span>rogram Files (x86)<span class="char escape_">\G</span>oogle<span class="char escape_">\C</span>hrome<span class="char escape_">\A</span>pplication<span class="char escape_">\c</span>hromedriver<span class="char escape_">\c</span>hromedriver.exe&quot;</span></span><br><span class="line">driver = webdriver.Chrome<span class="punctuation">(</span>executable_path=path<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>]]></content>
       <categories>
         <category>Python</category>
-        <category>pyc</category>
+        <category>Crawler</category>
       </categories>
       <tags>
         <tag>Python</tag>
-        <tag>pyc</tag>
+        <tag>Selenium</tag>
+        <tag>Crawler</tag>
       </tags>
   </entry>
   <entry>
@@ -1638,58 +1535,38 @@
       </tags>
   </entry>
   <entry>
-    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
-    <url>/posts/7ac0a8fe/</url>
-    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
-</summary>
-<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
-
-</details>
-
-
-<ul>
-<li>分区参考大小</li>
-<li>常用shell命令<ul>
-<li>切换管理员用户</li>
-<li>安装安装包</li>
-<li>更新缓存</li>
+    <title>pyc 反编译为 py 文件</title>
+    <url>/posts/7846f4cc/</url>
+    <content><![CDATA[<ul>
+<li>uncompyle6</li>
+<li>pyc</li>
+<li>py</li>
 </ul>
-</li>
-</ul>
+<p><strong>py</strong> 文件被误删，通过 Anaconda 下的 <strong>pyc</strong> 文件<strong>反编译</strong>出 py 文件</p>
 <span id="more"></span>
 
+<hr>
+<h2 id="安装-uncompyle6"><a href="#安装-uncompyle6" class="headerlink" title="安装 uncompyle6"></a>安装 uncompyle6</h2><p><kbd>Win</kbd> + <kbd>R</kbd> 输入 <code>cmd</code>，<kbd>Enter</kbd> 打开命令行，执行以下命令：</p>
+<figure class="highlight cmake"><table><tr><td class="code"><pre><span class="line">pip <span class="keyword">install</span> uncompyle6</span><br></pre></td></tr></table></figure>
+
+<h2 id="反编译"><a href="#反编译" class="headerlink" title="反编译"></a>反编译</h2><p>在命令行切换到包含目标 pyc 文件的文件夹下，执行以下任一命令：</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> -o . test0.pyc</span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">uncompyle6</span> test0.pyc &gt; test0.py</span><br></pre></td></tr></table></figure>
 
 
-<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
-<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
-<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
-<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
-<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
-<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
-<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
-<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
-<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
-<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
-<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
 
-<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
 
-<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
-
-<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
-
-<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
-
-<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
 
 ]]></content>
       <categories>
-        <category>Ubuntu</category>
-        <category>Shell</category>
+        <category>Python</category>
+        <category>pyc</category>
       </categories>
       <tags>
-        <tag>Ubuntu</tag>
-        <tag>Shell命令</tag>
+        <tag>Python</tag>
+        <tag>pyc</tag>
       </tags>
   </entry>
   <entry>
@@ -1797,6 +1674,129 @@
         <tag>资料分享</tag>
         <tag>书籍代码</tag>
         <tag>书单</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Ubuntu 18.04 分区大小与常用Shell命令</title>
+    <url>/posts/7ac0a8fe/</url>
+    <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
+</summary>
+<p>本文写于 2020 年，保留原始发布时间作为技术演进记录。文中部分软件版本、命令或外链可能已随时间变化，请结合最新官方文档参考。</p>
+
+</details>
+
+
+<ul>
+<li>分区参考大小</li>
+<li>常用shell命令<ul>
+<li>切换管理员用户</li>
+<li>安装安装包</li>
+<li>更新缓存</li>
+</ul>
+</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h1 id="安装分区"><a href="#安装分区" class="headerlink" title="安装分区"></a>安装分区</h1><h2 id="Ubuntu-分区1"><a href="#Ubuntu-分区1" class="headerlink" title="Ubuntu | 分区1"></a>Ubuntu | 分区1</h2><p>efi: 逻辑分区 800MB 用于Ext4，挂载点为“ &#x2F;boot”</p>
+<p>SWAP: 物理内存2倍 16*1024&#x3D;16384MB 用于 Swap Area</p>
+<p>&#x2F;: 这是ubuntu 的根目录,用于安装系统和软件，相当于windows的C盘，一般100G，主分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;“</p>
+<p>&#x2F;home:相当于windows的其他盘，剩下的全分给它，逻辑分区，空间起始位置，用于”ext4日志文件系统”，挂载点为”&#x2F;home”</p>
+<h2 id="Ubuntu-分区2"><a href="#Ubuntu-分区2" class="headerlink" title="Ubuntu | 分区2"></a>Ubuntu | 分区2</h2><p>大神推荐分区方案 ：<br>固态部分：<br>1.主分区  500M   EFI分区                （用作EFI启动500M完全足够）</p>
+<p>2.主分区  500M   &#x2F;boot                  （开机程序500M完全足够）</p>
+<p>3.主分区  64G     swap  交换分区    （按照内存大小来设置）</p>
+<p>4.主分区 100G  &#x2F;                       （根目录，100G完全足够）</p>
+<p>5.主分区  剩下部分   &#x2F;home              (home 用来存储用户的数据)</p>
+<h2 id="Ubuntu-分区3"><a href="#Ubuntu-分区3" class="headerlink" title="Ubuntu | 分区3"></a>Ubuntu | 分区3</h2><p><a href="https://blog.csdn.net/weixin_43887661/article/details/106738589?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.compare">其他参考链接</a></p>
+<h1 id="常用命令"><a href="#常用命令" class="headerlink" title="常用命令"></a>常用命令</h1><h2 id="切换到管理员账户"><a href="#切换到管理员账户" class="headerlink" title="切换到管理员账户"></a>切换到管理员账户</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> -i</span><br></pre></td></tr></table></figure>
+
+<h2 id="安装一个-Debian-软件包，如你手动下载的文件"><a href="#安装一个-Debian-软件包，如你手动下载的文件" class="headerlink" title="安装一个 Debian 软件包，如你手动下载的文件"></a>安装一个 Debian 软件包，如你手动下载的文件</h2><figure class="highlight vim"><table><tr><td class="code"><pre><span class="line">双击 <span class="keyword">deb</span> 文件安装 或者</span><br><span class="line">sudo dpkg -i &lt;package.<span class="keyword">deb</span>&gt;</span><br></pre></td></tr></table></figure>
+
+<h2 id="1、删除软件及其配置文件"><a href="#1、删除软件及其配置文件" class="headerlink" title="1、删除软件及其配置文件"></a>1、删除软件及其配置文件</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt purge 软件名           </span><br></pre></td></tr></table></figure>
+
+<h2 id="2、删除没用的依赖包"><a href="#2、删除没用的依赖包" class="headerlink" title="2、删除没用的依赖包"></a>2、删除没用的依赖包</h2><figure class="highlight angelscript"><table><tr><td class="code"><pre><span class="line">sudo apt <span class="built_in">auto</span>remove </span><br></pre></td></tr></table></figure>
+
+<h2 id="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"><a href="#3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理" class="headerlink" title="3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理"></a>3、此时dpkg的列表中有“rc”状态的软件包，可以执行如下命令做最后清理</h2><figure class="highlight nginx"><table><tr><td class="code"><pre><span class="line"><span class="attribute">dpkg</span> -l |grep<span class="regexp"> ^rc|awk</span> <span class="string">&#x27;&#123;print <span class="variable">$2</span>&#125;&#x27;</span> |sudo xargs dpkg -P 软件名</span><br></pre></td></tr></table></figure>
+
+<h2 id="4、更新本地缓存"><a href="#4、更新本地缓存" class="headerlink" title="4、更新本地缓存"></a>4、更新本地缓存</h2><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line"><span class="built_in">sudo</span> apt update</span><br></pre></td></tr></table></figure>
+
+]]></content>
+      <categories>
+        <category>Ubuntu</category>
+        <category>Shell</category>
+      </categories>
+      <tags>
+        <tag>Ubuntu</tag>
+        <tag>Shell命令</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Introduction to W3C and the Web</title>
+    <url>/posts/91411631/</url>
+    <content><![CDATA[<ul>
+<li>What is W3C?</li>
+<li>Sir Tim Berners-Lee and Turing Award</li>
+<li>What is Web accessibility?</li>
+<li>What is internationalization?</li>
+<li>International Web design 7 quick tips</li>
+</ul>
+<span id="more"></span>
+
+<h3 id="What-is-W3C"><a href="#What-is-W3C" class="headerlink" title="What is W3C?"></a>What is <abbr title="World Wide Web Consortium">W3C</abbr>?</h3><p>As steward of global Web standards, W3C’s mission is to safeguard the openness, accessibility, and freedom of the World Wide Web from a technical perspective.</p>
+<p>W3C’s primary activity is to develop protocols and guidelines that ensure long-term growth for the Web. The widely adopted Web standards define key parts of what actually makes the World Wide Web work.</p>
+<h3 id="Sir-Tim-Berners-Lee-and-Turing-Award"><a href="#Sir-Tim-Berners-Lee-and-Turing-Award" class="headerlink" title="Sir Tim Berners-Lee and Turing Award"></a>Sir Tim Berners-Lee and Turing Award</h3><p><strong>Sir Tim Berners-Lee named recipient of the ACM A.M. Turing Award</strong></p>
+<p>On Tuesday 4 April 2017, the ACM, the Association for Computing Machinery, named Sir Tim Berners-Lee, inventor of the Web and Director of the World Wide Web Consortium, as the recipient of the 2016 ACM A.M. Turing Award. The Turing award is recognized as the highest distinction in Computer Science and is often referred to as the “Nobel Prize of Computing”.</p>
+<p>Sir Tim is being given this award for inventing the World Wide Web, the first Web browser, and the fundamental protocols and algorithms allowing the Web to scale. The Web is considered one of the most influential computing innovations in history.</p>
+<h3 id="What-is-Web-accessibility"><a href="#What-is-Web-accessibility" class="headerlink" title="What is Web accessibility?"></a>What is Web accessibility?</h3><p><strong>What is Web accessibility?</strong></p>
+<blockquote>
+<p>The power of the Web is in its universality.<br>Access by everyone regardless of disability is an essential aspect.<br><strong>Tim Berners-Lee, W3C Director and inventor of the World Wide Web</strong></p>
+</blockquote>
+<p>The Web has become an essential aspect of our daily lives, and everyone should have access to this technology. Web accessibility focuses on ensuring equivalent access for people with disabilities. It is increasingly important to many organizations and governments from around the world, and has many business benefits. Access to information, including on the Web, is also recognized by the UN Convention on the Rights of Persons with Disabilities (CRPD).</p>
+<p><strong>Who is impacted?</strong></p>
+<p>Web accessibility addresses all disabilities, including hearing, learning and cognitive, neurological, physical, speech, and visual disabilities. Some examples of Web accessibility features include:</p>
+<ul>
+<li>Captions on audio and multimedia content for people who are hard of hearing;</li>
+<li>Clear and consistent layout for people with learning and cognitive disabilities;</li>
+<li>Keyboard support for people with physical disabilities and do not use a mouse;</li>
+<li>Text alternatives for people with visual disabilities and using screen readers;</li>
+</ul>
+<p><strong>Web accessibility benefits people with and without disabilities</strong></p>
+<p>Web accessibility features also benefit many more users, such as:</p>
+<ul>
+<li>People with temporary situational limitations, such as a broken arm;</li>
+<li>People using mobile devices, televisions, and other access channels;</li>
+<li>People using older computers, with low bandwidth, and other limitations;</li>
+<li>People who are new to computers, to the Web, or to your own website;</li>
+<li>People who are not fluent in the language of your particular website;</li>
+</ul>
+<p>The Web is an increasingly important resource in many aspects of life: education, employment, government, commerce, health care, recreation, and more. When Web pages, Web technologies, Web tools, or Web applications are badly designed, they can create barriers that exclude people from using the Web. More information is available in the <a href="https://www.w3.org/standards/webdesign/accessibility">W3C Accessibility</a> overview.</p>
+<h3 id="What-is-internationalization"><a href="#What-is-internationalization" class="headerlink" title="What is internationalization?"></a>What is internationalization?</h3><p>Access to the Web for all has been a fundamental concern and goal of the W3C since the beginning. It is easy to overlook the needs of people from cultures different to your own, or who use different languages or writing systems, but you have to ensure that any content or application that you design or develop is ready to support the international features that they will need.</p>
+<p>‘Internationalization’ is sometimes abbreviated to ‘i18n’ in English, because there are 18 characters between the ‘i’ and the ‘n’.</p>
+<p><a href="https://www.w3.org/International/">W3C Internationalization Activity</a> logoThe W3C Internationalization Activity works with W3C working groups and liaises with other organizations to make it possible to use Web technologies with different languages, scripts, and cultures.</p>
+<p>During this course you will learn about some basic internationalisation features, such as character encoding and language declarations. If you don’t use those features you will create barriers for people from different cultures who are trying to access your content. This is important even if you think you are only designing for a specific community – communities are made up of diverse individuals, and the Web stretches worldwide.</p>
+<p><strong>Unicode</strong></p>
+<p>Text in a computer or on the Web is composed of characters. Characters represent letters of the alphabet, punctuation, or other symbols.</p>
+<p>Unicode is a universal character set, ie. a standard that defines, in one place, all the characters needed for writing languages in use on computers. It is a superset of all other character sets that have been encoded.</p>
+<p>As a content author or developer, you should nowadays always <a href="https://www.w3.org/International/questions/qa-choosing-encodings">choose the UTF-8 character encoding</a> for your content or data. This Unicode encoding is a good choice because you can use a single encoding to handle any character you are likely to meet. This greatly simplifies things.</p>
+<h3 id="International-Web-design-7-quick-tips"><a href="#International-Web-design-7-quick-tips" class="headerlink" title="International Web design 7 quick tips"></a>International Web design 7 quick tips</h3><ol>
+<li><strong>Encoding:</strong> use the UTF-8 (Unicode) character encoding for content, databases, etc. Always declare the encoding.</li>
+<li><strong>Language:</strong> declare the language of documents and indicate internal language changes.</li>
+<li><strong>Navigation:</strong> on each page include clearly visible navigation to localized pages or sites, using the target language.</li>
+<li><strong>Escapes:</strong> use characters rather than escapes (e.g. <code>&amp;#xE1; &amp;#225; or &amp;aacute;</code>) whenever you can.</li>
+<li><strong>Forms:</strong> use UTF-8 on both form and server. Support local formats of names&#x2F;addresses, times&#x2F;dates, etc.</li>
+<li><strong>Localizable styling:</strong> use CSS styling for the presentational aspects of your page. So that it’s easy to adapt content to suit the typographic needs of the audience, keep a clear separation between styling and semantic content, and don’t use ‘presentational’ markup.</li>
+<li><strong>Images, animations &amp; examples:</strong> if your content will be seen by people from diverse cultures, check for translatability and inappropriate cultural bias.</li>
+</ol>
+<p>You will find more quick tips on the <a href="https://www.w3.org/International/quicktips/">Internationalization quick tips</a> page.</p>
+<p><strong>Internationalization checker</strong></p>
+<p>When you start creating Web pages, you can also run them through the W3C’s <a href="https://validator.w3.org/i18n-checker/">Internationalization Checker</a>.  If there are internationalization problems with your page, this checker explains what they are and what to do about it.</p>
+]]></content>
+      <categories>
+        <category>W3C</category>
+      </categories>
+      <tags>
+        <tag>W3C</tag>
       </tags>
   </entry>
   <entry>
@@ -2202,27 +2202,6 @@
       </tags>
   </entry>
   <entry>
-    <title>如果“苏格拉底”会说话</title>
-    <url>/posts/dbf3ad77/</url>
-    <content><![CDATA[<ul>
-<li>哲学思考</li>
-<li>人物关系</li>
-</ul>
-<span id="more"></span>
-
-<hr>
-<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Philosophy</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Philosophy</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>实用资料官方链接</title>
     <url>/posts/1ec1a7b2/</url>
     <content><![CDATA[<details class="note default"><summary><p>历史归档提示</p>
@@ -2257,6 +2236,27 @@
       <tags>
         <tag>Resources</tag>
         <tag>Link</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>如果“苏格拉底”会说话</title>
+    <url>/posts/dbf3ad77/</url>
+    <content><![CDATA[<ul>
+<li>哲学思考</li>
+<li>人物关系</li>
+</ul>
+<span id="more"></span>
+
+<hr>
+<p>苏格拉底爱追问别人问题，最后被500个雅典公民通过投票判了死刑。<br>柏拉图是苏格拉底的学生。<br>亚里士多德是柏拉图的学生。<br>亚里士多德的学生是亚力山大。<br>亚历山大的父亲率马其顿军队灭了雅典，<br>亚历山大当时还是马其顿王子，在灭亡雅典的那场战争中发挥了不可替代的作用。<br>如果苏格拉底能复活，会对自己学生的学生…最终灭亡了自己的国家怎么看？<br>                                       （林欣浩《哲学家们都干了些什么？》）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Philosophy</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Philosophy</tag>
       </tags>
   </entry>
   <entry>
@@ -2613,45 +2613,6 @@
       </tags>
   </entry>
   <entry>
-    <title>读书笔记 | 快速阅读术</title>
-    <url>/posts/e2aac7d3/</url>
-    <content><![CDATA[<ul>
-<li>呼吸式阅读</li>
-<li>一行采集</li>
-<li>一行评论</li>
-<li>自我评定</li>
-</ul>
-<span id="more"></span>
-
-
-
-<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
-<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
-<p>三：<strong>一行评论</strong>，回味重要段落</p>
-<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
-<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
-<p>二： 仅读开头和结尾的5行</p>
-<p>三：确定了关键词之后再读</p>
-<p>四：使用多种阅读节奏阅读</p>
-<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
-<p>书并非非读不可，因此阅读生活应该是快乐的</p>
-<hr>
-<div  align="center">    
-<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
-</div>
-
-<p>内容出自（《快速阅读术》— 印南敦史）</p>
-]]></content>
-      <categories>
-        <category>Reading Notes</category>
-        <category>Tips</category>
-      </categories>
-      <tags>
-        <tag>Reading Notes</tag>
-        <tag>Tips</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>读书笔记 | 佛祖都说了些什么...</title>
     <url>/posts/405d7bc9/</url>
     <content><![CDATA[<ul>
@@ -2798,6 +2759,45 @@
       <tags>
         <tag>Reading Notes</tag>
         <tag>Buddhism</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>读书笔记 | 快速阅读术</title>
+    <url>/posts/e2aac7d3/</url>
+    <content><![CDATA[<ul>
+<li>呼吸式阅读</li>
+<li>一行采集</li>
+<li>一行评论</li>
+<li>自我评定</li>
+</ul>
+<span id="more"></span>
+
+
+
+<h2 id="呼吸式阅读"><a href="#呼吸式阅读" class="headerlink" title="呼吸式阅读"></a>呼吸式阅读</h2><p>一：<strong>一行采集</strong>，仅摘取最有魅力的片段</p>
+<p>二：<strong>一行精华</strong>：采撷【xie】最精彩的一行</p>
+<p>三：<strong>一行评论</strong>，回味重要段落</p>
+<p>四：<strong>自我评定</strong>，定期确定自己的读书足迹</p>
+<h2 id="流水式阅读"><a href="#流水式阅读" class="headerlink" title="流水式阅读"></a>流水式阅读</h2><p>一：仔细阅读序言和目录</p>
+<p>二： 仅读开头和结尾的5行</p>
+<p>三：确定了关键词之后再读</p>
+<p>四：使用多种阅读节奏阅读</p>
+<h2 id="写在最后："><a href="#写在最后：" class="headerlink" title="写在最后："></a>写在最后：</h2><p>不求记忆地阅读</p>
+<p>书并非非读不可，因此阅读生活应该是快乐的</p>
+<hr>
+<div  align="center">    
+<img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/Reading-Notes/e5a6e343a9df4f8680a1b9b5941250af_th.jpg?x-oss-process=style/moon" width = "821" height = "531" "name"  align=center /><font face="Times New Roman"></font></a>
+</div>
+
+<p>内容出自（《快速阅读术》— 印南敦史）</p>
+]]></content>
+      <categories>
+        <category>Reading Notes</category>
+        <category>Tips</category>
+      </categories>
+      <tags>
+        <tag>Reading Notes</tag>
+        <tag>Tips</tag>
       </tags>
   </entry>
   <entry>
