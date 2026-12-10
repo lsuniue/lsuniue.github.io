@@ -1,13 +1,13 @@
-https://langiue.cn/privacy/index.html
-https://langiue.cn/about/index.html
+https://langiue.cn/privacy/
+https://langiue.cn/about/
 https://langiue.cn/posts/c5317df1/
 https://langiue.cn/posts/a7e4b912/
 https://langiue.cn/posts/cba5eed1/
 https://langiue.cn/posts/7846f4cc/
 https://langiue.cn/posts/6528e87/
 https://langiue.cn/posts/8c2f229a/
-https://langiue.cn/posts/e2aac7d3/
 https://langiue.cn/posts/405d7bc9/
+https://langiue.cn/posts/e2aac7d3/
 https://langiue.cn/posts/dd26104d/
 https://langiue.cn/posts/f0183ead/
 https://langiue.cn/posts/1828c993/
@@ -27,8 +27,8 @@ https://langiue.cn/posts/5fbc4a11/
 https://langiue.cn/posts/5e12d2fa/
 https://langiue.cn/posts/58f43728/
 https://langiue.cn/posts/ebfecfce/
-https://langiue.cn/posts/fedb1f39/
 https://langiue.cn/posts/35c4a57b/
+https://langiue.cn/posts/fedb1f39/
 https://langiue.cn/posts/aaad910/
 https://langiue.cn/posts/527ffd1b/
 https://langiue.cn/posts/5f35651b/
