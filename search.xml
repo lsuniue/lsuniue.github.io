@@ -3076,7 +3076,7 @@ $ hexo init blog
       </tags>
   </entry>
   <entry>
-    <title>DeepSeek Harness（dsh）避坑实战（一）：装完输入框变灰？先过 Node 版本与两大安全锁</title>
+    <title>DeepSeek Harness 避坑（一）：Node 坑与两大安全锁</title>
     <url>/posts/dsh2026a/</url>
     <content><![CDATA[<p>用了一段时间网页端大模型之后，很多开发者和科研人都会冒出同一个想法：<strong>能不能让大模型直接进到本地工作目录里读代码、改文件、跑终端，而不是每天手动来回复制粘贴？</strong></p>
 <p>DeepSeek 开源的本地智能体运行时框架 <strong>DeepSeek Harness（命令行简称为 <code>dsh</code>，MIT 许可，当前处于 Developer Preview 阶段）</strong>，正是面向这个工程场景构建的。但它的官方文档偏底层架构 Reference（涉及 Cordis 微内核、插件树、能力接缝等概念），第一次上手直接啃源码文档很容易迷失方向。</p>
