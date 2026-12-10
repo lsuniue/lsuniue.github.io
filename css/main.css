@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #06cb77;
+    background: #ba37db;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3282,6 +3282,15 @@ header.header {
   color: #475569;
   line-height: 1.75;
   overflow-wrap: anywhere;
+}
+.post-body a:not(.headerlink):not(.btn):not(.fancybox) {
+  color: #1d4ed8;
+  border-bottom: 1px solid rgba(29,78,216,0.35);
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.post-body a:not(.headerlink):not(.btn):not(.fancybox):hover {
+  color: #1e3a8a;
+  border-bottom-color: #1e3a8a;
 }
 .sidebar-nav {
   margin-bottom: 10px !important;
