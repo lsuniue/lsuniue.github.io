@@ -1488,7 +1488,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ba37db;
+    background: #fff;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3277,7 +3277,13 @@ header.header {
   font-weight: 500;
 }
 .post-body #参考来源 + ol,
-.post-body #参考来源 + ul {
+.post-body #参考来源 + ul,
+.post-body #参考文献 + ol,
+.post-body #参考文献 + ul,
+.post-body #参考资料 + ol,
+.post-body #参考资料 + ul,
+.post-body #References + ol,
+.post-body #References + ul {
   font-size: 0.92em;
   color: #475569;
   line-height: 1.75;
