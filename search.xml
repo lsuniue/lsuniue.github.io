@@ -282,7 +282,7 @@
 <p>结果如图1所示：</p>
 <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/1-basic-plot-001.jpg?x-oss-process=style/moon" alt="Figure1-Basic plot of x and y">
 
-<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以<strong>ggplot2</strong>为例）可以通过**library(ggplot2)**直接加载。</p>
+<h2 id="安装包使用"><a href="#安装包使用" class="headerlink" title="安装包使用"></a>安装包使用</h2><p>安装包的使用需要注册并加载，注册过的安装包（以 <strong>ggplot2</strong> 为例）可以通过 <code>library(ggplot2)</code> 直接加载。</p>
 <ul>
 <li><h4 id="单个注册与加载"><a href="#单个注册与加载" class="headerlink" title="单个注册与加载"></a>单个注册与加载</h4></li>
 </ul>
@@ -296,7 +296,7 @@
 <h2 id="帮助"><a href="#帮助" class="headerlink" title="帮助"></a>帮助</h2><p>在命令行窗口依次输入并分别运行以下三个命令：</p>
 <figure class="highlight stata"><table><tr><td class="code"><pre><span class="line"><span class="keyword">help</span>(<span class="keyword">plot</span>)</span><br><span class="line">?<span class="keyword">plot</span></span><br><span class="line">??regression</span><br></pre></td></tr></table></figure>
 <blockquote>
-<p><strong>help(plot)<strong>或</strong>?plot</strong>查看函数plot的具体说明<br><strong>??regression</strong>查找与regression有关的库或安装包</p>
+<p><code>help(plot)</code> 或 <code>?plot</code> 查看函数 <code>plot</code> 的具体说明<br><code>??regression</code> 查找与 <code>regression</code> 有关的库或安装包</p>
 </blockquote>
 <h1 id="References"><a href="#References" class="headerlink" title="References"></a>References</h1><p>Lovelace, R., &amp; Cheshire, J. (2014). Introduction to visualising spatial data in R. National Centre for Research<br>Methods Working Papers, 14(03). Retrieved from <a href="https://github.com/Robinlovelace/Creating-maps-in-R">https://github.com/Robinlovelace/Creating-maps-in-R</a><br>Bivand, R. S., Pebesma, E. J., &amp; Rubio, V. G. (2013). Applied spatial data analysis with R. Springer. 2nd ed.<br>Cheshire, J., &amp; Lovelace, R. (2015). Spatial data visualisation with R. In C. Brunsdon &amp; A. Singleton (Eds.),<br>Geocomputation (pp. 1–14). SAGE Publications. Retrieved from <a href="https://github.com/geocomPP/sdv">https://github.com/geocomPP/sdv</a> . Full<br>chapter available from <a href="https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R">https://www.researchgate.net/publication/274697165_Spatial_data_visualisation_with_R</a><br>Dorman, M. (2014). Learning R for Geospatial Analysis. Packt Publishing Ltd.<br>Gillespie, Colin, and Robin Lovelace. 2016. Efficient R Programming: A Practical Guide to Smarter<br>Programming. O’Reilly Media. <a href="https://csgillespie.github.io/efficientR/">https://csgillespie.github.io/efficientR/</a>.<br>Kabacoff, R. (2011). R in Action. Manning Publications Co.<br>Lamigueiro, O. P. (2012). solaR: Solar Radiation and Photovoltaic Systems with R. Journal of Statistical<br>Software, 50(9), 1–32. Retrieved from <a href="http://www.jstatsoft.org/v50/i09">http://www.jstatsoft.org/v50/i09</a><br>Wickham, H. (2014). Tidy data. The Journal of Statistical Software, 14(5), Retrieved from <a href="http://www.jstatsoft.org/v59/i10">http://www.jstatsoft.org/v59/i10</a><br>Wilkinson, L. (2005). The grammar of graphics. Springer.</p>
 ]]></content>
@@ -331,14 +331,14 @@
 <figure class="highlight dart"><table><tr><td class="code"><pre><span class="line"><span class="title function_">library</span>(rgdal)  # load package ：<span class="title class_">Geospatial</span> <span class="title class_">Data</span> <span class="title class_">Abstraction</span> <span class="title class_">Library</span></span><br><span class="line">lnd &lt;- <span class="title function_">readOGR</span>(dsn = <span class="string">&quot;data&quot;</span>, layer = <span class="string">&quot;london_sport&quot;</span>) # read data</span><br></pre></td></tr></table></figure>
 
 <blockquote>
-<p>**readOGR():**读取shapfile文件,并在R中赋予它一个新的对象名：lnd<br>第一个参数，dsn &#x3D; shapfile文件所在的文件夹名<br>第二个参数，layer &#x3D; shapfile文件名，省略扩展名<br>文件名均用字符串形式表示(即:”文件名”)<br>R有一个默认参数执行顺序：readOGR(“data”, “london_sport”)效果同上<br>至于如何加载其他不同类型的空间数据，可以通过?readOGR查看帮助文档。</p>
+<p>**<code>readOGR()</code>**：读取 shapfile 文件，并在 R 中赋予它一个新的对象名：<code>lnd</code><br>第一个参数，dsn &#x3D; shapfile文件所在的文件夹名<br>第二个参数，layer &#x3D; shapfile文件名，省略扩展名<br>文件名均用字符串形式表示(即:”文件名”)<br>R有一个默认参数执行顺序：readOGR(“data”, “london_sport”)效果同上<br>至于如何加载其他不同类型的空间数据，可以通过?readOGR查看帮助文档。</p>
 </blockquote>
-<h1 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h1><h2 id="属性槽"><a href="#属性槽" class="headerlink" title="属性槽"></a>属性槽</h2><p>R中的空间对象由不同的**<code>属性槽</code>**组成，比较重要的：<br>@: 获取对象的属性槽<br>@data: 数据槽，也就是数据属性表。<br>@polygons：多边形槽，顶点的空间位置。</p>
+<h1 id="数据结构"><a href="#数据结构" class="headerlink" title="数据结构"></a>数据结构</h1><h2 id="属性槽"><a href="#属性槽" class="headerlink" title="属性槽"></a>属性槽</h2><p>R 中的空间对象由不同的 <code>属性槽</code> 组成，比较重要的：<br>@: 获取对象的属性槽<br>@data: 数据槽，也就是数据属性表。<br>@polygons：多边形槽，顶点的空间位置。</p>
 <h2 id="基本函数"><a href="#基本函数" class="headerlink" title="基本函数"></a>基本函数</h2><p>以2001年的伦敦自治市的体育数据为例:</p>
 <h3 id="head函数"><a href="#head函数" class="headerlink" title="head函数"></a>head函数</h3><figure class="highlight less"><table><tr><td class="code"><pre><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@data</span>, n = <span class="number">2</span>)  # <span class="selector-tag">show</span> <span class="selector-tag">the</span> <span class="selector-tag">first</span> <span class="selector-tag">two</span> <span class="selector-tag">lines</span> <span class="selector-tag">of</span> <span class="selector-tag">data</span></span><br><span class="line"><span class="selector-tag">head</span>(lnd<span class="variable">@polygons</span>[[<span class="number">1</span>]]<span class="variable">@Polygons</span>[[<span class="number">1</span>]]<span class="variable">@coords</span>, <span class="number">3</span>)</span><br><span class="line"><span class="selector-tag">mean</span>(lnd$Partic_Per)</span><br></pre></td></tr></table></figure>
 
 <blockquote>
-<p>1.head(lnd@data):默认输出数据属性表的前六行<br>1.head(lnd@data, n &#x3D; 2):输出数据属性表的前两行<br>2.lnd@polygons[[1]]: 第一个多边形<br>2.lnd@polygons[[1]]@Polygons[[1]]: 第一个多边形的**<code>第一个多边形形状(通常也只有一个)</code>**<br>2.lnd@polygons[[1]]@Polygons[[1]]@coords: 第一个多边形的第一个多边形形状的**<code>坐标</code>**<br>3.$: 获取数据属性表中的变量<br>3.Partic_Per :sports participation per 100 people</p>
+<p>1.head(lnd@data):默认输出数据属性表的前六行<br>1.head(lnd@data, n &#x3D; 2):输出数据属性表的前两行<br>2. <code>lnd@polygons[[1]]</code>：第一个多边形<br>2. <code>lnd@polygons[[1]]@Polygons[[1]]</code>：第一个多边形的 <code>第一个多边形形状(通常也只有一个)</code><br>2. <code>lnd@polygons[[1]]@Polygons[[1]]@coords</code>：第一个多边形的第一个多边形形状的 <code>坐标</code><br>3.$: 获取数据属性表中的变量<br>3.Partic_Per :sports participation per 100 people</p>
 </blockquote>
 <h3 id="sapply函数"><a href="#sapply函数" class="headerlink" title="sapply函数"></a>sapply函数</h3><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line"><span class="keyword">a</span> &lt;- <span class="number">1</span>:<span class="number">10</span></span><br><span class="line">sqrt_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,sqrt<span class="punctuation">)</span></span><br><span class="line">double_a &lt;- sapply<span class="punctuation">(</span><span class="keyword">a</span>,function<span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="number">2</span>*x<span class="punctuation">)</span></span><br><span class="line">sapply<span class="punctuation">(</span>lnd@data, class<span class="punctuation">)</span> # check the classes of all the variables</span><br><span class="line">lnd$Pop_2001 &lt;- as.numeric<span class="punctuation">(</span>as.character<span class="punctuation">(</span>lnd$Pop_2001<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 
@@ -349,12 +349,12 @@
 
 <h2 id="条件查询"><a href="#条件查询" class="headerlink" title="条件查询"></a>条件查询</h2><figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="attribute">lnd</span>@data[<span class="number">1</span>:<span class="number">2</span>, <span class="number">1</span>:<span class="number">3</span>]</span><br><span class="line"><span class="attribute">lnd</span>@data[lnd$Partic_Per &lt; <span class="number">15</span>, ]</span><br></pre></td></tr></table></figure>
 <blockquote>
-<p>[1:2, 1:3]：显示数据的前两行，前三列<br>[lnd$Partic_Per &lt; 15, ]：显示数据中变量Partic_Per小于15的所有行，**<code>逗号</code>**后为空：默认显示：所有列</p>
+<p>[ , ]: <code>逗号</code> 前是行，<code>逗号</code> 后是列<br>[1:2, 1:3]：显示数据的前两行，前三列<br>[lnd$Partic_Per &lt; 15, ]：显示数据中变量Partic_Per小于15的所有行，<code>逗号</code> 后为空：默认显示：所有列</p>
 </blockquote>
 <h2 id="作图"><a href="#作图" class="headerlink" title="作图"></a>作图</h2><figure class="highlight routeros"><table><tr><td class="code"><pre><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 20 &amp; lnd<span class="variable">$Partic_Per</span> &lt; 25</span><br><span class="line">head(sel)</span><br><span class="line">plot(lnd[sel, ])</span><br><span class="line"></span><br><span class="line">plot(lnd, col = <span class="string">&quot;lightgrey&quot;</span>) # plot the london_sport object</span><br><span class="line">sel &lt;- lnd<span class="variable">$Partic_Per</span> &gt; 25</span><br><span class="line">plot(lnd[ sel, ], col = <span class="string">&quot;turquoise&quot;</span>, <span class="built_in">add</span> = <span class="literal">TRUE</span>) # <span class="built_in">add</span> selected zones <span class="keyword">to</span> map</span><br></pre></td></tr></table></figure>
 
 <blockquote>
-<p>col &#x3D; “lightgrey”: 浅灰色<br>col &#x3D; “turquoise”: 绿宝石色<br>add &#x3D; TRUE: 在底图**<code>plot(lnd, col = &quot;lightgrey&quot;)</code>**上增加新的图层</p>
+<p>col &#x3D; “lightgrey”: 浅灰色<br>col &#x3D; “turquoise”: 绿宝石色<br>add &#x3D; TRUE: 在底图 <code>plot(lnd, col = &quot;lightgrey&quot;)</code> 上增加新的图层</p>
 </blockquote>
 <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/3-areas-of-high-sports-participation-003.png?x-oss-process=style/moon" alt="图3-伦敦市运动参与率较高区域">
 
@@ -380,7 +380,7 @@
 <h1 id="象限分颜色表示"><a href="#象限分颜色表示" class="headerlink" title="象限分颜色表示"></a>象限分颜色表示</h1><h2 id="获取经纬度"><a href="#获取经纬度" class="headerlink" title="获取经纬度"></a>获取经纬度</h2><figure class="highlight lua"><table><tr><td class="code"><pre><span class="line">lng &lt;- coordinates(gCentroid(lnd))<span class="string">[[1]]</span></span><br><span class="line">lat &lt;- coordinates(gCentroid(lnd))<span class="string">[[2]]</span></span><br></pre></td></tr></table></figure>
 
 <blockquote>
-<p>coordinates(lnd): 返回两列数：第一列**<code>经度</code><strong>，第二列</strong><code>纬度</code>**。<br>2.lng: 获取经度<br>3.lat: 获取纬度<br>这个教程来自github上的一个开源项目，原项目的经纬度写反了，我发现了这个错误。</p>
+<p>coordinates(lnd): 返回两列数：第一列 <code>经度</code>，第二列 <code>纬度</code>。<br>2.lng: 获取经度<br>3.lat: 获取纬度<br>这个教程来自github上的一个开源项目，原项目的经纬度写反了，我发现了这个错误。</p>
 </blockquote>
 <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/uploads/R-Spatial-Analysis/5-my-first-pull-005.png?x-oss-process=style/moon" alt="Figure5-My first pull request">
 
@@ -620,19 +620,24 @@
 <h2 id="ggplot底图"><a href="#ggplot底图" class="headerlink" title="ggplot底图"></a><strong>ggplot</strong>底图</h2><p>底图基本结构：数据名称和X轴、Y轴参数。</p>
 <figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>ggplot2<span class="punctuation">)</span></span><br><span class="line">p &lt;- ggplot<span class="punctuation">(</span>lnd@data, aes<span class="punctuation">(</span>Partic_Per, Pop_2001<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 <blockquote>
-<p>**ggplot():<strong>第一个参数：数据名称；第二个参数：</strong>ggplot():<strong>内部的</strong>aes()**分别是X轴、y轴参数。</p>
+<p><code>ggplot()</code>：第一个参数：数据名称；第二个参数：<code>ggplot()</code> 内部的 <code>aes()</code> 分别是 X 轴、y 轴参数。</p>
 </blockquote>
 <h2 id="增加图层"><a href="#增加图层" class="headerlink" title="增加图层"></a>增加图层</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">p + geom_point<span class="punctuation">(</span>aes<span class="punctuation">(</span>color = Partic_Per, size = Pop_2001<span class="punctuation">)</span><span class="punctuation">)</span> +</span><br><span class="line">  geom_text<span class="punctuation">(</span>size = <span class="number">2</span>, aes<span class="punctuation">(</span>label = name<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 <blockquote>
-<p>1.<strong>geom_point</strong>内部的**aes():**点的<code>颜色</code>、<code>大小</code>参数<br>2.**geom_text:**第一个参数:点的<code>大小</code>；第二个参数点标签的<code>内容</code></p>
+<ol>
+<li><code>geom_point</code> 内部的 <code>aes()</code>：点的 <code>颜色</code>、<code>大小</code> 参数</li>
+<li><code>geom_text</code>：第一个参数：点的 <code>大小</code>；第二个参数：点标签的 <code>内容</code></li>
+</ol>
 </blockquote>
 <img src="https://isaiah.oss-cn-hongkong.aliyuncs.com/images/@uploads/R-Spatial-Analysis/16-ggplot-for-text.png?x-oss-process=style/moon" alt="Figure16-ggplot for text">
 
-<h1 id="ggmap"><a href="#ggmap" class="headerlink" title="ggmap"></a>ggmap</h1><p><strong>ggmap</strong>是<strong>ggplot2</strong>在空间数据可视化上的应用。<strong>ggmap</strong>不能直接识别空间数据，需要用<strong>fortify()<strong>函数将空间数据转换为</strong>data.frame</strong>格式。</p>
+<h1 id="ggmap"><a href="#ggmap" class="headerlink" title="ggmap"></a>ggmap</h1><p><strong>ggmap</strong> 是 <strong>ggplot2</strong> 在空间数据可视化上的应用。<strong>ggmap</strong> 不能直接识别空间数据，需要用 <code>fortify()</code> 函数将空间数据转换为 <code>data.frame</code> 格式。</p>
 <h2 id="转化data-frame"><a href="#转化data-frame" class="headerlink" title="转化data.frame"></a>转化<strong>data.frame</strong></h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">library<span class="punctuation">(</span>rgeos<span class="punctuation">)</span></span><br><span class="line">lnd_f &lt;- fortify<span class="punctuation">(</span>lnd<span class="punctuation">)</span> # maptools/rgeos</span><br></pre></td></tr></table></figure>
 
 <blockquote>
-<p>1.<strong>fortify()<strong>位于<code>maptools/rgeos</code>安装包下<br>2.将空间数据</strong>lnd</strong>转化为了<code>data.frame</code>格式。</p>
+<ol>
+<li><code>fortify()</code> 位于 <code>maptools/rgeos</code> 安装包下<br>2.将空间数据<strong>lnd</strong>转化为了<code>data.frame</code>格式。</li>
+</ol>
 </blockquote>
 <h2 id="查看数据结构"><a href="#查看数据结构" class="headerlink" title="查看数据结构"></a>查看数据结构</h2><figure class="highlight dns"><table><tr><td class="code"><pre><span class="line">summary<span class="punctuation">(</span>lnd<span class="punctuation">)</span></span><br><span class="line">summary<span class="punctuation">(</span>lnd_f<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 
@@ -1114,9 +1119,9 @@
 </ul>
 <p><kbd>ctrl</kbd>+<kbd>shift</kbd>+<kbd>P</kbd> 打开 Package Control: ,输入<code>markdownPreview</code>，依次选择<code>markdownPreview</code>-&gt;<code>markdown</code>,在浏览器预览。</p>
 <h2 id="Emment"><a href="#Emment" class="headerlink" title="Emment"></a><a href="https://www.emmet.io/">Emment</a></h2><ul>
-<li>**简介:**Emmet是一个网络开发者工具包，缩写语法具有快速编写HTML、CSS的功能，可以极大地简化开发者的HTML＆CSS工作流程，提高前端开发效率。</li>
-<li>**Emmet插件:**Emmet因其强大的功能，有多种编辑器支持。本文主要介绍sublime中的Emmet插件。</li>
-<li><strong>注释:</strong><kbd>ctrl</kbd>+<kbd>/</kbd>注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd>生成 <code>&lt;!--  --&gt;</code>。</li>
+<li><strong>简介</strong>：Emmet 是一个网络开发者工具包，缩写语法具有快速编写 HTML、CSS 的功能，可以极大地简化开发者的 HTML＆CSS 工作流程，提高前端开发效率。</li>
+<li><strong>Emmet 插件</strong>：Emmet 因其强大的功能，有多种编辑器支持。本文主要介绍 Sublime 中的 Emmet 插件。</li>
+<li><strong>注释</strong>：<kbd>ctrl</kbd>+<kbd>/</kbd> 注释掉当前整行；<kbd>c</kbd>+<kbd>tab</kbd> 生成 <code>&lt;!--  --&gt;</code>。</li>
 </ul>
 <h3 id="1-文档初始化"><a href="#1-文档初始化" class="headerlink" title="1. 文档初始化"></a>1. 文档初始化</h3><p>HTML文档的四个基本标签<code>&lt;html&gt;、&lt;head&gt;、&lt;title&gt;、&lt;body&gt;</code>可以通过快捷键快速生成。</p>
 <h4 id="HTML5"><a href="#HTML5" class="headerlink" title="HTML5"></a>HTML5</h4><p><kbd>ctrl</kbd>+<kbd>N</kbd> 新建文件,另存为HTML格式。在文档内输入<code>!</code>或<code>html:5</code>, 按<kbd>tab</kbd>键，自动生成HTML5文档的四个基本标签如下：</p>
@@ -1134,10 +1139,10 @@
 <figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="section">&lt;div&gt;</span></span><br><span class="line">    <span class="section">&lt;p&gt;</span><span class="section">&lt;span&gt;</span><span class="section">&lt;/span&gt;</span><span class="section">&lt;em&gt;</span><span class="section">&lt;/em&gt;</span><span class="section">&lt;/p&gt;</span></span><br><span class="line">    <span class="section">&lt;blockquote&gt;</span><span class="section">&lt;/blockquote&gt;</span></span><br><span class="line"><span class="section">&lt;/div&gt;</span></span><br></pre></td></tr></table></figure>
 
 <h4 id="分组"><a href="#分组" class="headerlink" title="分组"></a>分组</h4><ul>
-<li><p><strong>分组1:</strong><code>()</code> div&gt;(header&gt;ul&gt;li*2&gt;a)+footer&gt;p</p>
+<li><p><strong>分组 1</strong>：<code>()</code> div&gt;(header&gt;ul&gt;li*2&gt;a)+footer&gt;p</p>
 <figure class="highlight xml"><table><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">div</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">header</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">ul</span>&gt;</span></span><br><span class="line">            <span class="tag">&lt;<span class="name">li</span>&gt;</span><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span><span class="tag">&lt;/<span class="name">li</span>&gt;</span></span><br><span class="line">            <span class="tag">&lt;<span class="name">li</span>&gt;</span><span class="tag">&lt;<span class="name">a</span> <span class="attr">href</span>=<span class="string">&quot;&quot;</span>&gt;</span><span class="tag">&lt;/<span class="name">a</span>&gt;</span><span class="tag">&lt;/<span class="name">li</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;/<span class="name">ul</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">header</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;<span class="name">footer</span>&gt;</span></span><br><span class="line">        <span class="tag">&lt;<span class="name">p</span>&gt;</span><span class="tag">&lt;/<span class="name">p</span>&gt;</span></span><br><span class="line">    <span class="tag">&lt;/<span class="name">footer</span>&gt;</span></span><br><span class="line"><span class="tag">&lt;/<span class="name">div</span>&gt;</span></span><br></pre></td></tr></table></figure>
 </li>
-<li><p><strong>分组2:</strong><code>()</code> (div&gt;dl&gt;(dt+dd)*3)+footer&gt;p</p>
+<li><p><strong>分组 2</strong>：<code>()</code> (div&gt;dl&gt;(dt+dd)*3)+footer&gt;p</p>
 <figure class="highlight apache"><table><tr><td class="code"><pre><span class="line"><span class="section">&lt;div&gt;</span></span><br><span class="line">    <span class="section">&lt;dl&gt;</span></span><br><span class="line">        <span class="section">&lt;dt&gt;</span><span class="section">&lt;/dt&gt;</span></span><br><span class="line">        <span class="section">&lt;dd&gt;</span><span class="section">&lt;/dd&gt;</span></span><br><span class="line">        <span class="section">&lt;dt&gt;</span><span class="section">&lt;/dt&gt;</span></span><br><span class="line">        <span class="section">&lt;dd&gt;</span><span class="section">&lt;/dd&gt;</span></span><br><span class="line">        <span class="section">&lt;dt&gt;</span><span class="section">&lt;/dt&gt;</span></span><br><span class="line">        <span class="section">&lt;dd&gt;</span><span class="section">&lt;/dd&gt;</span></span><br><span class="line">    <span class="section">&lt;/dl&gt;</span></span><br><span class="line"><span class="section">&lt;/div&gt;</span></span><br><span class="line"><span class="section">&lt;footer&gt;</span></span><br><span class="line">    <span class="section">&lt;p&gt;</span><span class="section">&lt;/p&gt;</span></span><br><span class="line"><span class="section">&lt;/footer&gt;</span></span><br></pre></td></tr></table></figure></li>
 </ul>
 <h4 id="乘法"><a href="#乘法" class="headerlink" title="乘法"></a>乘法</h4><p><code>*</code> ul&gt;li*5</p>
