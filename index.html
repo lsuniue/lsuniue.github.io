@@ -12,7 +12,7 @@
   <link rel="mask-icon" href="/images/favicon-180.png?v=e55dd9bf" color="#222">
   <meta name="google-site-verification" content="6H-CZQ_ju7WtK1YElo8Lri0x0l1U8W1qveKigEhSi-s">
 
-<link rel="stylesheet" href="/css/main.css?v=788bd073">
+<link rel="stylesheet" href="/css/main.css?v=c1e387f1">
 
 
 
@@ -272,7 +272,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-10 20:56:46" itemprop="dateModified" datetime="2026-12-10T20:56:46+08:00">2026-12-10</time>
+      <time title="修改时间：2026-12-11 11:27:39" itemprop="dateModified" datetime="2026-12-11T11:27:39+08:00">2026-12-11</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -294,7 +294,7 @@
     </span>
 </div>
 
-            <div class="post-description">DeepSeek 开源本地 Agent 框架 dsh 连载第 1 期：核实 Node 22.19/24 版本硬要求，拆解装完输入框变灰与 API Key 保存变空两大安全机制，附空白目录首任务验证清单。</div>
+            <div class="post-description">DeepSeek 开源本地 Agent 框架 dsh 上手与安全机制实测笔记：核实 Node 22.19/24 版本硬要求，拆解装完输入框变灰与 API Key 保存变空两大安全锁，附 Windows 本机环境实测与边界说明。</div>
         </div>
       </header>
 
@@ -304,7 +304,7 @@
     <div class="post-body" itemprop="articleBody">
           <p>用了一段时间网页端大模型之后，很多开发者和科研人都会冒出同一个想法：<strong>能不能让大模型直接进到本地工作目录里读代码、改文件、跑终端，而不是每天手动来回复制粘贴？</strong></p>
 <p>DeepSeek 开源的本地智能体运行时框架 <strong>DeepSeek Harness（命令行简称为 <code>dsh</code>，MIT 许可，当前处于 Developer Preview 阶段）</strong>，正是面向这个工程场景构建的。但它的官方文档偏底层架构 Reference（涉及 Cordis 微内核、插件树、能力接缝等概念），第一次上手直接啃源码文档很容易迷失方向。</p>
-<p>因此我把整套上手链路拆成 <strong>4 期避坑连载</strong>，每期只彻底解决一个真实卡点。这篇是 <strong>第 1 期</strong>，基于官方公开仓库核实，重点讲清新手跑通第一个本地任务前最容易懵的 <strong>3 件事：Node.js 版本陷阱、零安装启动流程，以及刚打开 Web 界面就会遇到的两个“假 Bug”</strong>。</p>
+<p>因此我把整套本地验证整理为 <strong>两篇实测笔记</strong>：这篇聚焦新手跑通前最容易懵的 <strong>3 件事——Node.js 版本陷阱、零安装启动流程，以及刚打开 Web 界面就会遇到的两个“假 Bug”</strong>（实测环境：Windows 11 + <code>Node v24.18.0</code> + <code>dsh 0.2.2-rc.1</code>，实测输出 <code>dsh --version</code> 返回 <code>0.2.2-rc.1</code>）；后续终结篇再直接结合本机实跑日志拆解沙箱策略、<code>--dump-default-config</code> 配置树与无头模式凭证链。</p>
 <div class="out-img-topic"><a href="/posts/dsh2026a/" rel="contents"><img src="/uploads/covers/2026-12-dsh-cover.png" alt="DeepSeek Harness 避坑（一）：Node 坑与两大安全锁" class="img-topic" loading="lazy"></a></div>
           <!--noindex-->
             <div class="post-button">
