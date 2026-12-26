@@ -13,7 +13,7 @@
   <url>
     <loc>https://langiue.cn/posts/iclr24syc/</loc>
     
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -22,7 +22,16 @@
   <url>
     <loc>https://langiue.cn/posts/dsh2026b/</loc>
     
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-26</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://langiue.cn/posts/dsh2026a/</loc>
+    
+    <lastmod>2026-12-26</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -345,15 +354,6 @@
   
   <url>
     <loc>https://langiue.cn/posts/aaad910/</loc>
-    
-    <lastmod>2026-12-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://langiue.cn/posts/dsh2026a/</loc>
     
     <lastmod>2026-12-11</lastmod>
     
