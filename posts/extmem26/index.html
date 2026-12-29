@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon-180.png?v=e55dd9bf">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png?v=84313c8f">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16.png?v=19d39b3c">
+  <link rel="mask-icon" href="/images/favicon-180.png?v=e55dd9bf" color="#222">
+  <meta name="google-site-verification" content="6H-CZQ_ju7WtK1YElo8Lri0x0l1U8W1qveKigEhSi-s">
+
+<link rel="stylesheet" href="/css/main.css?v=64b22961">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha256-4Lad8m4ZWW1Lgb9+sMVLYEfnIh7BjV1NQMEe79Pviks=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"langiue.cn","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.1","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"atom-one-light","dark":"atom-one-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac"},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":true,"color":"#e67e22","save":"manual"},"mediumzoom":false,"lazyload":false,"pangu":true,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="基于 2023–2024 三篇同行评议实证，拆解 AI 读论文时书目编造、联网引用错配与长窗失忆三类失真路径，给出一套 Zotero 加纯文本三文件防幻觉精读工作流。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架">
+<meta property="og:url" content="https://langiue.cn/posts/extmem26/">
+<meta property="og:site_name" content="Isaiah">
+<meta property="og:description" content="基于 2023–2024 三篇同行评议实证，拆解 AI 读论文时书目编造、联网引用错配与长窗失忆三类失真路径，给出一套 Zotero 加纯文本三文件防幻觉精读工作流。">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://langiue.cn/uploads/2027-01-literature-memory/hallucination-vs-memory-defense.png">
+<meta property="og:image" content="https://langiue.cn/uploads/2027-01-literature-memory/external-memory-workspace.png">
+<meta property="article:published_time" content="2026-12-29T08:30:00.000Z">
+<meta property="article:modified_time" content="2026-12-29T08:26:34.859Z">
+<meta property="article:author" content="Isaiah">
+<meta property="article:tag" content="科研方法">
+<meta property="article:tag" content="文献精读">
+<meta property="article:tag" content="防幻觉">
+<meta property="article:tag" content="外部记忆">
+<meta property="article:tag" content="Zotero">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://langiue.cn/uploads/2027-01-literature-memory/hallucination-vs-memory-defense.png">
+
+
+<link rel="canonical" href="https://langiue.cn/posts/extmem26/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://langiue.cn/posts/extmem26/","path":"posts/extmem26/","title":"AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架 | Isaiah</title>
+  
+
+
+
+  <script data-pjax defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{&quot;token&quot;: &quot;9dcb91d8e2864498b1ad77a9ad552165&quot;}'></script>
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/next-theme-pjax/0.6.0/pjax.min.js" integrity="sha256-vxLn1tSKWD4dqbMRyv940UYw4sXgMtYcK6reefzZrao=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.umd.js" integrity="sha256-QnJV4HT5r8i89ovZGRD86iynZqHerEbT2xt69vDM36I=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pangu/7.2.1/pangu.umd.js" integrity="sha256-kRsxecBnwG6mULFPe2E6UKnNm8XfDOuDwCOprjLZuX8=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script><script src="/js/bookmark.js" defer></script><script src="/js/pjax.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+  <script class="next-config" data-name="mermaid" type="application/json">{"enable":true,"theme":{"light":"default","dark":"dark"},"js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.10.1/mermaid.min.js","integrity":"sha256-BmQmdWDS8X2OTbrwELWK366LV6escyWhHHe0XCTU/Hk="}}</script>
+  <script src="/js/third-party/tags/mermaid.js" defer></script>
+
+
+  <script src="/js/third-party/fancybox.js" defer></script>
+
+
+
+  
+  <script data-pjax async src="https://events.vercount.one/js"></script>
+
+
+
+
+<link rel="shortcut icon" href="/favicon.ico?v=20261208">
+<link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261208">
+<link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96.png?v=3c2225f2">
+<meta name="google-adsense-account" content="ca-pub-7205842810314427">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7205842810314427" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css"><meta property="og:image" content="/uploads/covers/2027-01-literature-memory-cover.jpg">
+<meta name="twitter:image" content="/uploads/covers/2027-01-literature-memory-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架",
+  "description": "基于 2023–2024 三篇同行评议实证，拆解 AI 读论文时书目编造、联网引用错配与长窗失忆三类失真路径，给出一套 Zotero 加纯文本三文件防幻觉精读工作流。",
+  "image": ["/uploads/covers/2027-01-literature-memory-cover.jpg"],
+  "datePublished": "2026-12-29T08:30:00.000Z",
+  "dateModified": "2026-12-29T08:26:34.859Z",
+  "author": {
+    "@type": "Person",
+    "name": "Isaiah",
+    "url": "https://langiue.cn/about/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Isaiah",
+    "url": "https://langiue.cn/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://langiue.cn/posts/extmem26/"
+  }
+}
+</script>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+<link rel="alternate" href="/atom.xml" title="Isaiah" type="application/atom+xml">
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-search popup-trigger" aria-label="搜索" role="button">
+      <i class="fa fa-search fa-fw fa-lg"></i>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">Isaiah</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">不要问我太阳有多高</p>
+  </div>
+
+  <div class="site-nav-toggle" aria-label="切换导航栏" role="button">
+      <i class="fa fa-ellipsis fa-fw fa-lg"></i>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-空间分析"><a href="/categories/Spatial-Analysis/" rel="section"><i class="fa fa-globe-asia fa-fw"></i>空间分析</a></li><li class="menu-item menu-item-读书笔记"><a href="/categories/Reading-Notes/" rel="section"><i class="fa fa-book-open fa-fw"></i>读书笔记</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">42</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">53</span></a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">71</span></a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  
+  <template id="search-popup-template"><div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div></template>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%AE%9E%E8%AF%81%E6%9D%A5%E6%BA%90%E4%B8%8E%E8%AE%A8%E8%AE%BA%E8%BE%B9%E7%95%8C%EF%BC%88Scope-Non-goals%EF%BC%89"><span class="nav-text">实证来源与讨论边界（Scope &amp; Non-goals）</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%80%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E3%80%8C%E6%8D%A2%E5%BC%BA%E6%A8%A1%E5%9E%8B%E3%80%81%E5%BC%80%E8%81%94%E7%BD%91%E3%80%81%E5%A1%9E%E6%BB%A1%E9%95%BF%E7%AA%97%E5%8F%A3%E3%80%8D%E5%85%A8%E9%83%BD%E4%BC%9A%E6%BC%8F%EF%BC%9F"><span class="nav-text">一、为什么「换强模型、开联网、塞满长窗口」全都会漏？</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%87%AD%E5%8F%82%E6%95%B0%E8%AE%B0%E5%BF%86%E5%86%99%E5%BC%95%E7%94%A8%EF%BC%9A%E5%93%AA%E6%80%95%E4%B8%8D%E7%BC%96%E9%80%A0%EF%BC%8C%E4%B9%A6%E7%9B%AE%E5%AD%97%E6%AE%B5%E4%B9%9F%E5%A4%A7%E9%9D%A2%E7%A7%AF%E5%87%BA%E9%94%99"><span class="nav-text">1. 凭参数记忆写引用：哪怕不编造，书目字段也大面积出错</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E5%BC%80%E8%81%94%E7%BD%91%E6%A3%80%E7%B4%A2%E9%99%84%E9%93%BE%E6%8E%A5%EF%BC%9A%E6%B5%81%E7%95%85%E4%B8%94%E8%83%BD%E7%82%B9%E5%BC%80%EF%BC%8C%E4%B8%8D%E7%AD%89%E4%BA%8E%E5%8E%9F%E6%96%87%E7%9C%9F%E7%9A%84%E8%AF%B4%E8%BF%87"><span class="nav-text">2. 开联网检索附链接：流畅且能点开，不等于原文真的说过</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E4%B8%80%E5%8F%A3%E6%B0%94%E5%A1%9E%E8%BF%9B%E5%87%A0%E5%8D%81%E7%AF%87-PDF%EF%BC%9A%E9%95%BF%E4%B8%8A%E4%B8%8B%E6%96%87%E8%B6%8A%E5%A1%9E%E8%B6%8A%E5%AE%B9%E6%98%93%E3%80%8C%E4%B8%AD%E9%83%A8%E5%A4%B1%E5%BF%86%E3%80%8D"><span class="nav-text">3. 一口气塞进几十篇 PDF：长上下文越塞越容易「中部失忆」</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%BA%8C%E3%80%81%E8%90%BD%E5%9C%B0%E8%A7%A3%E6%B3%95%EF%BC%9A%E7%A7%91%E7%A0%94%E4%BA%BA%E6%9C%80%E5%B0%8F%E3%80%8C3-%E6%96%87%E4%BB%B6%E3%80%8D%E6%9C%AC%E5%9C%B0%E5%A4%96%E9%83%A8%E8%AE%B0%E5%BF%86%E5%B7%A5%E4%BD%9C%E6%B5%81"><span class="nav-text">二、落地解法：科研人最小「3 文件」本地外部记忆工作流</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%96%87%E4%BB%B6-1%EF%BC%9A01-library-bib-%E2%80%94%E2%80%94-Zotero-%E5%94%AF%E4%B8%80%E7%9C%9F%E6%BA%90%E5%B1%82"><span class="nav-text">文件 1：01_library.bib —— Zotero 唯一真源层</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%96%87%E4%BB%B6-2%EF%BC%9A02-cards-md-%E2%80%94%E2%80%94-%E5%8D%95%E7%AF%87%E5%8E%9F%E5%AD%90%E7%B2%BE%E8%AF%BB%E5%8D%A1"><span class="nav-text">文件 2：02_cards&#x2F;&lt;citekey&gt;.md —— 单篇原子精读卡</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%96%87%E4%BB%B6-3%EF%BC%9A03-claim-audit-tsv-%E2%80%94%E2%80%94-%E5%86%99%E4%BD%9C%E5%89%8D%E3%80%8C%E4%B8%BB%E5%BC%A0%E2%80%94%E9%A1%B5%E7%A0%81%E3%80%8D%E6%A0%B8%E9%AA%8C%E8%A1%A8"><span class="nav-text">文件 3：03_claim_audit.tsv —— 写作前「主张—页码」核验表</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E4%B8%89%E3%80%81%E5%B1%80%E9%99%90%E6%80%A7%E4%B8%8E%E9%80%82%E7%94%A8%E8%BE%B9%E7%95%8C%EF%BC%88%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E4%B8%8D%E8%AF%A5%E7%94%A8%E8%BF%99%E5%A5%97%E6%B5%81%E7%A8%8B%EF%BC%9F%EF%BC%89"><span class="nav-text">三、局限性与适用边界（什么时候不该用这套流程？）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE"><span class="nav-text">参考文献</span></a></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Isaiah"
+      src="/images/avatar-isaiah.png?v=c1e5a4eb">
+  <p class="site-author-name" itemprop="name">Isaiah</p>
+  <div class="site-description" itemprop="description">空间数据科学 · 遥感生态 · AI 科研与深度思考</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">42</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">53</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">71</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/FirstPotato" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;FirstPotato" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="/about/#%E8%81%94%E7%B3%BB%E4%B8%8E%E5%85%B3%E6%B3%A8" title="公众号 → &#x2F;about&#x2F;#联系与关注" rel="noopener me"><i class="fab fa-weixin fa-fw"></i>公众号</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="/atom.xml" title="RSS → &#x2F;atom.xml" rel="noopener me"><i class="fa fa-rss fa-fw"></i>RSS</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+        <div class="back-to-top animated" role="button" aria-label="返回顶部">
+          <i class="fa fa-arrow-up"></i>
+          <span>0%</span>
+        </div>
+    </div>
+
+    
+        <div class="pjax">
+        </div>
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://langiue.cn/posts/extmem26/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar-isaiah.png">
+      <meta itemprop="name" content="Isaiah">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Isaiah">
+      <meta itemprop="description" content="空间数据科学 · 遥感生态 · AI 科研与深度思考">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架 | Isaiah">
+      <meta itemprop="description" content="基于 2023–2024 三篇同行评议实证，拆解 AI 读论文时书目编造、联网引用错配与长窗失忆三类失真路径，给出一套 Zotero 加纯文本三文件防幻觉精读工作流。">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-29 16:30:00 / 修改时间：16:26:34" itemprop="dateCreated datePublished" datetime="2026-12-29T16:30:00+08:00">2026-12-29</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E6%B7%B1%E5%BA%A6%E9%98%85%E8%AF%BB/" itemprop="url" rel="index"><span itemprop="name">深度阅读</span></a>
+        </span>
+    </span>
+
+  
+    <span class="post-meta-item" title="阅读次数" id="busuanzi_container_page_pv">
+      <span class="post-meta-item-icon">
+        <i class="far fa-eye"></i>
+      </span>
+      <span class="post-meta-item-text">阅读次数：</span>
+      <span id="busuanzi_value_page_pv"></span>
+    </span>
+    <span class="post-meta-item" title="本文字数">
+      <span class="post-meta-item-icon">
+        <i class="far fa-file-lines"></i>
+      </span>
+      <span class="post-meta-item-text">本文字数：</span>
+      <span>4k</span>
+    </span>
+</div>
+
+            <div class="post-description">基于 2023–2024 三篇同行评议实证，拆解 AI 读论文时书目编造、联网引用错配与长窗失忆三类失真路径，给出一套 Zotero 加纯文本三文件防幻觉精读工作流。</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><p>写综述或整理组会材料时，很多科研人已经绕开了最显眼的坑——不再让模型凭空编一篇文献，而是老老实实打开联网搜索，或者把二三十篇 PDF 打包拖进超长上下文窗口。结果交出去一查，依然频频翻车：文末附着的 DOI 确实能点开，但原文里压根没说过那句结论；或者明明把关键论文放进了附件，模型总结出的核心数字却和原文差了一截。</p>
+<p>在之前的<a href="/posts/a7e4b912/">文献阅读边界笔记</a>和<a href="/posts/iclr24syc/">大模型迎合效应笔记</a>里，我们先后拆过 AI 带来的「理解幻觉」和「顺着你说」。沿着这条主线往下追一步：如果大模型既会讨好人，又会在带引用的情况下「挂羊头卖狗肉」，日常精读到底怎么搭一套不靠自觉、能直接落地的防幻觉框架？答案不在换更贵的模型，而在把「书目真源」「单篇精读」和「主张核验」三件事移出聊天窗口，交给本地外部记忆。</p>
+<h3 id="实证来源与讨论边界（Scope-Non-goals）"><a href="#实证来源与讨论边界（Scope-Non-goals）" class="headerlink" title="实证来源与讨论边界（Scope &amp; Non-goals）"></a>实证来源与讨论边界（Scope &amp; Non-goals）</h3><ul>
+<li><strong>实证来源</strong>：全文核心数据均核自三篇开放获取同行评议原文——Walters 与 Wilder（<em>Scientific Reports</em> 2023，8 页）、Liu、Zhang 与 Liang（<em>Findings of EMNLP 2023</em>，25 页）以及 Liu 等人（<em>TACL</em> 2024，17 页）。</li>
+<li><strong>未测范围（Out of Scope）</strong>：本文属公开一手方法文献梳理与通用工作流设计，未在本机复跑三篇论文的原始评测集，也未对 2025–2026 新一代推理模型做新的人工标注；工作流仅依赖 Zotero 与本地纯文本文件，不评测任何商业插件。</li>
+</ul>
+<hr>
+<h2 id="一、为什么「换强模型、开联网、塞满长窗口」全都会漏？"><a href="#一、为什么「换强模型、开联网、塞满长窗口」全都会漏？" class="headerlink" title="一、为什么「换强模型、开联网、塞满长窗口」全都会漏？"></a>一、为什么「换强模型、开联网、塞满长窗口」全都会漏？</h2><p>把科研读稿场景里最常见的三种 AI 用法放进同行评议实证里对照，会发现每一种都有独立且顽固的失真路径。</p>
+<p><img src="/uploads/2027-01-literature-memory/hallucination-vs-memory-defense.png" alt="三类文献幻觉失真路径 vs 三层外部记忆防线（原创重绘）"></p>
+<h3 id="1-凭参数记忆写引用：哪怕不编造，书目字段也大面积出错"><a href="#1-凭参数记忆写引用：哪怕不编造，书目字段也大面积出错" class="headerlink" title="1. 凭参数记忆写引用：哪怕不编造，书目字段也大面积出错"></a>1. 凭参数记忆写引用：哪怕不编造，书目字段也大面积出错</h3><p>Walters 与 Wilder（2023）让 ChatGPT-3.5 和 ChatGPT-4 围绕 42 个跨学科主题写出 84 篇短文献综述，并对其中 <strong>636 条书目引用</strong>做了逐条数据库核查。结果远不止「旧模型会瞎编」这么简单：GPT-3.5 编造了 <strong>55%</strong> 的引用，升级到 GPT-4 后仍有 <strong>18%</strong> 完全不存在；更隐蔽的是，在那些<strong>确实存在</strong>的真实论文里，GPT-3.5 仍有 <strong>43%</strong>、GPT-4 仍有 <strong>24%</strong> 包含实质性书目错误（例如错配年份、卷期、页码或作者信息）。</p>
+<p>结论很直接：<strong>不要指望靠升级模型消除引用错误，任何由生成模型直接吐出的书目字段都不能直接进稿。</strong> 唯一稳妥的动作，是切断模型对书目信息的生成权——所有引用键与元数据只能从 Zotero 等本地文献库导出。</p>
+<h3 id="2-开联网检索附链接：流畅且能点开，不等于原文真的说过"><a href="#2-开联网检索附链接：流畅且能点开，不等于原文真的说过" class="headerlink" title="2. 开联网检索附链接：流畅且能点开，不等于原文真的说过"></a>2. 开联网检索附链接：流畅且能点开，不等于原文真的说过</h3><p>很多人因此转向带内联编号 <code>[1][2]</code> 的生成式学术搜索引擎，认为「给了真实链接就安全了」。Liu、Zhang 与 Liang（2023）人工审计了 Bing Chat、NeevaAI、perplexity.ai 和 YouChat 四款商业生成式搜索引擎，逐句核对回答与所附来源的支撑关系。</p>
+<p>审计结果打破了「带链接即真实」的直觉：四款系统的回答普遍流畅、读起来很有说服力，但平均仅有 <strong>51.5%</strong> 的生成句子能被所附引用完全支撑（citation recall），且仅有 <strong>74.5%</strong> 的引用真正支撑了对应的句子（citation precision）。换句话说，将近一半的陈述存在「部分无依据、过度外推或张冠李戴」，而流畅的文风与可点击的蓝色角标恰好制造出极强的「可信假象（facade of trustworthiness）」。</p>
+<p>结论同样明确：<strong>联网搜索只能当「找线索的入口」，绝不能当「免核验的证据」。</strong> 只要某条数字准备写进论文引言或组会汇报，就必须绕开模型转述，人眼定位回 PDF 的具体页码、表格或图注。</p>
+<h3 id="3-一口气塞进几十篇-PDF：长上下文越塞越容易「中部失忆」"><a href="#3-一口气塞进几十篇-PDF：长上下文越塞越容易「中部失忆」" class="headerlink" title="3. 一口气塞进几十篇 PDF：长上下文越塞越容易「中部失忆」"></a>3. 一口气塞进几十篇 PDF：长上下文越塞越容易「中部失忆」</h3><p>第三种常见做法是把一个专题的二三十篇 PDF 全部上传，让模型做跨篇综合。Liu 等人（2024）在多文档问答与键值检索实验中系统改变了关键文档在输入上下文中的位置，观测到一条显著的 <strong>U 型性能曲线</strong>：当答案位于上下文最开头（首因偏置）或最末尾（近因偏置）时模型最准；一旦相关信息落在长上下文中部，准确率就会显著塌陷（<em>Lost in the Middle</em>）。</p>
+<p>更值得警惕的是他们第 5 节的开放域检索案例：当把喂给模型的检索文档数从 20 篇暴增到 50 篇时，模型效果几乎立刻陷入饱和——GPT-3.5-Turbo 仅提升约 <strong>1.5%</strong>，claude-1.3 仅提升约 <strong>1%</strong>。多塞进去的文档不仅没带来对等信息增益，反而增加了干扰噪声和跨篇串位的风险。</p>
+<p>因此：<strong>不要把聊天窗口当成多篇文献的「搅拌机」。</strong> 精读必须拆成单篇独立提纯，跨篇对比只喂提纯后的极简卡片，不把几十篇原始 PDF 糊进同一次对话。</p>
+<hr>
+<h2 id="二、落地解法：科研人最小「3-文件」本地外部记忆工作流"><a href="#二、落地解法：科研人最小「3-文件」本地外部记忆工作流" class="headerlink" title="二、落地解法：科研人最小「3 文件」本地外部记忆工作流"></a>二、落地解法：科研人最小「3 文件」本地外部记忆工作流</h2><p>既然参数记忆不可信、联网引用会错配、长上下文会中部失忆，防幻觉的解法就非常朴素：<strong>用本地文件系统承担「长期记忆与真源」，把大模型降级为「受限的局部加工器」。</strong> 整套工作流不需要任何闭源插件，只需 Zotero 加三个本地纯文本文件即可跑通。</p>
+<p><img src="/uploads/2027-01-literature-memory/external-memory-workspace.png" alt="科研人最小「3 文件」本地外脑结构与核验表示例（原创）"></p>
+<h3 id="文件-1：01-library-bib-——-Zotero-唯一真源层"><a href="#文件-1：01-library-bib-——-Zotero-唯一真源层" class="headerlink" title="文件 1：01_library.bib —— Zotero 唯一真源层"></a>文件 1：<code>01_library.bib</code> —— Zotero 唯一真源层</h3><p>每决定精读一篇文献，第一步不是把 PDF 拖进对话框，而是先收进 Zotero（按专题建独立集合）并核对 DOI、作者、期刊与年份，统一导出为 <code>01_library.bib</code>。后续所有笔记和草稿只认里面的 Citekey（例如 <code>liu2024tacl</code>），彻底杜绝模型凭记忆拼凑参考文献。</p>
+<h3 id="文件-2：02-cards-md-——-单篇原子精读卡"><a href="#文件-2：02-cards-md-——-单篇原子精读卡" class="headerlink" title="文件 2：02_cards/&lt;citekey&gt;.md —— 单篇原子精读卡"></a>文件 2：<code>02_cards/&lt;citekey&gt;.md</code> —— 单篇原子精读卡</h3><p>每篇核心论文在本地只沉淀 1 页短卡片，固定只写 4 栏，禁止让模型输出满屏形容词摘要：</p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="section"># liu2024tacl · Lost in the Middle (TACL 2024)</span></span><br><span class="line"><span class="bullet">-</span> <span class="strong">**研究问题**</span>：关键信息位置如何影响长上下文多文档问答？</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**实验条件**</span>：NaturalQuestions-Open；20 vs 50 篇检索文档</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**带页码数字**</span>：50 篇较 20 篇仅提效约 1%–1.5%（p.159 §5）</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**作者自述局限**</span>：评测基于 2023 世代模型，新架构需重测边界</span><br></pre></td></tr></table></figure>
+
+<p>这张卡片同时解决了两件事：第一，它把 17 页 PDF 压缩成不到 200 字的高信噪比外部记忆，跨天、跨会话随时复用，不靠翻聊天记录；第二，写综述做跨篇对比时，每次只挑 2–3 张卡片投喂模型，彻底避开长上下文中部塌陷。</p>
+<h3 id="文件-3：03-claim-audit-tsv-——-写作前「主张—页码」核验表"><a href="#文件-3：03-claim-audit-tsv-——-写作前「主张—页码」核验表" class="headerlink" title="文件 3：03_claim_audit.tsv —— 写作前「主张—页码」核验表"></a>文件 3：<code>03_claim_audit.tsv</code> —— 写作前「主张—页码」核验表</h3><p>在把任何文献数字写入综述、引言或汇报 PPT 前，按纯文本制表符维护一张 4 列清单：</p>
+<table>
+<thead>
+<tr>
+<th align="left">拟写入正文的主张</th>
+<th align="left">Citekey</th>
+<th align="left">原文定位</th>
+<th align="left">核验状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">GPT-4 短综述仍有 18% 参考文献为完全编造</td>
+<td align="left"><code>walters2023</code></td>
+<td align="left">Abstract &#x2F; p.1</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">4 款生成式搜索引擎平均仅 51.5% 句子被完全支撑</td>
+<td align="left"><code>liu2023emnlp</code></td>
+<td align="left">p.7001 &#x2F; §3</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">开放域 QA 中 50 篇较 20 篇文档仅微增约 1%–1.5%</td>
+<td align="left"><code>liu2024tacl</code></td>
+<td align="left">p.159 &#x2F; §5</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">模型转述但尚未翻回原文定位的任何结论</td>
+<td align="left"><code>ai_summary</code></td>
+<td align="left">未定位原页</td>
+<td align="left">待查·禁入稿</td>
+</tr>
+</tbody></table>
+<p>执行铁律只有一条：<strong>凡是状态仍为「待查」的行，一律不得进入正式文稿。</strong> 这张表把 <em>EMNLP 2023</em> 揭露的 48.5% 无支撑缺口，变成了一个肉眼可见、能逐行勾销的确定性清单。</p>
+<hr>
+<h2 id="三、局限性与适用边界（什么时候不该用这套流程？）"><a href="#三、局限性与适用边界（什么时候不该用这套流程？）" class="headerlink" title="三、局限性与适用边界（什么时候不该用这套流程？）"></a>三、局限性与适用边界（什么时候不该用这套流程？）</h2><p>没有任何工作流适合所有阅读阶段，把这套框架用错地方反而会拖慢进度：</p>
+<ol>
+<li><strong>不适合海选初筛阶段</strong>：刚进一个新方向、一天要快速过 50 篇标题和摘要做分流时，完全不必建原子卡片和核验表；只用 Zotero 打标签筛出真正值得精读的 5–10 篇核心文献即可。</li>
+<li><strong>会显著拉低「表面阅读速度」</strong>：坚持人眼回查页码和图表，必然告别「一下午刷完 30 篇论文」的爽感；它省下的不是初读时间，而是成稿后被导师、审稿人抓出假引用或错数字的返工成本。</li>
+<li><strong>三篇基准均来自 2023–2024 世代模型</strong>：新一代长上下文与推理模型的绝对错误率可能已低于早期基线，但只要生成机制仍依赖概率采样与注意力分配，「零核验直接引用」就始终存在长尾风险——工具在变，真源与页码锚点的纪律不变。</li>
+</ol>
+<p>如果你今天正准备精读下一篇关键论文，不必把旧文献库全部推倒重来：先在手头专题文件夹里建好 <code>03_claim_audit.tsv</code>，把下一段要写进稿子里的 3 条核心数字逐一补齐页码与图表号，就能立刻筛出藏在顺滑摘要里的「挂羊头卖狗肉」。</p>
+<hr>
+<h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
+<li>Walters, W. H., &amp; Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. <em>Scientific Reports</em>, 13(1), 14045. <a target="_blank" rel="noopener" href="https://doi.org/10.1038/s41598-023-41032-5">https://doi.org/10.1038/s41598-023-41032-5</a></li>
+<li>Liu, N. F., Zhang, T., &amp; Liang, P. (2023). Evaluating Verifiability in Generative Search Engines. <em>Findings of the Association for Computational Linguistics: EMNLP 2023</em>, 7001–7025. <a target="_blank" rel="noopener" href="https://aclanthology.org/2023.findings-emnlp.467/">https://aclanthology.org/2023.findings-emnlp.467/</a></li>
+<li>Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., &amp; Liang, P. (2024). Lost in the Middle: How Language Models Use Long Contexts. <em>Transactions of the Association for Computational Linguistics</em>, 12, 157–173. <a target="_blank" rel="noopener" href="https://aclanthology.org/2024.tacl-1.9/">https://aclanthology.org/2024.tacl-1.9/</a></li>
+</ol>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+<div class="passage-end-tag">
+  <span>——— 文章结束啦 ฅ●ω●ฅ 感谢您的阅读 ———</span>
+</div>
+
+<div class="post-wechat-card" aria-label="关注微信公众号">
+  <div class="post-wechat-info">
+    <span class="post-wechat-badge">微信公众号 · 同步更新</span>
+    <div class="post-wechat-title">喜欢这篇文章？欢迎在微信里继续交流</div>
+    <p class="post-wechat-desc">
+      聚焦科研方法、AI4Science、空间数据科学与深度读书笔记。扫码关注公众号，手机端流畅阅读并第一时间收到新文推送。
+    </p>
+  </div>
+  <div class="post-wechat-qr">
+    <img src="/uploads/WeChatLogo/WeChatCode.png?v=4a3310cc" alt="扫码关注 Isaiah 微信公众号" loading="lazy" />
+  </div>
+</div>
+
+          
+
+<div class="post-copyright">
+<ul>
+  <li class="post-copyright-author">
+      <strong>本文作者： </strong>Isaiah
+  </li>
+  <li class="post-copyright-link">
+      <strong>本文链接：</strong>
+      <a href="https://langiue.cn/posts/extmem26/" title="AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架">https://langiue.cn/posts/extmem26/</a>
+  </li>
+  <li class="post-copyright-license">
+      <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！
+  </li>
+</ul>
+</div>
+
+          <div class="post-tags">
+              <a href="/tags/%E7%A7%91%E7%A0%94%E6%96%B9%E6%B3%95/" rel="tag"># 科研方法</a>
+              <a href="/tags/%E6%96%87%E7%8C%AE%E7%B2%BE%E8%AF%BB/" rel="tag"># 文献精读</a>
+              <a href="/tags/%E9%98%B2%E5%B9%BB%E8%A7%89/" rel="tag"># 防幻觉</a>
+              <a href="/tags/%E5%A4%96%E9%83%A8%E8%AE%B0%E5%BF%86/" rel="tag"># 外部记忆</a>
+              <a href="/tags/Zotero/" rel="tag"># Zotero</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/posts/ecog17scv/" rel="prev" title="空间数据为何不能随机切分？空间交叉验证避坑">
+                  <i class="fa fa-angle-left"></i> 空间数据为何不能随机切分？空间交叉验证避坑
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="beian"><a href="https://beian.miit.gov.cn/" rel="noopener" target="_blank">闽ICP备19021397号-1 </a>
+  </div>
+  <div class="copyright">
+    &copy; 2017 – 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Isaiah</span>
+  </div>
+<div class="wordcount">
+  <span class="post-meta-item">
+    <span class="post-meta-item-icon">
+      <i class="fa fa-chart-line"></i>
+    </span>
+      <span>站点总字数：</span>
+    <span title="站点总字数">128k</span>
+  </span>
+</div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div><div class="footer-legal">
+  <a href="/privacy/">隐私政策</a>
+  <span class="footer-legal-sep">·</span>
+  <a href="/about/#联系与关注">关于与联系</a>
+  <span class="footer-legal-sep">·</span>
+  <a href="/atom.xml">RSS</a>
+</div>
+
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="reading-progress-bar"></div>
+  <a role="button" class="book-mark-link book-mark-link-fixed"></a>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+<!-- Sidebar-Aligned Persistent APlayer (Pjax-exempt, aligned under left sidebar, never hidden by TOC) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.css">
+<div id="global-aplayer-dock">
+  <button type="button" id="aplayer-mobile-fab" title="展开音乐播放器" aria-label="展开音乐播放器">
+    <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z"/></svg>
+  </button>
+  <div id="global-aplayer"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/aplayer@1.10.1/dist/APlayer.min.js"></script>
+<script>
+(function () {
+  var dock = document.getElementById('global-aplayer-dock');
+  var fab = document.getElementById('aplayer-mobile-fab');
+  var userExpandedMobile = false;
+
+  function syncDockPosition() {
+    if (!dock) return;
+    if (window.innerWidth < 992) {
+      dock.style.left = '';
+      dock.style.width = '';
+      if (!userExpandedMobile) dock.classList.add('is-collapsed');
+      return;
+    }
+    dock.classList.remove('is-collapsed');
+    var col = document.querySelector('.column') || document.querySelector('header.header');
+    if (col) {
+      var rect = col.getBoundingClientRect();
+      if (rect.width > 120) {
+        dock.style.left = Math.round(rect.left) + 'px';
+        dock.style.width = Math.round(rect.width) + 'px';
+      }
+    }
+  }
+  if (fab && dock) {
+    fab.addEventListener('click', function () {
+      userExpandedMobile = true;
+      dock.classList.remove('is-collapsed');
+    });
+  }
+  syncDockPosition();
+  window.addEventListener('resize', syncDockPosition);
+  document.addEventListener('pjax:complete', syncDockPosition);
+
+  if (window.__isaiahAPlayer) return;
+  var container = document.getElementById('global-aplayer');
+  if (!container || typeof APlayer === 'undefined') return;
+  window.__isaiahAPlayer = new APlayer({
+    container: container,
+    fixed: false,
+    mini: false,
+    autoplay: false,
+    theme: '#e67e22',
+    loop: 'all',
+    order: 'list',
+    preload: 'none',
+    volume: 0.3,
+    mutex: true,
+    listFolded: true,
+    listMaxHeight: '240px',
+    audio: [
+      {
+        name: 'Clair de Lune（月光）',
+        artist: 'Debussy',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/debussy-clair-de-lune.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/debussy-clair-de-lune.jpg'
+      },
+      {
+        name: 'Gymnopédie No. 1',
+        artist: 'Erik Satie',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/satie-gymnopedie-1.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/satie-gymnopedie-1.jpg'
+      },
+      {
+        name: 'Nocturne Op. 9 No. 2（夜曲）',
+        artist: 'Chopin',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/chopin-nocturne-op9-no2.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/chopin-nocturne-op9-no2.jpg'
+      },
+      {
+        name: 'Cello Suite No. 1, Prelude',
+        artist: 'Bach · John Michel',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/bach-cello-suite-1-prelude.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/bach-cello-suite-1-prelude.jpg'
+      },
+      {
+        name: 'Moonlight Sonata, I. Adagio',
+        artist: 'Beethoven',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/beethoven-moonlight-adagio.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/beethoven-moonlight-adagio.jpg'
+      },
+      {
+        name: 'Canon in D（卡农）',
+        artist: 'Pachelbel · K. MacLeod',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/pachelbel-canon-in-d.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/pachelbel-canon-in-d.jpg'
+      },
+      {
+        name: 'それがあなたの幸せとしても',
+        artist: 'rairu',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/rairu-af553e71.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/picIMG_2029.JPG'
+      },
+      {
+        name: '最美的期待',
+        artist: '周笔畅',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/track-1f0a16dd.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/picIMG_2034.JPG'
+      },
+      {
+        name: "I Don't Know",
+        artist: '王诗安',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/I-Don-t-Know-dcec20f8.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/picIMG_2033.JPG'
+      },
+      {
+        name: 'Vi To',
+        artist: 'Medina',
+        url: 'https://cdn.langiue.cn/blog-audio/audio/Medina---Vi-To-fd5046c7.mp3',
+        cover: 'https://cdn.langiue.cn/blog-audio/audio/pic/picIMG_2027.JPG'
+      }
+    ]
+  });
+
+  if (dock && window.__isaiahAPlayer) {
+    window.__isaiahAPlayer.on('play', function () { dock.classList.add('is-playing'); });
+    window.__isaiahAPlayer.on('pause', function () { dock.classList.remove('is-playing'); });
+    window.__isaiahAPlayer.on('ended', function () { dock.classList.remove('is-playing'); });
+  }
+
+  // Inject quick Prev / Next / Collapse buttons into .aplayer-info (immune to .aplayer-music overflow)
+  var infoBox = container.querySelector('.aplayer-info');
+  if (infoBox && !infoBox.querySelector('.aplayer-skip-btns')) {
+    var skipWrap = document.createElement('span');
+    skipWrap.className = 'aplayer-skip-btns';
+    skipWrap.innerHTML =
+      '<button type="button" class="aplayer-skip-btn" data-act="prev" title="上一首" aria-label="上一首">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>' +
+      '<button type="button" class="aplayer-skip-btn" data-act="next" title="下一首" aria-label="下一首">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>' +
+      '<button type="button" class="aplayer-skip-btn aplayer-collapse-btn" data-act="collapse" title="收起播放器" aria-label="收起播放器">' +
+      '<svg viewBox="0 0 24 24" width="13" height="13"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg></button>';
+    infoBox.appendChild(skipWrap);
+    skipWrap.addEventListener('click', function (e) {
+      var btn = e.target.closest('.aplayer-skip-btn');
+      if (!btn || !window.__isaiahAPlayer) return;
+      e.stopPropagation();
+      var act = btn.getAttribute('data-act');
+      if (act === 'prev') {
+        window.__isaiahAPlayer.skipBack();
+      } else if (act === 'next') {
+        window.__isaiahAPlayer.skipForward();
+      } else if (act === 'collapse' && dock) {
+        userExpandedMobile = false;
+        dock.classList.add('is-collapsed');
+      }
+    });
+  }
+})();
+</script>
+
+<!-- Studio-Anime Umaru Dual-Mode Pet (Pjax-exempt) -->
+<script defer src="/js/umaru-pet.js?v=20261208a"></script>
+<!-- Classic DIY Effects: Click Hearts, Tab Title Easter Egg & Clickable Avatar -->
+<script defer src="/js/diy-effects.js"></script>
+<!-- Waline Anonymous & China-Friendly Comments (Pjax-aware) -->
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  let walineInstance = null;
+
+  function mountWaline() {
+    if (walineInstance && typeof walineInstance.destroy === 'function') {
+      try { walineInstance.destroy(); } catch (_) {}
+      walineInstance = null;
+    }
+    const postMain = document.querySelector('.main-inner.post.posts-expand');
+    if (!postMain) return;
+
+    let wrap = document.getElementById('waline-comments-wrap');
+    if (!wrap) {
+      wrap = document.createElement('div');
+      wrap.id = 'waline-comments-wrap';
+      wrap.className = 'comments waline-card';
+      wrap.innerHTML = '<div id="waline"></div>';
+      postMain.appendChild(wrap);
+    }
+
+    walineInstance = init({
+      el: '#waline',
+      serverURL: 'https://comment.langiue.cn',
+      path: window.location.pathname.replace(/index\.html$/, ''),
+      lang: 'zh-CN',
+      dark: 'auto',
+      login: 'enable',
+      meta: ['nick', 'mail', 'link'],
+      requiredMeta: ['nick'],
+      pageview: false,
+      comment: false,
+      imageUploader: false,
+      search: false,
+      copyright: false,
+      emoji: ['https://unpkg.com/@waline/emojis@1.2.0/weibo'],
+      locale: {
+        nick: '昵称 *',
+        placeholder: '欢迎交流指正（无需登录，填个昵称即可留言；支持 Markdown）'
+      }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountWaline);
+  } else {
+    mountWaline();
+  }
+  document.addEventListener('pjax:complete', mountWaline);
+</script>
+
+</body>
+</html>

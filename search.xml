@@ -3393,4 +3393,94 @@ $ hexo init blog
         <tag>机器学习</tag>
       </tags>
   </entry>
+  <entry>
+    <title>AI读论文为何总「挂羊头卖狗肉」？三篇实证与外脑框架</title>
+    <url>/posts/extmem26/</url>
+    <content><![CDATA[<p>写综述或整理组会材料时，很多科研人已经绕开了最显眼的坑——不再让模型凭空编一篇文献，而是老老实实打开联网搜索，或者把二三十篇 PDF 打包拖进超长上下文窗口。结果交出去一查，依然频频翻车：文末附着的 DOI 确实能点开，但原文里压根没说过那句结论；或者明明把关键论文放进了附件，模型总结出的核心数字却和原文差了一截。</p>
+<p>在之前的<a href="/posts/a7e4b912/">文献阅读边界笔记</a>和<a href="/posts/iclr24syc/">大模型迎合效应笔记</a>里，我们先后拆过 AI 带来的「理解幻觉」和「顺着你说」。沿着这条主线往下追一步：如果大模型既会讨好人，又会在带引用的情况下「挂羊头卖狗肉」，日常精读到底怎么搭一套不靠自觉、能直接落地的防幻觉框架？答案不在换更贵的模型，而在把「书目真源」「单篇精读」和「主张核验」三件事移出聊天窗口，交给本地外部记忆。</p>
+<h3 id="实证来源与讨论边界（Scope-Non-goals）"><a href="#实证来源与讨论边界（Scope-Non-goals）" class="headerlink" title="实证来源与讨论边界（Scope &amp; Non-goals）"></a>实证来源与讨论边界（Scope &amp; Non-goals）</h3><ul>
+<li><strong>实证来源</strong>：全文核心数据均核自三篇开放获取同行评议原文——Walters 与 Wilder（<em>Scientific Reports</em> 2023，8 页）、Liu、Zhang 与 Liang（<em>Findings of EMNLP 2023</em>，25 页）以及 Liu 等人（<em>TACL</em> 2024，17 页）。</li>
+<li><strong>未测范围（Out of Scope）</strong>：本文属公开一手方法文献梳理与通用工作流设计，未在本机复跑三篇论文的原始评测集，也未对 2025–2026 新一代推理模型做新的人工标注；工作流仅依赖 Zotero 与本地纯文本文件，不评测任何商业插件。</li>
+</ul>
+<hr>
+<h2 id="一、为什么「换强模型、开联网、塞满长窗口」全都会漏？"><a href="#一、为什么「换强模型、开联网、塞满长窗口」全都会漏？" class="headerlink" title="一、为什么「换强模型、开联网、塞满长窗口」全都会漏？"></a>一、为什么「换强模型、开联网、塞满长窗口」全都会漏？</h2><p>把科研读稿场景里最常见的三种 AI 用法放进同行评议实证里对照，会发现每一种都有独立且顽固的失真路径。</p>
+<p><img src="/uploads/2027-01-literature-memory/hallucination-vs-memory-defense.png" alt="三类文献幻觉失真路径 vs 三层外部记忆防线（原创重绘）"></p>
+<h3 id="1-凭参数记忆写引用：哪怕不编造，书目字段也大面积出错"><a href="#1-凭参数记忆写引用：哪怕不编造，书目字段也大面积出错" class="headerlink" title="1. 凭参数记忆写引用：哪怕不编造，书目字段也大面积出错"></a>1. 凭参数记忆写引用：哪怕不编造，书目字段也大面积出错</h3><p>Walters 与 Wilder（2023）让 ChatGPT-3.5 和 ChatGPT-4 围绕 42 个跨学科主题写出 84 篇短文献综述，并对其中 <strong>636 条书目引用</strong>做了逐条数据库核查。结果远不止「旧模型会瞎编」这么简单：GPT-3.5 编造了 <strong>55%</strong> 的引用，升级到 GPT-4 后仍有 <strong>18%</strong> 完全不存在；更隐蔽的是，在那些<strong>确实存在</strong>的真实论文里，GPT-3.5 仍有 <strong>43%</strong>、GPT-4 仍有 <strong>24%</strong> 包含实质性书目错误（例如错配年份、卷期、页码或作者信息）。</p>
+<p>结论很直接：<strong>不要指望靠升级模型消除引用错误，任何由生成模型直接吐出的书目字段都不能直接进稿。</strong> 唯一稳妥的动作，是切断模型对书目信息的生成权——所有引用键与元数据只能从 Zotero 等本地文献库导出。</p>
+<h3 id="2-开联网检索附链接：流畅且能点开，不等于原文真的说过"><a href="#2-开联网检索附链接：流畅且能点开，不等于原文真的说过" class="headerlink" title="2. 开联网检索附链接：流畅且能点开，不等于原文真的说过"></a>2. 开联网检索附链接：流畅且能点开，不等于原文真的说过</h3><p>很多人因此转向带内联编号 <code>[1][2]</code> 的生成式学术搜索引擎，认为「给了真实链接就安全了」。Liu、Zhang 与 Liang（2023）人工审计了 Bing Chat、NeevaAI、perplexity.ai 和 YouChat 四款商业生成式搜索引擎，逐句核对回答与所附来源的支撑关系。</p>
+<p>审计结果打破了「带链接即真实」的直觉：四款系统的回答普遍流畅、读起来很有说服力，但平均仅有 <strong>51.5%</strong> 的生成句子能被所附引用完全支撑（citation recall），且仅有 <strong>74.5%</strong> 的引用真正支撑了对应的句子（citation precision）。换句话说，将近一半的陈述存在「部分无依据、过度外推或张冠李戴」，而流畅的文风与可点击的蓝色角标恰好制造出极强的「可信假象（facade of trustworthiness）」。</p>
+<p>结论同样明确：<strong>联网搜索只能当「找线索的入口」，绝不能当「免核验的证据」。</strong> 只要某条数字准备写进论文引言或组会汇报，就必须绕开模型转述，人眼定位回 PDF 的具体页码、表格或图注。</p>
+<h3 id="3-一口气塞进几十篇-PDF：长上下文越塞越容易「中部失忆」"><a href="#3-一口气塞进几十篇-PDF：长上下文越塞越容易「中部失忆」" class="headerlink" title="3. 一口气塞进几十篇 PDF：长上下文越塞越容易「中部失忆」"></a>3. 一口气塞进几十篇 PDF：长上下文越塞越容易「中部失忆」</h3><p>第三种常见做法是把一个专题的二三十篇 PDF 全部上传，让模型做跨篇综合。Liu 等人（2024）在多文档问答与键值检索实验中系统改变了关键文档在输入上下文中的位置，观测到一条显著的 <strong>U 型性能曲线</strong>：当答案位于上下文最开头（首因偏置）或最末尾（近因偏置）时模型最准；一旦相关信息落在长上下文中部，准确率就会显著塌陷（<em>Lost in the Middle</em>）。</p>
+<p>更值得警惕的是他们第 5 节的开放域检索案例：当把喂给模型的检索文档数从 20 篇暴增到 50 篇时，模型效果几乎立刻陷入饱和——GPT-3.5-Turbo 仅提升约 <strong>1.5%</strong>，claude-1.3 仅提升约 <strong>1%</strong>。多塞进去的文档不仅没带来对等信息增益，反而增加了干扰噪声和跨篇串位的风险。</p>
+<p>因此：<strong>不要把聊天窗口当成多篇文献的「搅拌机」。</strong> 精读必须拆成单篇独立提纯，跨篇对比只喂提纯后的极简卡片，不把几十篇原始 PDF 糊进同一次对话。</p>
+<hr>
+<h2 id="二、落地解法：科研人最小「3-文件」本地外部记忆工作流"><a href="#二、落地解法：科研人最小「3-文件」本地外部记忆工作流" class="headerlink" title="二、落地解法：科研人最小「3 文件」本地外部记忆工作流"></a>二、落地解法：科研人最小「3 文件」本地外部记忆工作流</h2><p>既然参数记忆不可信、联网引用会错配、长上下文会中部失忆，防幻觉的解法就非常朴素：<strong>用本地文件系统承担「长期记忆与真源」，把大模型降级为「受限的局部加工器」。</strong> 整套工作流不需要任何闭源插件，只需 Zotero 加三个本地纯文本文件即可跑通。</p>
+<p><img src="/uploads/2027-01-literature-memory/external-memory-workspace.png" alt="科研人最小「3 文件」本地外脑结构与核验表示例（原创）"></p>
+<h3 id="文件-1：01-library-bib-——-Zotero-唯一真源层"><a href="#文件-1：01-library-bib-——-Zotero-唯一真源层" class="headerlink" title="文件 1：01_library.bib —— Zotero 唯一真源层"></a>文件 1：<code>01_library.bib</code> —— Zotero 唯一真源层</h3><p>每决定精读一篇文献，第一步不是把 PDF 拖进对话框，而是先收进 Zotero（按专题建独立集合）并核对 DOI、作者、期刊与年份，统一导出为 <code>01_library.bib</code>。后续所有笔记和草稿只认里面的 Citekey（例如 <code>liu2024tacl</code>），彻底杜绝模型凭记忆拼凑参考文献。</p>
+<h3 id="文件-2：02-cards-md-——-单篇原子精读卡"><a href="#文件-2：02-cards-md-——-单篇原子精读卡" class="headerlink" title="文件 2：02_cards/&lt;citekey&gt;.md —— 单篇原子精读卡"></a>文件 2：<code>02_cards/&lt;citekey&gt;.md</code> —— 单篇原子精读卡</h3><p>每篇核心论文在本地只沉淀 1 页短卡片，固定只写 4 栏，禁止让模型输出满屏形容词摘要：</p>
+<figure class="highlight markdown"><table><tr><td class="code"><pre><span class="line"><span class="section"># liu2024tacl · Lost in the Middle (TACL 2024)</span></span><br><span class="line"><span class="bullet">-</span> <span class="strong">**研究问题**</span>：关键信息位置如何影响长上下文多文档问答？</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**实验条件**</span>：NaturalQuestions-Open；20 vs 50 篇检索文档</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**带页码数字**</span>：50 篇较 20 篇仅提效约 1%–1.5%（p.159 §5）</span><br><span class="line"><span class="bullet">-</span> <span class="strong">**作者自述局限**</span>：评测基于 2023 世代模型，新架构需重测边界</span><br></pre></td></tr></table></figure>
+
+<p>这张卡片同时解决了两件事：第一，它把 17 页 PDF 压缩成不到 200 字的高信噪比外部记忆，跨天、跨会话随时复用，不靠翻聊天记录；第二，写综述做跨篇对比时，每次只挑 2–3 张卡片投喂模型，彻底避开长上下文中部塌陷。</p>
+<h3 id="文件-3：03-claim-audit-tsv-——-写作前「主张—页码」核验表"><a href="#文件-3：03-claim-audit-tsv-——-写作前「主张—页码」核验表" class="headerlink" title="文件 3：03_claim_audit.tsv —— 写作前「主张—页码」核验表"></a>文件 3：<code>03_claim_audit.tsv</code> —— 写作前「主张—页码」核验表</h3><p>在把任何文献数字写入综述、引言或汇报 PPT 前，按纯文本制表符维护一张 4 列清单：</p>
+<table>
+<thead>
+<tr>
+<th align="left">拟写入正文的主张</th>
+<th align="left">Citekey</th>
+<th align="left">原文定位</th>
+<th align="left">核验状态</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">GPT-4 短综述仍有 18% 参考文献为完全编造</td>
+<td align="left"><code>walters2023</code></td>
+<td align="left">Abstract &#x2F; p.1</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">4 款生成式搜索引擎平均仅 51.5% 句子被完全支撑</td>
+<td align="left"><code>liu2023emnlp</code></td>
+<td align="left">p.7001 &#x2F; §3</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">开放域 QA 中 50 篇较 20 篇文档仅微增约 1%–1.5%</td>
+<td align="left"><code>liu2024tacl</code></td>
+<td align="left">p.159 &#x2F; §5</td>
+<td align="left">已核对原页</td>
+</tr>
+<tr>
+<td align="left">模型转述但尚未翻回原文定位的任何结论</td>
+<td align="left"><code>ai_summary</code></td>
+<td align="left">未定位原页</td>
+<td align="left">待查·禁入稿</td>
+</tr>
+</tbody></table>
+<p>执行铁律只有一条：<strong>凡是状态仍为「待查」的行，一律不得进入正式文稿。</strong> 这张表把 <em>EMNLP 2023</em> 揭露的 48.5% 无支撑缺口，变成了一个肉眼可见、能逐行勾销的确定性清单。</p>
+<hr>
+<h2 id="三、局限性与适用边界（什么时候不该用这套流程？）"><a href="#三、局限性与适用边界（什么时候不该用这套流程？）" class="headerlink" title="三、局限性与适用边界（什么时候不该用这套流程？）"></a>三、局限性与适用边界（什么时候不该用这套流程？）</h2><p>没有任何工作流适合所有阅读阶段，把这套框架用错地方反而会拖慢进度：</p>
+<ol>
+<li><strong>不适合海选初筛阶段</strong>：刚进一个新方向、一天要快速过 50 篇标题和摘要做分流时，完全不必建原子卡片和核验表；只用 Zotero 打标签筛出真正值得精读的 5–10 篇核心文献即可。</li>
+<li><strong>会显著拉低「表面阅读速度」</strong>：坚持人眼回查页码和图表，必然告别「一下午刷完 30 篇论文」的爽感；它省下的不是初读时间，而是成稿后被导师、审稿人抓出假引用或错数字的返工成本。</li>
+<li><strong>三篇基准均来自 2023–2024 世代模型</strong>：新一代长上下文与推理模型的绝对错误率可能已低于早期基线，但只要生成机制仍依赖概率采样与注意力分配，「零核验直接引用」就始终存在长尾风险——工具在变，真源与页码锚点的纪律不变。</li>
+</ol>
+<p>如果你今天正准备精读下一篇关键论文，不必把旧文献库全部推倒重来：先在手头专题文件夹里建好 <code>03_claim_audit.tsv</code>，把下一段要写进稿子里的 3 条核心数字逐一补齐页码与图表号，就能立刻筛出藏在顺滑摘要里的「挂羊头卖狗肉」。</p>
+<hr>
+<h2 id="参考文献"><a href="#参考文献" class="headerlink" title="参考文献"></a>参考文献</h2><ol>
+<li>Walters, W. H., &amp; Wilder, E. I. (2023). Fabrication and errors in the bibliographic citations generated by ChatGPT. <em>Scientific Reports</em>, 13(1), 14045. <a href="https://doi.org/10.1038/s41598-023-41032-5">https://doi.org/10.1038/s41598-023-41032-5</a></li>
+<li>Liu, N. F., Zhang, T., &amp; Liang, P. (2023). Evaluating Verifiability in Generative Search Engines. <em>Findings of the Association for Computational Linguistics: EMNLP 2023</em>, 7001–7025. <a href="https://aclanthology.org/2023.findings-emnlp.467/">https://aclanthology.org/2023.findings-emnlp.467/</a></li>
+<li>Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F., &amp; Liang, P. (2024). Lost in the Middle: How Language Models Use Long Contexts. <em>Transactions of the Association for Computational Linguistics</em>, 12, 157–173. <a href="https://aclanthology.org/2024.tacl-1.9/">https://aclanthology.org/2024.tacl-1.9/</a></li>
+</ol>
+]]></content>
+      <categories>
+        <category>深度阅读</category>
+      </categories>
+      <tags>
+        <tag>科研方法</tag>
+        <tag>文献精读</tag>
+        <tag>防幻觉</tag>
+        <tag>外部记忆</tag>
+        <tag>Zotero</tag>
+      </tags>
+  </entry>
 </search>
